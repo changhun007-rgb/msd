@@ -1,0 +1,1045 @@
+{
+  "ticker": "TSLA",
+  "query": "Tesla OR \"TSLA stock\" OR 테슬라",
+  "lang": "en-US",
+  "geo": "US",
+  "fetchedAt": "2026-12-06T13:13:18.388404+00:00",
+  "items": [
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T12:40:02+00:00",
+      "title": "Here's When Betting Markets Expect a SpaceX-Tesla Merger to Happen - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa3NWT3BxcHZjdnkxbzNLUjlNWkw5ZVhQMzc3NlZQd0V0WHNScW5iSXQ0WVJxM29uNXg1RmFOVzl3VWkxYVVNem9mMTctVVZtWUN2dTVmV3VMNFBEUzEzN1Z4Z3pBRlRQc201WnA1RURfVjVFQW1DMXFJSG15RHd6cXYtQnMtbVZrV1pZR1YxWENJbm1kbkhFeXo3bFZUcjBkV0FpNVZTcW5LMXM0MVE?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T12:17:02+00:00",
+      "title": "Tesla Assisted Driving China: 64,000 Yuan vs Huawei - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0h2cnR5cXB1eFhJc2p3ci1kWmpmcHZVMlRreDc3bW9aenFoVzF5VndGWHpEM0Z5MG9CUXJOV29mNDJWQkJGV2FLR19aSnZpZExlT3R2S3Zza2RYZzZRQmtjLXk2TXE3TDVmZks0RXFkMkNITzB2SFV6Y2twWVgwbmZrZ3YxZDlFZHJWaEhlVHlrbWtrQlZsLXFhUmVIM2RWY1E?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T12:13:04+00:00",
+      "title": "Business People: C.H. Robinson taps former Tesla exec to lead HR - Pioneer Press",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUW5NRDFlbXdNTE1jSHJGa2pxbXdNbGxpbnpfTy1VUXFmbEVCejBaUnRPTGVPd1BueVBUakZHQU0yMC1KTXowTlpIT29XOEttR0JDYkxjelR4X080ZTc3M0lHMkgyMlRUeWN1V3pfWGpqTjhDUmRGRHJvZkFiZ3JEa1o4cGVQbmZnVFNTdXBxY0NoX1pKLUtVSTJiWjlJR1dxdGF3eXFyRDIwVEhUcVE?oc=5",
+      "source": "Pioneer Press",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T12:01:26+00:00",
+      "title": "Tesla FSD Europe Safety Data: 3x Fewer Collisions - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzFRQTJTZW9ndWs3OXVIanJyeEI0bkltR0hrLS1KbFR4SEZYNHVuSVJxRnk0U1RqdmRaaG91ZEF5TWZHMTB1eUJHaVUzdjVucXBoaG53WWlLZ3dZT1BlLTRDQXpRN3BhVGVtRmhnV0JEMXlBOTVhRlNlcm1telF6YjVVNnc2WXNfd3lnUEd5dnlPNVRXdjlz?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T11:47:00+00:00",
+      "title": "Tesla Design Chief Tells Airstream ‘Let’s Talk’ After Musk’s Camper Remark - Electric Vehicles",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT2Rlak8zUnNfYVhGRmVTcmVfSVZnb0ZrS1pmbmtkT1FnUUNtZkJ5WGRCRE9FbmRhbEs4X1pDUHdnWnhLcmhwWEV2bmluTTRETlMtY1pNZWZIay1jOHRVbHQ0TlU1UWdJOGpUR24yMkxSUkhiVjNZamlQZGZKUXlRY1FaTWMxSl9iWUZqa1Q0dkZaeXFjenIxZXoyREk3THdoUW45Sjg0bXQ1dw?oc=5",
+      "source": "Electric Vehicles",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T11:09:09+00:00",
+      "title": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape - Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM0QybTFIWW9OaUo4cWZqSndkNG1uS0Zta1hTMXp1c2djeFpNMkZ5Z01TYUZKV2pUWDN1NXFybGRUaUpyNTNSS3VmUUdaQ0NRWlR0VE5mc09uOHB1TThVZXBVMzE5RThtMmlERktCTFVTNE9lUlpQcFJRbTlNNGY2R0FB?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T09:35:00+00:00",
+      "title": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0puRlY5cnpraVJSeWl5VlhWazRmQXNsZUl2NVF1OUpOcFZTTnNTaVBmNGVBcHNtTDlrSGV0QzVzOWJXemFGcTE0bm9EcmtnSlkzM3RsYjRoVlprV0RLcFVBczlScTJwM19JQnhDTElGcVlUWjJZa3hhRTgxREM2Y056S1ZhOUhjUDljYjBHN1dxNzdKZW1Va1FiZkoyYmtOendxU3NB?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T08:54:11+00:00",
+      "title": "Tesla-SpaceX Board Ties: 5 Directors, 1 Musk Conflict - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTjBuOGZPWFRSRWpqeURPbVlEX1QzUEJJSVQ4S1U1b2xiUHFucHlnN3dvTXJ1b2ZTOUpIeGtsRnd1WG0xV2N4d3dKazhQa3EyUlFYd0pDQk1CYlhqVGJUS0NlbTNnQ3ZnNzgwaldHZkxXeTV2SEpFZlozc3pkcWNvNW1FeElna25FZ0lCZzN0U1M?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T07:50:00+00:00",
+      "title": "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaXd3MFZpX2hfNzlXSDRnNWNndUpSVWhSVkhyQ05xc3ZoRjZSVkxiYzJQNDF4akFwV2xZVUxreUY1eGp4bFJEVVY1bFFEdEx3cWpnLTdfQlFXUThUTTBLQ3RYVzZ5Rkt4ZUd4Y3dUbW5DcGctNXRzUHVjbFFMQThCWERGendJdGhIcm1OV29pdjBGTHhqMmtn?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T07:30:02+00:00",
+      "title": "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdU9FNXoxTnFzZ0gtcF9ZeXlDSkVPV0tuV1EtdFVseFc3ajNQd2tVNDJRemc4LW9HQXBpNWhJYWZ6b0RPeFptVC1WalF1eDVlNHdYTFQtVUh1SWY3eFcydDd5VnhLMTV3SFhOMjRKX2RGcWlGRnl2LURyMFNkSTJ6anlpa1NLTlhaTGNwdEFMMHlIUnprSmtTQURsZlZjUDBBSVFMUThCTnhzRW14WGd3a2M4bDU3QQ?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T06:42:00+00:00",
+      "title": "Fiery crash injures 5 in Vancouver; Toxic smoke from Tesla triggers evacuations - WSMV",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN1BFT09ZaXF3ai1RMUYwWkNJTURvVzc2Q0hmQ0laT1VaYTc3ck91VnhsWGVITjJxNGZ6cGE2R19QWUlWQ0t2eGJfNUR6bTBjbFJ6Mkh3c3Iwak55UDRJYzY0ZzZtVjZ1N01ibzlQQVRWc2UtQ0NXMy1qMTk3ZmtLb2hSV21ES19XS3dkRHVaODRDVWcyWTVZS2l2a0ViZ0tyc2JIYi1kY1B3Wk5pWmc?oc=5",
+      "source": "WSMV",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T06:42:00+00:00",
+      "title": "Fiery crash injures 5 in Vancouver; Toxic smoke from Tesla triggers evacuations - WTVG",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOFVRQmxxYzFMMlhEQ3ZNbGpqYnllRlFidEEwMUZ3ZkxFdG9CYV9fcEtiSlVTcG5RR2w0SmNqai1hMU5hc05EVm84SE1RYi16bWE5WFBrU09pMjNWc3k0WnNQUXk3RHNEdHhGWTJTSWYyMTcxWEVMWVJwZnQwOEJFbDZnUzF3aTZwOXZoSkNGdElWUm8wNWktek5hb0psbWVmSVVYS05xTVc2THJxcUVn?oc=5",
+      "source": "WTVG",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T06:42:00+00:00",
+      "title": "Fiery crash injures 5 in Vancouver; Toxic smoke from Tesla triggers evacuations - Alaska's News Source",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaURYeG5pRUxjOXVPV0ljRlQ2WFAyM2FMOW9GV3lJZndMaEZ5MWhuX3djeWJzR2Y3UEJETzdsMk1qSENjOW5ZcGg2RFhHMWxYUW1ob3F0QUJETmlNeFZqZnlMR1FHOU1yeUhnRm4yUXh6VDh0TXhGWlRXWVJ6dnRMVWJELTNJcm5ybVJ2OWh1dlBPTEM2YU94bEVzQlZPenlZemRZSHE4RXFwbjI5cS0tcF9aRDJpNThvSm9vMnNMOA?oc=5",
+      "source": "Alaska's News Source",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T06:42:00+00:00",
+      "title": "Fiery crash injures 5 in Vancouver; Toxic smoke from Tesla triggers evacuations - AZ Family",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRlhydlJGVDA4Y1pOVEV4ejV0ZElLS01GOUpGa2Q3b0Y0RVYwdkdWemNTWVkyLXJqMnh1TjBQSGJjRVpYay1rQ2ZSZGlHemQ0S1JTYUFjcFdjb1k3QzZUQzMzTmppcU9jbkdhTWlWN3czVmR1UUoxQmpWcjNKWWNadUlwOEMyWkJodUlGcXJNMGllSDhzVlgxcERYUmdJaW1CYVRDSTk1Wk1pTkpGeFQxU0s4UQ?oc=5",
+      "source": "AZ Family",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T06:42:00+00:00",
+      "title": "Fiery crash injures 5 in Vancouver; Toxic smoke from Tesla triggers evacuations - KTTC",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNXzFzNmtMQ2E3UmROVGtlN1dNLVVfeGliTmotbXZVUjRJUzQ3bGpGazRfbHljWUNjaTJuMV9UNkJ5d2tNMkpmZFJZNWFPcGRBMkxWc2dBRnVFSHBydF96b0JwOTJnUG9kTTMzNkUtbUlBVi1PWTJtY1p2bi1XVTc0dUR0SF9oSTBFWGxraFN4XzhlZFdoRkhLX0J3XzA1Mm02WU9pc0FaMGI2ekE1amc?oc=5",
+      "source": "KTTC",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T06:42:00+00:00",
+      "title": "Fiery crash injures 5 in Vancouver; Toxic smoke from Tesla triggers evacuations - WLFI",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY0VieXd1SGVHOFp5WVlhZ2JUM3R4TGY3YVhGa0NYQS00ZS1Nb3F0SjlweWgzMEJ5aGFidUtySEdKeExNMVlLcU9BNWYwRU1Gb1pQeVRVbGlPeE1MSHdSbllQTDh1MldRSnhyM2tfZjN0ZW1mVjQ0UWI4UFBWdlVKUmloNmVBWU5YY3ZRUHFTdllxaVZsQVdGNF9yV2pUZHE4WG1UdFRJLVhGY1JSZ0E?oc=5",
+      "source": "WLFI",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T06:35:00+00:00",
+      "title": "Fiery crash injures 5 in Vancouver; Toxic smoke from Tesla triggers evacuations - KPTV",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObUZCeG1FbzJQVjFyb25qdldfaWMzU3gyZ2J5UFlHLUNnaW1zM2xZWjQ0bFYwUGNRemhHMVNXa2xQdVVzSURpME1HR1M1NkpaZnRiYVdRenpocVdNUDVBMlJoTVFEREJhUlVkWXZhaTZTVXl3SmFrMjVVT0hCRVZxajdBMVR3Q3NHNHhaeHcyTTdUbUQxNV8tNS01ZzNqZTRzZVBWUGNiV3RtSXBPcVE?oc=5",
+      "source": "KPTV",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T06:19:07+00:00",
+      "title": "Tesla Cybercab Rollout Meets a 56% Operating Income Drop - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRkoteDZTQldqSG5VOEc4VDM5Z3pGTEw2di1DT29JX3p3SmRQbUFHM2ZYY0prdlRwODhNcTY3aG9BTDBJY242T2dwaXNOYUNRRW94cWVKaC1RRTZMSVhzYm0zNFBDOVh0eTFlLV9zRHBMMXNwQVBqalZ6TXFMOHRIZkEwT3l6WVc0Z0REMWZmSDU?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T05:31:37+00:00",
+      "title": "Tesla fire prompts road closures and evacuations in Vancouver - KATU",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXY4M0dnVWZwS05EMk1TRkYtYXFJbFl3OGVPbF9XOHlGem04cnNETHV2bVhjZzlpTmNwb1BEWjl0SXBEejB0M2dfWTBlMERZbm9OdjN2Vk5FVFg0cEFGbUtNN3BqRVdmOUlTVUtXb241ZzlHeHpuUDB1R3BzSkEyblc3LXI4MGtVREhmWmlrU0Y3RkU?oc=5",
+      "source": "KATU",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T04:37:00+00:00",
+      "title": "Tesla Stock Climbed About 23% From Nov. 20 to Dec. 3. Here's the Price at Which I Think It's a Buy. - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON3VOanZrdVIwaWZHYkdHdHpLcTMxaHQ2TzZfWjhYa1NHS0tyTVZ4czE5X1BDRllCUDNxdDlrMXNGbnlubjljMkVjS0VtUHdvek9fc2plM3VSQjFfelpMMzR0UGpxMFhZMm1pZllpVkFFbmszeHMxWkpaQzd4Q0YybzdyVDVoTmxrWXFIWVZSNUdRcnc4VjRJNC0xT0ZjNTN4WG1wMVJqajhGZWc?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T04:30:00+00:00",
+      "title": "Will SpaceX Buy Tesla? Gary Black Sees a Year-End Deal, Warns SpaceX Stock Could Fall Up to 20% - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNREJNQ19TQTA2RVNTLU1xd2g1X0o3R3lqaVdxaEJKZ0JwOEdYeGFrX082eDdDV0pmQVh0ZmFpendEbDlJSklsQWlJd0tMZmN0Uml4Nml3cWtCTHB1R0c1TXllZDNMVE5TV3A0Ym16alpiN1ZLUXZxX2Y0NFBidzhFZ2NhZXZJZXdDWkpDR3cxV2xBRXVGNUNr?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T02:58:15+00:00",
+      "title": "West Oakland residents protest leases to Jeff Bezos-backed AI startup, Tesla at American Steel complex - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUQ2eE9QZTNEcGE4SU1JcDgtUFhvZWswajg0djJjTGtLNHhLZEE4NVN0RzNpQ0REbHNXSXoxRVA1eXVMMkFPQkZ1VUtrWVRrWktYSlMwelpad05Ja2paWDF4bEVKVE1QdllKd3UzTU5LeVBPWXJOZld4bjQ0ZGh2UFE2YkxkNFBPd0Q4MHdaeld6dFNxaUtRc2VzUnhCdkk?oc=5",
+      "source": "CBS News",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T02:24:00+00:00",
+      "title": "Roads closed, homes evacuated after crash, Tesla fire in Vancouver - OregonLive.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR25aaXlDcjB1cm5kNmNkczkxdnBKWGtFOEpqTTNxY1p5TlBmV0hndHNJR3Z1U1RXSEJUTmpGR3FGVk4wUWdnQk5GZW1iOE0yQXBlN0tmUlRIOXNndVh4NlJYTVo0VGFCbEZnM0RwUmowVjMzZGhoTDZWM0YtOGJHbVNaQV95Tkt4cG9iSVdBd0RNSVI2aW1SSlhIVUprU0Frb29tRkpjUmRRZUdNeXZDR3dyT1NNNUdT?oc=5",
+      "source": "OregonLive.com",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T02:09:40+00:00",
+      "title": "Tesla-SpaceX Merger Talks: 2 Committees, 0 Deals Signed - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1ZjbUxRaWl0M05iVVZUdXFvaUdPb3Y2MUYzejJaOTd1SE55OWpOWDlPY1QwUEpjc2hiUmZxVFk0RjFiUFpjVGdvNDJkeG1OaE14bGVkS0NLWjNMWDFJRWJib3NIY3RUU1VOVUxMWmtYYnh6YUxMVFZCRVJVM3dsRWNtTktWc0dVVDlTT2FHUjRhejA?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T02:06:36+00:00",
+      "title": "Tesla Optimus V3 Reveal Date: 8 Months Late, Still Unset - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMGlCdHR0UGVNSjdpNVdkOFBUUVZPMy1JaUZiMzBjRVZpOURFanBpVi1yRmVxeVdxRnlCN3FZMXBEaWwyTDQtTXc0VDc5Q3pYcUhlX2ZtLXg2dG1JQlYtQVBzbUhtTjg1LTh0anNMMjhoT2NRX2JKVWE0WDFtT2VSZ3dTUll0TTkyWmc?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T02:03:56+00:00",
+      "title": "Barclays Sees Musk at 56% of Votes in Tesla-SpaceX Deal - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVzdZOFFqeWpncGNwQnNYQnF6ZV9NZjV6X2U3YzNQOGtJeDJLY3M0ZG5TSFZpOEJ1WkViUVJsc3c4WFdUaU5TMWt4NXVReklKWXJ5ekJ2dmgxMjFydS1rR1BfRWJiZW5aajBVX01sZFdkNE42N3ZrYy1OcG00UEVmSVhIYkNTUy1acTd0T01jQ1hJaGJfRXc0dE44Uk05RGRPejJSZjhB?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T02:03:56+00:00",
+      "title": "Tesla Optimus at Battersea: 2 Days, 13.5 Hours a Day - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFY1bWh3Z0RPSTZwS0UyN29VMzg4OGY1ZnJPRzhnVGkyTHdOSVh4STlrRFJ5OVotMFVjX0VIUHloMGFlNGVKVGNyeDViTDhzNzhxMWZ5WEk2b25nc1NYQ2ZDaUVlLXFDMWtZSFhOeHQ5ZlZ2ZDZwLU1zOHZwWXJScm5kY1RIM1hWNlBWWWJkcUU?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T02:03:56+00:00",
+      "title": "Tesla Cyberdiner Heads to Superchargers, 0 Sites Named - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXdtcTQ5VzF5eXJBeTBxTHlPYXF3aUdtTnljWkRUVnlPZVB2R3R5ZXplYUp2MzhBQTBPX1JxdHd1UmRIeDlDamdmSWlaeFpPeDZUNjVjeU5jdkF6c0RXRW0tQVdvQVljRHRJRkJwcmt1d1VWODJTVGNpRURBeWpZbVlRUXFFV3hoVENVOEpBTzBMdw?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T01:59:20+00:00",
+      "title": "Tesla Robotaxi Austin Zone Grows 56% to 690 Square Miles - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUkdWNEFPYnMtbTk0UE1HaE5Xc3JsYko2eDJkV20xQlZ5RkE1OHFhVFhINzZLbTU5Mld3WmJpU2ViRGFVaHpVaWlYdFlhVmQ2MFl3YTZpaDE4alFZemY5ZDkwcVhDaXNQRWVva0pQWTk4QlBzMmNHVW5HajkxcjEyTC1tUV9uSWNoVUpULWZqQQ?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T01:43:56+00:00",
+      "title": "Tesla Superintelligence FSD: 400 MW, 0 Launch Dates - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNElQZnRxNTZsWUdCUHY3ZVhuYzlhNk5zMGJXTGxRWmpHdXlxci0xN2xKUEdzUERrOTBaMHpuQmY2M1UzLVI0RFE2WnJvZHlPRFhCVDdBcDFaYkJYQjVyaVZjYVNHMUgtX2Q5OFItVDNHLXRMcUk1QjlaSVJJdXlaUW8zLWNKUFE?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T01:37:48+00:00",
+      "title": "Vancouver homes evacuated after Tesla fire from serious injury crash - KOIN.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTJqLVlNTjNPZ2FoM0VnWEtxOXJkZEdDR2Y1aWZPV0NYYkJ4Y1FoZkNibXpUbzA5RHJab04wc0J6Mzh4UE50dkUwMHQ1dnFGc29jZmU0bHZJdnMzbk1WQmtWS080UTNzV0p6M2FXSmVTWXhaMHM2LU51T3drM3djM3VkcVJfOVJkcnBzbmlsbHBUZndrSk4xWkdKTF82N3pjQW12WmtGZWbSAa4BQVVfeXFMT2RFaDduSk5lQzAwQkozR09EX3V3THlZdkJ6R3UyNTVLclpfR2l3WExPQ3Z2NEFITnc4UXhwaXF0TWY4TzcxQVhYOEF3TlMzTjZBLTNkeE05aHV5aHVQRkIxYzVNTkJYU0xEbkpPaGh3WWpVRTQ1OWZtRkl4OTRlRFdWMl8zYlZTekJqdTdhWjN5ZkM0QWFfSk5zVkRYLWY1Y1l1UTI2OFpYUktBNHRB?oc=5",
+      "source": "KOIN.com",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T01:30:00+00:00",
+      "title": "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN09hSm5abldvVTVNMXRiSHBkTElqcDNuVHp4ZEdWUkpuV1JYNUpheDY3NEdGWHhOUXVFTDN2X2djVFlfX3VOcFM5ZkIxc3lFR2tVS1FiRnBZRDlxc3FOWGJYR0NPaENKS1BaLWhOdFVwUnZyR1pLQjhoeHVKZ0FUT3FSaWhtcGhjLUZwcVBqcFEtc0h0VnRB?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T01:25:00+00:00",
+      "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFlVm9yZUNibm9uS1NhT1V1QzJIbmpCd1l5NjlDeGFhLVM4WHpxekRRNFpubXZvYWdFOWpfZWFuUVM4cjU3Z3dWdl9ISVNWWVJ2U2c3NEZQcmJseXJKcGdwdkVNQnJsbmQ2b0drMEJnMUl6TkV2ejEtRlRSNXp5QmdSSQ?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T01:08:00+00:00",
+      "title": "Tesla And 2 Other Insider Owned Growth Stocks To Watch - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaE5zdG8wVHZwUFlMYktWc1A2UFlUNVM5ZThWVzduN1ZPY29LeS1VNlkwUllYVWM1V05pRFM1czhLWmhVZm5RdV9nR2NTSlUtVjRHUlRnRHFYUzJ6SWNUSmhobFpyaWNLY2h3eVo2WmZPcW9tSVgyR3pneWdLOGRJMjVQNGU3NDhRc3NmVTMtb1pNYUEzdFJ3?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T01:05:00+00:00",
+      "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUZEZlJqdGdUaXh5TDRBZ1l1d05ETloyd0dtTktCdEFUQzBLbFNMOFUzbThOUGczd1BXRzhsN1ZXaW5CTHJfRWprMlhsMERJWEJuVFhVMDNoSlpXT1pBUEZNajZqNmVLYjB6a0V3emhEWGVTbDFEUF9DMXJKMGh6WW13MDlXZ1hQTEhtcV8zTVh5d05mVHRxZXZKdVlSYW8?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T00:39:00+00:00",
+      "title": "Fiery crash injures 5 in Vancouver; Toxic smoke from Tesla triggers evacuations - KPTV",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGtBSXVDcTlSeTJXWUg5bTdiVXp2UUhvcTBkMURWSW96Z3dOMzZ2VmZ0VDhrWFNhaWVXMURGY3JDTTNSYW15NldlUDF6UTA2NlBYUlY2cEQyOW9mcmNvdnppQVd5RWlqWV9kUl84WENUZ2U4Z3J3SkxJVkVSR2tGdlJSZk10cnIxUm5mN045U2M0SGNjTW9iNVloTVUySi1SaDZkNVNB0gG6AUFVX3lxTFBmd2V1amZKVFkyQ0tBNE5JZnptNWdkU3Bxd2VnaGx1Tm5KMHh5aVlJalk2dHVDTDBVZGVDY1VNbmhON2p3eEFXb1phRVdYWGJuWV9UNUFBSVFyXzVaS29jWk9ZOC1IMHMxYk82NUlERTNZcEJJZFNPNjJMRVhDRDdpZDZJbUpoY0F5aWVXR2YyaEIxMEpLZ1FpUFRjaTU1Q0FQQXFTemZiUi1zalVRc0FLWXVQV0s2RF83dw?oc=5",
+      "source": "KPTV",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T00:20:00+00:00",
+      "title": "Musk Says “Demand Exceeds Production Right Now” at Tesla. Europe’s November Numbers Back Him - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOWMwcEpwcWprSHBTS0NEQUlyM2pYYzhKTWRwQnV5NWItZWZBNEJ6VmVFM3lCblpCTnpfcWxqeFBWVUc5c1hBSldHQjdTcHpfUi1sNi04bzRpZTAybDVyREJuZjZVRDMxb05FZUFZZGtHNlF1cUNXb3RWSjA0d1lNRGhUMVVXc2JwU2JCS2xwdHM4Q2dhQ2dHaFI2QWNOWU5CRFE?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T00:20:00+00:00",
+      "title": "Elon Musk’s Tesla Stake Has Lost $55 Billion Since Last December. Pledged Shares Fell to 207 Million From 236 Million - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWGJwNlpPZEx0UVVMYXZmMWZPajdPTHlCMjhlNEZSTXJoQlhsODR5OXFXdkhNVHBDRktlcGt5WUdLWkdfbTY4YWdXeG03MHJxR2NGRHI1YVBna2REX24tXzltb2Z1cDJ0ZkhrMGY3bUl1bjRlTnNyY2tWZTV2bFp2UW5kaHB0b3kwVUItbmN2Y1QzQWdFQlE?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T00:05:00+00:00",
+      "title": "Tesla's European Comeback Is in Full Swing, but There's a Catch - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVUtmMGY1VmhkN2pWTjh3eHB0ZGpfYXVhaWRKWXdtQV9TQlZaQ3J2c2hWRnRPbWdwWTJIY01iOUx0NFpaUk5yZnV4cERmenhXSzRwekVXLTRQR2RGOG1PS0JMbkZqLUJDQ0dJbDluMl9MMHVTMTZOUzdicV96N09kZXNJQzRvVW8?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T00:05:00+00:00",
+      "title": "Tesla's European Comeback Is in Full Swing, but There's a Catch - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQWpXdzdySTBCeGZPQ0RHLUttNHNtSUVIZ1Jua0psZUx6aXRrU1J0a0pEUXJTOG5UM3hVRy1PdDBHa3Fpc3RlRWNaRk0yWWNSajlHYmJpZnQxd3Z4Ui1ybE55d2s1RGdTQ08wTlpJencwQ3lPcVJsWVVsNDRucHJpMUNtNWphNEQ5RG1wc0sxTEdJQ25vd1J0SC15RmFab0lmYVE?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T23:45:02+00:00",
+      "title": "Tesla's European Comeback Is in Full Swing, but There's a Catch - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR09CaUwycjB3Y0JzeUZJYlFPb2d6VTR0WHNrY1pJNFZRMFI0M2JqOGRYeG5RckY3dFdkZFFuRngta2FYNG9KbnNYRS1jOWt3dFJYV1k5RWZIc0lhM2NNOFdHTUV3dnNhekNWM2ZGVExQUEVVbFp0YUxPSnVjSFNDa0tzM0R1Yk9pZDRIWElxdlBKNFVoOXJrYUs0Zmx0ZXJ5WVhFazZyS3M?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T22:07:44+00:00",
+      "title": "Tesla (TSLA) Stock Still Looks Expensive Despite Its 68% Run - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUXdkVF9mcFo3T2FZNjZQZ05nZmIwN3NCVDV1NDVmdFJIOXQzU3pJZ1d2cmlZOWVBdkRMZzJuTjYwM3d3YVNURUJyRXRHXy1mOFIwNTBPWkRoVENRNTFBdkh0dVgya2FubnI5cEdQazhTYjI2Q1pKdGp1MDNQNERFcFF4VlBYbXlXRDZua0pFdkZ2TERvaTBYUg?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T21:57:16+00:00",
+      "title": "Tesla robotaxis now available in Round Rock, Cedar Park and Leander - Austin American-Statesman",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUmhVcC1LSWVVeERCQVhyUHhaZFZtT3JLN29JLWttM1ZfOEhVeW91UU9fWkhUZFA4dFhVX21VclFiVWYtd1BMNWpNcDhjVmhiMlBvM01NQy1FaXpCZkpDQm9VUExBNXhTTGVub085YXctM0xkU1BKOVVwVHBvYTA2Qnl1UzV1UE9NUnVmaUlKRUFURUJKOG9Bd0FXczJtNWF3V3c?oc=5",
+      "source": "Austin American-Statesman",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T18:41:07+00:00",
+      "title": "Tesla gets a big win regarding 2.2 million vehicle sudden acceleration recall petition - Teslarati",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MQTVVRExlQmdJa2djbF83OFVETENwZm82X1gyMVZSSlhiQzJsZjhUUzlrUTRmX1ZjLVFNLVpKeXlwWFgzZ1FvYm9CaThUdW1DWUlfX3BfeloxWnRjbnUyUjBwaGcwZ2pKbmNZQW1vMkkyaW54bFk0M283YXp5Zw?oc=5",
+      "source": "Teslarati",
+      "pos": 2,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T17:18:41+00:00",
+      "title": "Tesla’s Robovan Diner is coming to Superchargers, with one big catch - Teslarati",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uczRuR2VDOVZaQm9vUlFVZlZfbHotc0RucndUb0oyVkdxM1BITU5vb3NDZmRtOE9LMGhmbFhtRzZ3bEtJRVRua0xnTDFVcEtSUjM1TEZsM0c2dFhaQzhIb2RBZ2pxSk9wdWFZ?oc=5",
+      "source": "Teslarati",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T16:49:41+00:00",
+      "title": "Tesla Recalls Investigated for Driver Error Claims - GV Wire",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ3JYM2xYaU05eEZDREhSekxSNnpxNnFEZmluRjVjY3BNejdmNlFmeVhRMkhnZndjZEhnZXkwM25DOEZFR3NMbUQ3RURMODJpb2dldWxRaFBXcTVVdXp4Y0NfczdBb3pWMi13el9MX0xPWnMzdnFGUmNxLS00NGROaEs3NFlwUC1LbnZQVFVpdkpZdW5tdk9oc2lMd0FJX2ZXVjlNdnIyR2ZBSGRYTEltSGZWREJKLURNX0NuRQ?oc=5",
+      "source": "GV Wire",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T15:31:15+00:00",
+      "title": "Jensen Huang Just Gave Tesla Shareholders a Very Good Reason to Worry About a SpaceX Merger - Inc.com",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQlV1LUo3RkJxU1pld3N2bzVkSy12XzE3TWZxM3VVVW5ZbWpPRFp1X2FDUmVuVXBFTXZaWVpoVnFPWlMxejROZzl0YVJqUGJ3MjZTR1lWTnpDd0hDblIwdHZDaWtsV0tuX1g1VEdqVFZMTW5kMzA1OEpheVRRVjU3d093SjFJTUpvVzdpT2thVUN0V2cydUN2ZXZEeDJZWjlKQ2tPbnFhVUlLNFBTeWZqSEtGVkdaVERQbk5hcEhJcGk5REpHNzRTN2ExTQ?oc=5",
+      "source": "Inc.com",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T14:33:46+00:00",
+      "title": "If You Had Invested $10,000 in Tesla Instead of an S&P 500 ETF, How Much Would You Have Today? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2N5TWVxQW0zaTBSM3EyYjVrY2hubjF6V2kzaUR1d3RNOF9KdWl1MHQ5Sldtb3hYTVliQTZwUVVGN2drTl9QQU5mT3FUY3hwVm9XcElZRW5BWHZTeVkwWmdZSDhBWHFnblhzWHFWNGlOa2ZOby01a2ZGMHU1bGk2eU1aWHZ5SE83eWI5aEh3TnRqZ3Nz?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T12:34:09+00:00",
+      "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+      "source": "Reuters",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T04:18:52+00:00",
+      "title": "Tesla Futures Margins - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5TVIwaXh0dC1DcURnNnZGbjFuSFgxVDNjOVBCOTQ5MHM5YUJvU09YVU5fSEd5Umo4cmZWUjNwSG9OUjlKZnpBRDdHLWRyRm5NVElmLUhlVGFDZHVvSUhpbDZ2VXEwZ2VQTVZRbUtHQ3B3YVhaWUl6dlRUYXdyZw?oc=5",
+      "source": "CME Group",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T02:03:40+00:00",
+      "title": "Tesla Raises Launch Series Model Y L Price by $2,000 to $63,990 - BASENOR - Tesla Accessories",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlhSaGtDM2hTMk9kZ3Y1ZFk0cHF5dWZZXzNBUGwyR2EteGJFMWN6bHA2VEZucDhZX3plWFlOU0EtUzVvV3M1ck9OZlhDRW9qdXRYVWp3dVlSbUc4bVZZZVNmUTR0c1pxSkt3T1kwSWhIbmQweDVrbFlBU2JfdTU3clRTSFZvWVcxVDJnYUxvQjFyMzJBNXRNREx5TEo?oc=5",
+      "source": "BASENOR - Tesla Accessories",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T21:36:42+00:00",
+      "title": "Tesla Cybercab Deliveries Will Start Later This Month, but There’s Just One Thing Not Yet Done - Car and Driver",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5",
+      "source": "Car and Driver",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T21:25:00+00:00",
+      "title": "Tesla’s Annual Meeting Proved It Needs a SpaceX Bailout - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTEFHWVdoU3o0TTgtTFF1X045QU8tdWtqdU1QOHBVcWloQXhJTWItWjhpT0VqdDhOc2dLMFlxM3hydGhTTVlIYWxKVzY3NVVPTW5ZVlhleWFZb2tSN3dqbkh5RkJSSVU3WG9HM3FoWXlGbFB4bUhqeUlzb3ZDNURrY1p1bXFvV0I4?oc=5",
+      "source": "Barron's",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T21:19:00+00:00",
+      "title": "Tesla Stock (TSLA) Could Command Over $500 in a SpaceX (SPCX) Merger - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0Q5ZDBQck1pTFVXVWd3WWU0bE1wVDRKUDRXSkxnQjZXekpYbVJNeXhDcGhJZFM2ZlhTa2hLMlNZTE5PYXVqakhpRUs5TFRYQ2pvZVg2bm9laG9NbnJZM0hreUVkeXBIT0ZsWXFScVh3YlB5d0hhVHF5dFotblA3M1lvb2pTUGJnNHd1d0VsRG1lbjhJVkktMGNjSQ?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T17:49:43+00:00",
+      "title": "Elon Musk Loses $37 Billion Friday As Tesla And SpaceX Shares Slide - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUS1tQm90OUktUGxXQ1lEUHNIZ3l1SG15QnEwWWd6OE9ZalIzdDdCV0tZWmNNLVNNUUxzRExSV1NWRl9DODMxSU5FajZmRkRiZW96V1YyS0VPMW8tbVVCa2lXem9RZTNUR2k3aDUtdFF6YjZyT2hMXzZfczdrbWJldlFMc2ZXRnVHRmVsc3ZaSkxCbnB1bGx4Ym1SSF9Nc3NsTl9neUtjcE1VRUgxZ1pBalBwWW5rdU9LU2YzQg?oc=5",
+      "source": "Forbes",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T17:09:18+00:00",
+      "title": "Tesla's Optimus V3 robot is 8 months late, and Musk still isn't saying when we'll see it - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWW5RZU9QcEZmUDYtXzVHZllSNndQRnlBcEo1TWMyODMwNWhOWUt6dXdZUXUtZXFyWDlub3I5RjAzSE9lUS1ET2FlRFp4b1YtTVJ2SzdqS1RvS192VS1qV09pRksxaXBMYWZTWVVra1ZGN1dTOHRFU3A3blVhVFA4djhHenJrV0NCOG1BQm5sN25jTUU4U2MzWVcxa0xKUmtXeWlpQVdWNklJS3gtRDZVM3lSMkQzX3MzN3RpME56a3o1T29UNnNwRmRud0hWREtMcmt6U0czaE81RVZBYUd2ZUxR?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T16:26:11+00:00",
+      "title": "Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbWdUMl80RTJvU3dpeDBPZXRDYVcycDVUNnBCTXQ0N3VvU3UyQWlmOThub0ZUX21ZazIzYkdlMmgzOHpWaTItZ3hyZnlaUmdBVTVtWm5CTFp0bW4zaTZqcVpKOGpxdExnMHc5MFdLV3RDMGFqREpkc0J1TDlyRC01UWRkR3FvRU96ampJdGZYUS1HUGU5aXc?oc=5",
+      "source": "Reuters",
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T16:21:56+00:00",
+      "title": "What a combined Tesla and SpaceX would look like in one chart - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmVEZHBGTVk4eE4ydkVGZ1RKZXdFQ0szUHhsWUFSVjd6LUx0am5GbnFnTk5YMGZGRjBuYWJYMGpPY25kbkoyWlZ6V1FKbGQxd0ZVWExDWmJ3TTdyNXhfT3pCTXBrX0lVMkkybC1jMFZobEtlb0lYR1BLN0ZVNElWNnFIWVFMMnBsWmJzZTZkWkx2SU5YUks3M3FlQWFXdFNGeXFSUmEwcUJDOHFTaHdDdVVPZzFXVWhJNU8wR0tB?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T15:09:44+00:00",
+      "title": "France to support authorisation of Tesla's assisted driving technology at EU level - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON21vUzNGNFdtWFlfN2RYN3VTNDVkblZiUTJWUlYwN04xVi1JbWU0V2F0aTItZjFJbWczQlljM2JvalBOV2NhNW9KRmFxWkUzTnhxb25tSzcxLVFHS3JTeGdmbUdTSXJvSzJwcDY1QVhnWHY4WFFCWVItYUdsNkdnMVF2ZWlzeVVUVU1SeFlERHZSelVPQzVNUzM3RUQ1X3BsMUU3RVBxLTV2RGNQc29CYjE2MGs?oc=5",
+      "source": "Reuters",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T09:44:14+00:00",
+      "title": "Tesla leaves shareholders in the dark on potential SpaceX merger - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXAydUJ4bzRnclJsSVpmQ2RiV0NXaUhnSndRZG9STngzQ1FvRXhCQ3NIeVExV0loYnZrWHJrS3AtcHBaSnN3UnpGdDhMSjZBRVlJOWpjSE1Qam9GU212Z1FFOTgyQjVYdzVqcENMaTBKQXRGNTVob0FyVVJrSDg4aHd5cDlaZVc4SFF3THZpbmFJcUFEQjZZajVpUGFDM0wxYXhjYTVrTTlvT2d4cXBBSllUMnMwcjJYU3RKM1hwanh2UQ?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "title": "California Judge Likely to Rule Against Tesla in Racism Case - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVhzUDJ2bWNlYzBCU25sVEc3M0xlY3FFV091Z0c0dzZ5SGx0M1plbzhQVDNkNUg2Y21zRURLSnVSRDBFTzlqRV93QkFNUFdXVUpoTVlBNkFCWEJsTzVORkthVVF2aVNQTnlHcUYxQUhVejNNQ3hTeHlxWkNGREc3UFhCUlhVYjA?oc=5",
+      "source": "The New York Times",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T03:09:00+00:00",
+      "title": "Should You Buy Tesla Stock Before a Possible SpaceX Merger? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGZaMlgwcXVfNEFYWXJwX3pKMWlNUHh3aUg3LUg2MVJBdzdiVlRWRnVvYm1jd1BvbzFjWGlTdklYM0F2S005eVkxNzlsNWpOQWRka2NFcnNwNHY0cDhzbHc2TERrUE5kd0gwd3J6X1ItZk9GMHNqVkhCalFKejNKb2t2WEVrUzNxYWNVaUdlckVQN04xdnROWG5OTGU?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:38:00+00:00",
+      "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’ - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDN6cFBDTkV0ekc1aFV6VzJobW15bWJlTk44MDFsVmt0Zmh2UGFSUVVuV1ZQeTMxRkhvbWVDZlR2UTl0YzFaSlBuVzB1aWJCWDd2czNRLXNGQVBUMDg1SWRLSkpOSXd3c0l0SDlpZXJ3blVhd01zblM3TlhVYU9CbkxhWHlXX1hfblZPRU5iS3htVFF5QzgyZ1h5alRDY0E2RW0xZDZJc9IBrAFBVV95cUxOYnVtYkpiVllpRXIycmhyeWwwbkVPU3lqMkRxR0RVSjlaaC1QbXpndTVrcTBhek9aeXZnY3ZqQ0ZUME9TdVp6dE1XQ1R4czVGQVkzbFFnMHJZWVJpVkxpbHZDWnFHX0NiRjJTdUFHYWhpNVJmNzEtSGxFa1l6NVdLa1UwaF8yS1lWb09xWHdqZlBVc21LUG5WVkpsS01uVmtXUkxEYnFiOVlHZHV4?oc=5",
+      "source": "CNBC",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T23:23:00+00:00",
+      "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most - MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdE5ZSlJyZU5vOWlLSnpLNEh3WG5kYlMyb0tFdW1GSmUwUWtRYXBYQ1lyNExtQ2hGQ3pZYmhoYTlud1FSZ1RMWVVYaHRfUTF0RTk2NHJOb2prZHJ0ZFkxVGxlSjZTMXhUS21WanZOU0ZCcEtGSllKSmdCVldRcjdDQmg0aVE0eVRHQXdQckNnTEVXRDBmN283em1va05UYUtfSkF0NWZuX0cyVTdPOWdyUzlWY0ppUTZhX1BqMG1FYkhKdHFSaTdHNzkzZkJuV2M?oc=5",
+      "source": "MarketWatch",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T22:38:48+00:00",
+      "title": "Tesla could owe millions after judge tentatively finds it discriminated against Black workers - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNXzNBSTM2RW5BS3FEU0pBSk9maTVISTVnXzB1NkxpeEpqQzhKTWx0RVA2SWhiWDNSMXpJaVNTR3JsT1JZLWI5ZHl6SVV5dEJ1aTFhRFdVcVRPcl93aGJ6ME1MaE9mTUtGUmM3UTVYbkEzWlRvcl8xZGZpaEFfUkdoSmJPX2NOcmZqZTFRWFc1RU9DRm9paERrUHUtNnB6NFF6dEdyVG1TRUs4OHQzWERpY0dTSTBYTWgtSzFfWFhwOHBBZV9KdUEzUm9KZlphS3V1bXhSbQ?oc=5",
+      "source": "Reuters",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T21:48:00+00:00",
+      "title": "Tesla Annual Meeting 2026: No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94V0ZrT0dVTG5abFJWLWhJZ2R0YWo1S3RJR1BVcFl1RTdPemxxSk1rV0s5Y2dBV0F1YUhsOTQ3LTJjOWJvck1nUEJUd0ZKMG1HNFN4Qmw4T0JuejBoeFY3RWpjVk1CcXpKdU9wM2hiTjlGU09ndnhoZGtuaGg3NE0?oc=5",
+      "source": "Barron's",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T21:36:46+00:00",
+      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVHliODZTc1NMZERUUkFoS0FldElBWEZYOGpEQk16TWNtUERwdVAwc01aaVBVMjN3MkpxYXJ6V2QzTkxOaS1SYktld2dsVDhhX084ZTJNNUbSAV5BVV95cUxNRExUbjFyTGZuSnhLRk9JZXBaUk1hMHhOTWktVXVDYjNiTDA3dTVQWmY3dXpCX0F6Nm84dDNwb1A3TVkzM2lJZkg4UTVBYWZXa1RITHgtT2xxTkxIWHNR?oc=5",
+      "source": "CNBC",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T20:08:17+00:00",
+      "title": "Tesla and SpaceX could merge by Christmas: Report - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmNMVzE1TkppcFF0T05DVE05R2VTRnFzY2Y5cXYzNkZ6QkdOWUs1cmtuUVV3MmdnTTBIb2NYNTNZaGhyeW5YTGZqQzNaanR1SDBDb3NWSGJiZmlhdjVuLUh3SXJfclNrSE94YWczd1ViQ2pQblZVR3dlaXdqV3VRUXFHNGRBN2dDUGN1UjJCLTZOVGZEak11YnhXVzNzMllRYXZVTkIxQ2h0QS1Y?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T19:17:00+00:00",
+      "title": "How Many SpaceX Shares Could Tesla Investors Get in a Merger? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVUtdFBYY1p5RnltLXFfbGRnaHZVcHNkUlRyV09iMHZ6cFY3NGU2dUZDODdhd2NCQmE1SFAwS2hxekFraDZES1JLYjhJb2xGR1RTV0pfWWJ3N1h4MUpzSEFzelA0RW9aZl92Q0I2YlNld1hDcjRid3dvY2JSZ0lnVTlJT3lKaF9MMHBCOWtTR3E?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T17:59:00+00:00",
+      "title": "Why SpaceX Stockholders Won’t Like a Tesla Merger - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OSkpzQ3Zrd0ZkT05BdHU0aWl4TWYtRXRTeDRDNF8tWV9OcmZobVFQX3Zfbk1XdkVYMjhLeUtld0t5R09EVTNMT1k3TUVnR3BoNWt0Ri1Hc1NqNWozNXF1S0h2eXhiVWtpc2FzaXNkYWplQ092N2FsRWJpQy1ZUQ?oc=5",
+      "source": "Barron's",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T16:24:34+00:00",
+      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9STUItM3BGWlRpNVhBZ1hpdUlfOGtIN1ViVm14Q1RWZ0dWWHFZSF96MDVqOUh0SGxuUVlGN0JYc0pDSVJmZm1DUV9FXy0tcHhGQ2FJTUI3MW5LSFRvSkhNSFFIeFFfalRBMW5UXzFR0gFzQVVfeXFMTl9tOTRLcmZGLWdiOGotZVBEWWljd1c3ZEkwOGZBcHhDaklJcXZQR3ZoNXo1d2tyM0NEQWwybVZpdWhPQ1ZHTHJ4MWdvdVpKbmhHclV2ZVV5Sjdhc2RGOWhKZnFhZ0syZ1I3T0ZUNmFQWDlRTQ?oc=5",
+      "source": "CNBC",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T16:00:00+00:00",
+      "title": "Tesla, SpaceX yet to agree on mega merger - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
+      "source": "Reuters",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T10:05:00+00:00",
+      "title": "If SpaceX and Tesla Strike a Year-End Merger Deal, Here's What a $10,000 Investment in the $3.5 Trillion Combined Company Could Be Worth by 2030 - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd29PdnhnWElySnZvZGlhemdoVVJXN2hMSGtuOFBBQ05Dbm1GTXNwWklIcVhFNlVmWmtSRzVvb196NFk4cklfc0Z4dWlSMF9GQlB1Vkg4ZGlBLWNwNUJmQTAwUHFhX1FyU3NKZ3l5aFBuWWg3Y1A5bnN3eXduYXllZVZSMnU5aVAyZnFQNkZKQUl3U1NrQk5OQmliQ19KOXNNWC1zb3YzUzZEWTMtdUl1c3VrTXZzNG44REFn?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T01:45:31+00:00",
+      "title": "Salem man pleads guilty to Tesla dealership firebombing - Oregon Public Broadcasting - OPB",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU21YQWY1LXY0eXlKaVA3RmhBeFJ5OWtxMlR3cDJPY09iNlZ2NndMVmszd1BsWmFRcGE0OTEya1ZJS3ZhUmMyVGcySi1fSkZmdUx6d2IyeU9lS216TTdiMDVpLVdmZXZvcTQ0WkJhU0l1VlRGUXJtMlBEeUNiYlhCSFBHV0x6VndXaElZ?oc=5",
+      "source": "Oregon Public Broadcasting - OPB",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T20:24:17+00:00",
+      "title": "Office of Public Affairs | Salem Man Pleads Guilty in Firebombing Attack on Tesla Dealership - Department of Justice (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY0hxb3JNMFhGazJmX3BYWnk5c2tmeklNcTVxdzZ4VGlkUVFnYldUd3EtUndRci1SdlpKQnluQjQ1ejlabVZmN0tET0FGNHZ3TlYyVWhqZjdhOFJQTFdTVXRMWC11OHEyYnhCcll1TTBkeEtYdDVCN1FzOUlqdzRfallaeTRWa3lCZ21DWjFGSDA0ZWtL?oc=5",
+      "source": "Department of Justice (.gov)",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T17:36:38+00:00",
+      "title": "Tesla Model 3 Is Edmunds Top Rated Electric Car for 2027 - Edmunds",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWVyTmtscjI3RENpLTc1aHU4YUprc2NFYWx1aW5sM1J6eWtNZ2Uzbi1ZMHBxaGsxRk9IeXpkYnBteFR1ejQyNWY4ay1sNEY2VUVMWklTTnR3anVRUnpBRllGZHV4ckg5YmNxV1ctXzJMV2NqS1dFelhXR190WUlKVjJ0UElRUQ?oc=5",
+      "source": "Edmunds",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T15:05:00+00:00",
+      "title": "How Much Could SpaceX Pay for Tesla Stock in a Merger? - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTRW4xVjBvZU5SV0ZqYTBjZHZMWmN0aDlYRjB2RFdNOFlKdFZZV0xrcUVMQzVvS3FQMUYzempuZzdYMURSUUVLTTlrcUxfeWVLQ3l2YnotVXlzbDk0dFl5enhfS193RmJMWHBfczhKSHBkOER6OXpjS09ZWjVGZw?oc=5",
+      "source": "Barron's",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T21:09:00+00:00",
+      "title": "Will Tesla Stock Hit $500 in December? Here Are the Odds. - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UVlM4RVFvaGVCZFIyLVNEUUx1NS1vV0JwZktnZTM3a0FHMWRBeUN6eVR3V0NQVnhQWjJUMV9QV01tUTJVZG10Um1PdENpNWVVbHNHemJIQnhCM2JRSlhJU3pKcTZyc2J4VDQxclgxS1JnazFaZmNydURuX0xmZw?oc=5",
+      "source": "Barron's",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "title": "A $4 trillion SpaceX-Tesla merger looms—with choreography to sidestep Elon Musk’s influence - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LTzQtU2NMUkEydUg3cWh0SjRKV1otTnRFdzE4Zld4bXROV2hUdmo3aUtZVWtvb1drNl9yYTlCVElucWdvQW9Kem5EQ1RtZHNDM1dWc0lDQVZoQkV6VXhDUlJEUjFDNF9ZTU12M2w4eXZxbm51RDFXcQ?oc=5",
+      "source": "Fortune",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T20:27:23+00:00",
+      "title": "Tesla-SpaceX merger talks: 3 key questions for investors - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5reHpBTl82bUJKa2xCWVd3RG5NZU1kZkxIYlVGTE82by1rS0liN0puRDljVTFESENPdjlseVp5Y2lBanlZMk1qeUp4RE82aUZUSVFia3BlMEVDZ3dYM0FjX1ZJTDg3WnRKMzZMd2VMeG5xWHhB?oc=5",
+      "source": "CNBC",
+      "pos": 0,
+      "neg": 0
+    }
+  ],
+  "byDay": [
+    {
+      "date": "2026-11-30",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-02",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "count": 11,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "count": 12,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "count": 11,
+      "pos": 2,
+      "neg": 4
+    },
+    {
+      "date": "2026-12-06",
+      "count": 40,
+      "pos": 4,
+      "neg": 24
+    }
+  ],
+  "byHour": [
+    {
+      "datetime": "2026-11-30T20:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-01T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-01T21:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-02T15:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-02T17:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-02T20:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-03T01:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-03T10:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-03T16:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-03T17:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-03T19:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-03T20:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-03T21:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-03T22:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-03T23:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-04T00:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-04T03:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-04T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-04T09:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-04T15:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-04T16:00:00+00:00",
+      "count": 2,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-04T17:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-04T21:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-05T02:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-05T04:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-05T12:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-05T14:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-05T15:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-05T16:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-05T17:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-05T18:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-05T21:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-05T22:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-05T23:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-06T00:00:00+00:00",
+      "count": 5,
+      "pos": 2,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-06T01:00:00+00:00",
+      "count": 7,
+      "pos": 2,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-06T02:00:00+00:00",
+      "count": 7,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-06T04:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-06T05:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-06T06:00:00+00:00",
+      "count": 8,
+      "pos": 0,
+      "neg": 16
+    },
+    {
+      "datetime": "2026-12-06T07:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-06T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-06T09:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-06T11:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-06T12:00:00+00:00",
+      "count": 4,
+      "pos": 0,
+      "neg": 0
+    }
+  ]
+}
