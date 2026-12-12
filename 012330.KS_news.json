@@ -1,0 +1,1021 @@
+{
+  "ticker": "012330.KS",
+  "query": "현대모비스 OR Mobis OR 012330",
+  "lang": "ko",
+  "geo": "KR",
+  "fetchedAt": "2026-12-12T07:35:59.331700+00:00",
+  "items": [
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T07:16:00+00:00",
+      "title": "[AI그래픽] 12일 KBL LG-현대모비스전 기록, LG 3점슛 성공률 46.2% - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KSDJqYzM2Mi1KdnJTRnRWOWd2MHJFejhWNnBFUDU2RC1BVFkyYl9DOE1wTFc2b3JGZWRfdzhnTTNHSmw1NWNTbDQ1XzZwQzZ3S3BKMWVuNHg2WkI1?oc=5",
+      "source": "뉴스핌",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T06:53:01+00:00",
+      "title": "굿윈 25점 폭발! LG, 현대모비스 꺾고 시즌 첫 연승 성공 - 루키",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TNzJtR29Vdk4xaERPbldtQjVaR1lfX3UtSlFobVZPRzRJdU52aUZmUDh5VGVaVUh1ZzVBeUlXTkpVZXd2dnJSTk9Pc3o5RlB2N3kwTXNtamlhRl9XUEk2eUNzMFJtY3M?oc=5",
+      "source": "루키",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T06:47:12+00:00",
+      "title": "[BK 리뷰] ‘굿윈 전반 지배+양준석 4Q 폭발’ LG, 현대모비스 누르고 시즌 첫 연승! - 바스켓코리아",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IRGhHclY1LWFqM1VRRDFUOUhkTUI0d1BnLS1oTHd1WWJMVXNTczFXdWxLdTJTVzVVeVJkS1Y3aDJrcXJkaFJaVmtHSGUzMVFISXBETHZHWEx6Ny1JNTZQUEZocDFMNmEyamVBZUJKVWdqdGxGazFJ?oc=5",
+      "source": "바스켓코리아",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T06:18:04+00:00",
+      "title": "창원 LG, 울산 현대모비스 상대 홈 2연승 도전 - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ySWh3SkttS3ljWUsyaWxnZUNxd2VfaXRYeloza3JQU2VWOW1raGV3bm10ZnBHZ05hQ3Bib3g1UjExb0FDMmZ5UmhOVQ?oc=5",
+      "source": "재경일보",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T04:19:26+00:00",
+      "title": "다올證, 현대모비스 목표주가 66만원 하향…'피지컬AI 수혜주' - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CMDRYNDNtNGtyRmlQaHFCT3dVc3pjZEVMQmkwWnhtQlppM0JJWUE2TDI3V0dZMy14akNUQTlTUy1HQUh0RXZFb2dpbw?oc=5",
+      "source": "재경일보",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T03:55:31+00:00",
+      "title": "현대모비스 주가 9% 상승…피지컬AI 기대감 - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZMnBJVGQ4QnlkcjNQX0E2V3V3YnoyMUl4X3lwYmVaU1VPNC13b3RiM0NzRHJwMzdaQWNJR01pbkRnMDFwNUFrSVM1Zw?oc=5",
+      "source": "재경일보",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T03:49:28+00:00",
+      "title": "현대모비스, 하나은행·무보와 협력사 3000억원 보증 협약 - 이뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZSEI0TEF3dzhxNmd5M0VRZXNjZ0o2YWpwZXpVbDRGTVNxNnhwUUVJa3Y2RGFXOGhJSWxINzJaeXMzdnNlWHh2cURldHlXU1pZZVk2T3hpdjhycGhabmNIUFdkZU1GX055RTA3OXdBdlPSAXRBVV95cUxQUXZTZTVBWGhNVWdfQ1ZvbmR1WjJTUGNkS2NJUzdBNV9KMGViUHRIS0M5em9SYkp0Qm81dnozNE1YTTlhT2ZLOGlyOUNmdWMtQllfbjYzazc3dU1iUkxqa3NJNkFmaW8xaFZJSWlpRjdHbXluRw?oc=5",
+      "source": "이뉴스투데이",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T03:48:57+00:00",
+      "title": "현대모비스 주가 3.4% 상승…전동화·로보틱스 부각 - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43Tmd6UGlZZFVNY3JjalB2RFU5YlEtbTFzNUlSVXBmXzFackJBTF9NRnRoU3pRUl80MFBGb0FvVjYwUHZNcEtjR1Fxcw?oc=5",
+      "source": "재경일보",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T02:00:06+00:00",
+      "title": "[주말 프리뷰] 김선형 복귀+‘이동근-김승우’ 1·2순위 대격돌, 부산에선 3연승 팀과 천적의 만남 - 점프볼",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yUUtHTDM3YUxTQjdfM2JBWlRORzgtNk5CV3pPR3dWaGw5Y1RZQ1daeDVFNW1LY2x6QmF6eW1xVUtFTWpURTVNdndsUmZqTmFqanJSek1hcHI5TWhTSF9kZngxWEJieTRmamtuV0RROHpQcnVL?oc=5",
+      "source": "점프볼",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T00:41:33+00:00",
+      "title": "하나은행, 현대모비스·무보와 수출공급망 강화 맞손…협력사에 3000억 규모 금융지원 - 더퍼블릭",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51T3J2X1AtUlVSWTVFb184b2gxc0VSNU54a2c0bHdjNTgzdjJCZEs1OTBzMjMzLW1rNDhucHNQel9GaGlTejhCMS1FVkpEWVpyVVlHQWxBVnhFZzZKcWgzOEVuQlZsc05uYzVR0gFvQVVfeXFMTl9PZXBROGZib0NhNEFmeVBxcDhCeTVuWHE0ZEc1LURTUlhVaEVZMUlfZTF5N3dwSGFkVmFfcjYxQURkbnRXMXZDdW51dnRoUWJXbWlNNWdVcWliSzVxRWwxVFNVVi1VZ1ZWSVpKcnpj?oc=5",
+      "source": "더퍼블릭",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T00:00:00+00:00",
+      "title": "[AI프리뷰] 12일 KBL 창원 LG-울산 현대모비스전, 마레이 vs 돌아온 베즐리 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ycDgwTmQ3VWpFSDl0WUR4TThUNmlib29nUU56NUxpSUY5RGcxZmZodlNuUmZKRTBXNnN6LTVXWkRJT2JhNEFUSW56N3o4SXJaTE92VlpQcFlfTUkx?oc=5",
+      "source": "뉴스핌",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T21:55:43+00:00",
+      "title": "[BK 프리뷰] 연승 없는 LG와 4연패 현대모비스, 이번에는 누가 웃을까? - 바스켓코리아",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcGJBOF9rSF9IbnNxQ2NUMVZvelFmSWJSWXJhMnZzdGJ5NDZQNl9VVUlkX1NISGxhSTZQQzJPY2lrYmhkdGpyRzlfc3FWaUdGN2cxbTY4QmZCUG5UR251WWtscGJzUTRhMTBqTHR6aGozWWtid2ln?oc=5",
+      "source": "바스켓코리아",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T21:00:00+00:00",
+      "title": "다시 불 붙은 로봇株…'반토막' 현대모비스도 살아날까[종목현미경] - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Kakg2clltUU96WlFnNE10bTVvbi1mZVlkRGJ6eWlLMExtSEdFbXg3SFpndEU0RzZVSDlKZkx2X3hpb1FlT2pEa21YbUFlWGZJNVZsNnNQOUs3Z1RfY3d3?oc=5",
+      "source": "뉴스1",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T08:12:25+00:00",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEcwbWtKd0VKNjdZdjE1eXNBV1ZBbFRaNUxnWGt2aDBIXzNXOThwUFRWeFY5ODNCV1pDa01LcWd3MGZkYnpKRmRpYkQxVy1xQ21PdWVlZmN0cW5ZUjNfQUNrN1NyanAwdE5VN2RNNUh1Ujh5N2lqVFdCdFBqWWw4cHNCd2xMVm5mOUhUR0xCWENPdi1D?oc=5",
+      "source": "다나와 자동차",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T03:03:32+00:00",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXYzRmZ25OWmN1YUp4VDVaa0V1TW9rSGJJZDU5VkZlaHdQQTktVFVuY1hUbTI5T3gtdFZPSUQ0NW5yNzV6SVlBdzB2aUJyNGRiZGlnUllaakl4NkJzWmxF?oc=5",
+      "source": "다나와 자동차",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T01:46:06+00:00",
+      "title": "현대모비스, 로보틱스 융합기술 공개 예정 | HMG TV | 현대자동차그룹 - Hyundai Motor Group",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1dScnJ5dmxyd1U5a3pkRTlCOUlrQVJpRHhyTW9yWGFLelVVV19JYW5HZ1hxNy1hTXl2WllZWUtJdDNkdXl4WGp4ODY0Ry1nLWxEODQ3dmtCZkNkYkhKdmRkcHZmMVF5N3dSTHktZmJxcnEtUkl2cDhRTlZkZ203NGlrMlpsejdOaFRNdl9uMWFobVhXd2dv?oc=5",
+      "source": "Hyundai Motor Group",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T01:40:16+00:00",
+      "title": "현대모비스 내년 영업이익 4조원 전망…전동화·로봇이 이끌까 - 중기이코노미",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lQ1BTS0FJWXQtb2pUeTVrTW1heTl1Ykc2dTdxSEFvOHhoOWpBelJvQnpOVEYyWG0wdmFyWW5QU1Z5SjkzS0EybTFYTHdsVGZkVnI1Y0M2SW9GYjR5WlpCQUZxSmZYcmFqWmc?oc=5",
+      "source": "중기이코노미",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T01:29:01+00:00",
+      "title": "[종목분석]\"램프→로봇\" 현대모비스, '78% 괴리' 깰까 - 경제타임스",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zbVpLTWVUd1otQWlpX3Rmcnk4VUFwaExob04xNk1GRjNUdTJoZlVpemprbUNUNmZhMmQ4dmJidTZGa3UwUUJKdVBUV3JwdDBzY3hIbmFVTHM?oc=5",
+      "source": "경제타임스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T01:10:40+00:00",
+      "title": "[종목분석] \"현대모비스, 목표價 68만원 정조준\" - 경제타임스",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MMklyTnZhblhkall4Y0JPODd3Wl9yS3RLb3IwZjVqLWtFY19BX2F6ei1zelY1TUxKOF84Ylc1RGl3WW04QVZ5Sm1JclJnd1BGM2dr?oc=5",
+      "source": "경제타임스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T01:03:01+00:00",
+      "title": "현대모비스, '이제는 전동화 회복과 로보틱스 확장이 부각될 시점' 증권사 발표에 강세 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41ODI4ZFRKa1BjekRPZjVKODZydHhGYzFhYmpkcUxQN3V1U2JBQUIzcXdad0FQSzhiSndVYkZFU1U5TnFfN25GQXFOQ0kxazYxMHc?oc=5",
+      "source": "매일경제 마켓",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T00:47:33+00:00",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RQW1BNldKY0J6bWJycUZOeGVhbHQ4OFhla1B4WlRkcHhaeFF6Z0x4QXJQc3RaLU92RlV1UDNLWmlCZk9nUkRzVmEyMmZpblV5N1IzN3NHNjlERWljZGxadnJlU1A0bHd3ZHpCdndCOVFndS0tY09Z?oc=5",
+      "source": "다나와 자동차",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T00:42:00+00:00",
+      "title": "[리포트 브리핑]현대모비스, '이제는 전동화 회복과 로보틱스 확장이 부각될 시점' 목표가 680,000원 - 한화투자증권 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aMjJuOGkwMjlQcm9qZC1SOEhXVkpLOXZVSEpHZ09Xek8yMkpiV2VOdUdhZTI1TzBRYzU0LVY4REFYWlJDU25DaXliWXhpV1VFUEV5c2FIRXItTFpa?oc=5",
+      "source": "뉴스핌",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T23:58:26+00:00",
+      "title": "한화투자증권 \"현대모비스, 전동화 회복·로봇사업 확장 본격화\" - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTlhIaFRNSFJMUTVyTE9TRHBNejNPOVFIczZKQWxMSHBTWVdDUEREX293RklOS2lldjBQRkczUEdmcXRTSUZxU0cwWEhTS0lUZF9mUEQyaE50Z3pCUVExVkRCV001U1JUSTBob0puQWZLcm1BN09TUFl5ZVlMTUJJLVN6alA?oc=5",
+      "source": "글로벌이코노믹",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T23:23:36+00:00",
+      "title": "현대모비스, 협력사 상생보증 8000억원으로…수출 보증 추가 - 전기신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvWXlsQk1hTlNtdGpibXRsVVYtT0stZ2l6SzVBMjh4b1dGNHR4akxKc0l6U2RwUm9HZVJVUno4TUJBdTlOS2JyNWlOWExGeUhJcVUtVE85YVZsbFdrcmNmUzhSLXBzc1lNWktJZNIBcEFVX3lxTE5RcG53Nnk1cHJtbS1pV0o5elZLUTN6a2tPVWRpenJXNzFpdTg3a1lFMk9uUk9jeFpBdFVYb2hqUGlXV2hHSGxOQUJaQ2Npb0laMHo1WWVnUjhYWmlucHlQa2VhNXItMktCOXdIbDZPblM?oc=5",
+      "source": "전기신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T22:33:00+00:00",
+      "title": "로봇이 바꾸는 현대모비스의 기업가치…자동차 부품산업에서 글로벌 피지컬 AI 공급망으로 - 시사프리즘",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44czZDcnZiYlgxbTk1YVBsZVp1WVFOcFlxN0twZDJ3dGo4a2Z5R1hXdVBrSF9YYWhWWVROWkJ0ZnA3SHFiTUFZZzFaOXd3dXZDZUlzNVY5NHdTdFRzSzlGVjc1V2o0OVNR?oc=5",
+      "source": "시사프리즘",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T17:44:17+00:00",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU3ZxRTdGNmFqM2lxRTZFVEZ6UDFzR3RUOW04RENURzlPbHJkajg3LUNTZUNVYjY4NGNncWRfUVNMWVNFX2lldzhybWNLdG92Q2RMZzNHQ2Q4N3NkakZNOXRDQjllTVpMckZ4dC1KSDBrdVNwWDJUUHBKeXliZHQ2eGphWlpLRjk1TUFrMWViRVlId3VB?oc=5",
+      "source": "다나와 자동차",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T16:47:29+00:00",
+      "title": "“상생보증 보증 8천억원으로 확대”..현대모비스, 협력사 경쟁력 지원 - 데일리카",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJNURnOEQ2eTdleTRDdU5wdXdoZDhtY2VUdVlIUG9VaHNUZE9YN1QwTUJzNE9OYWRXZFlQZmFDZTVkUG1aOEJXbDgzVmNfWlpZZXBvRnhnZFMyc1dRTmZjV3l1V0kzSmF0bVNMaWJ4VkQ4bjI4V2c?oc=5",
+      "source": "데일리카",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T15:01:15+00:00",
+      "title": "한 달 새 9% 오른 현대모비스…로봇 기대감 어디까지 [종목e슈] - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlA5MUY5bmh3UEtOLWN5ODZIOE9IVFVvTWxoTWdabGV4ZjVGNF9HYlg4aVJ6aGFMUnpJQUlpb1B1M0lRZTE1d0ttWE80eHY0X1AxVlNkbXhQMmpDYm95T191eTh3cmp0eG9ackpoVGRQSUJBUXZSUXhmd2pDRHp2Mw?oc=5",
+      "source": "이데일리",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T08:47:00+00:00",
+      "title": "하나은행, 현대모비스·무보와 맞손…협력 중소·중견기업에 3000억원 금융지원 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5cVZBNTA2Z1FkT1JCbnVLMlg5b2tuX1EzczRkU25VWjlkb3JvT1AwSG1oY3NnZl9CQndCa3JLY1BIQkdLbU0tV1ZISkpTVngtS1lUQW9FVl9HbTVG?oc=5",
+      "source": "뉴스핌",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T08:42:31+00:00",
+      "title": "[현대모비스의 선택] ③긴축경영에도 지급수수료 6년 새 3배…현금창출력 약화 - 스트레이트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YbDR0NDFORE5wS3doTUlGRWI1eFBISzhBWWRCUzVUNzh0TFR2cW1GV0FGajVNRF9ZRUdyNW9yTHllY2RjeW5KLUU0UFluU1BNTlotVjkyOXZaQk4wdW44Q2Z3Z0k2dTdSY2F2M25JNUZYWnfSAXdBVV95cUxNRXVNejFqM1hGOURMcll3bEx0TFdFdUhETUNSc2MzM0hvWWhxc3QxeTk1dm5pNDlZeVhFUEJOZk5EWWNzZGF1WklTSWZDelN0Vk9HMnViUTBlRHdfYjFpVGU1M3JjelpFQVIwQ043QTVWWV9kNXBacw?oc=5",
+      "source": "스트레이트뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T08:08:34+00:00",
+      "title": "하나은행·현대모비스, 협력사에 3000억 수혈…무보 100% 보증 - 인사이드비나",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vQXhPYkY3cG4wYnRLbS12Rlo5MUNwOFJwamJNbzh4cy1nZjY3S2ZDNGhhMXlWUlhRMXFwOG1VV3AzMjkzclVyX0Z3amd6Q2JNRGgxX1pGS1NlVXRLOWZ1ZG9vRlp0ak41Y1pvcQ?oc=5",
+      "source": "인사이드비나",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53bWlNNWxpS3BsSV9zZXpDSHY0NjhMcTlhR0k5emJHMDJfTnhQNWFtQ3VZUGsySW9aYUdiOW5VX3JwLTUyMnJCdUpOa0JDSi1UeHdfXzF3?oc=5",
+      "source": "다나와 자동차",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T07:53:41+00:00",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ08wNEl0T0VCOUdBOUxscHQ2b241YkFvbDBVUWZmQlB2SUR5RjZDNWpEWG4zc0d6eXBqbktYcnlqbEFFWVZ6NWRZVkJKMW1ZY3RZaG9ZdDhpV0lPNVIxRnhmMXdxZVBLMWFHc3hvRXc2eVd4dEFmQlZQNVJ5YURyWjN3UlRuVkNnMDhMQldoQWFGWEdzZ3RDeHdR?oc=5",
+      "source": "다나와 자동차",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T07:39:00+00:00",
+      "title": "현대모비스 | 램프사업 매각과 로봇사업 확대, 전동화 적자 축소가 이익 개선의 핵심 - 네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcnF2eDI4ZUkyeXRUWG5MZHlVbXVvT2kwQ0U0Q2xDLU5GX25ubDdsSVpWZFA0dTBMUnVGVmlWRjNnOFV6OUJOZTJiRWI5RWJ3dTVnM0lyNVRpY2xyOUgwanVocTVSWlBucHlxWTY0S0JMVEp5TEwyVEhyOGxjSU02Y2Nmc0YzWERZ?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pos": 2,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T07:31:00+00:00",
+      "title": "하나은행 현대모비스 무보, 협력사에 3000억 금융지원 - 국제신문",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaU9WSXNwUWE5ZE55WWY1VHNoWkFOdk1lcFpvY0JzM2JNUGxqNUsxOHBTdlpBYUpXMWVrQjVKc2ZoSFpoQUEyOVVldjRmYjMzZTVSZzlYa0FSZExjdHgzcDZZMHZCNDh0Y2JjVGhaV3hPcVg2aXlydlg5ZDR6akY4RE5ySE1zZ2NPZ1VnS0dR?oc=5",
+      "source": "국제신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T06:49:40+00:00",
+      "title": "하나은행, 현대모비스 협력 중소·중견기업 3000억 금융지원 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XdU1OWHhiVUdNWjFNWHphcW5VV3JZak1NcUhDV0FEamd2Zll1TFZZLXpPVV9FalhIblRmVGtXQ29ldGo4T2VKNG1VSm95SG1OcnB2YS1ITXY5RTExZ21iONIBeEFVX3lxTE9HWjlxOTJELURCQnJjdlE3VW9WZTNWMDU5YWNYS2tpOVkxMTBuTVF0RkNLbWdOdE5lQmo1MW1TcHpxWklYam9ra1RMaU1SLUNsMThIU0xUUDNnSngteWFNV0hSTVZPNlppZThVSUYyWGRuS0thWHBIaw?oc=5",
+      "source": "뉴시스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T06:45:56+00:00",
+      "title": "현대모비스, 하나은행·무역보험공사와 '수출 공급망 강화 보증 업무협약' 체결 - 비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uRDVkMjVpLVhMU2hrS3JnRTdxWXhkNjBZZ1BnZjUwRXg5dE9hMDJGZ01UNm9Rc0JUY2ZjZ3JQSi1QeHdIVlA5MjU4S3pmTWhQQm8tRDNNZnBYUzZCSmZEZVJpbmY4OTZZblVfaTF4eUpWOUk?oc=5",
+      "source": "비즈니스포스트",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T06:39:08+00:00",
+      "title": "현대모비스, 협력사 금융지원 8000억원으로 확대 … 수출 경쟁력 강화 - 뉴데일리 경제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEWEVOTHpDd0tZbV9UV0otQ3NjbDNEU2FuOTN3TUZGbnllQ2F1N2VzY2NPa25GUHNXVGxsbGlaa3c1TVc4eFZ1ODlFWWdBSzZmaU5uYXFMVExHc3dpMnB6MWdZZnpLbV9zYlI2TTh0SUZQNXZrMng0SGNRRdIBgAFBVV95cUxQOTJsWTRINVQtSjk4bzRpZ29UaGV4U2hISmU1RHFWLVFJVmtRWEJZNU95MHhXblF3VEpQRlAyTGdCcWpHUlhQM21kS1JEbHlieEROME11UXhMLVZqcDdJTVhZaDNMZlNjVE1Na2dnTnRNNFRKWl9KTGxSNzZBeEgxMg?oc=5",
+      "source": "뉴데일리 경제",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T06:37:06+00:00",
+      "title": "현대모비스, 협력사 상생보증 8000억 확대…수출 공급망 강화 - 신아일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zOGhJd3E0TUowMWtkLTRZUDFGVTZUNFp5VUhUZWRFbVhrQkhjTmVvMW42ekVHZTBGekd0SDdYUVN2ODc3QndNTDhsRnpHZVZYSXFtUHFFN3JDY1BoSWNSRWN0WFVnSkc3eW4wMzk3TEM?oc=5",
+      "source": "신아일보",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T06:24:00+00:00",
+      "title": "현대모비스·하나은행·무보, 3000억 규모 수출공급망보증 ‘맞손’ - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByNEtiUVBCbU9Zek1naUw1WjJCLXlvc2lQQmVfR1I4SWIzY1VVc3RIOVpGYy03dXdEcjE2bUhIMjdidS01dzRMXzdycHBKSXRTejhISk1Xd2NNQQ?oc=5",
+      "source": "브릿지경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T05:50:00+00:00",
+      "title": "현대모비스, 협력사 수출 지원에 3000억원 추가…상생보증 8000억원 규모 - 테크월드",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85M3RZYkRvVWFRRHZyRE5PZ0F3U050UWpWNWJuRmVMdi1KM0JjM0JFRTlfWlNwaFFfUl8tSGpFWlpBb1hlSXZkZTMwbWVyNFJTNTFEZXRYZUhSZ2JzNHMwLVhBMTVTaVU5?oc=5",
+      "source": "테크월드",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T05:49:00+00:00",
+      "title": "하나은행, 현대모비스·무보와 업무협약…협력사에 3000억 금융지원 - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1Q3dlQldpUTd5ajN0TzAtMFZGbERYdU5kdXNmejY5RF9sSG9sTFFoSjZPVWgtT21sazc5WHhpQ1A5NGdvREdXb29PcWpvUWNqZTRkcVczaldpZFhJeGdOY2FB?oc=5",
+      "source": "뉴스1",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T05:43:39+00:00",
+      "title": "현대모비스, 협력사 지원 '상생 보증' 8천억원으로 확대 | - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92Q3lIbDdqenBlM05lekNrMXY2YTRqaE5md2dvRExrbUt4cVRFRVE5ZjYxYW1Md1c1QXFXQzlfOG9mTlNRcWNWdlhIRGZsbHdQV0hDeDFkT0JHNGdEQm9veC1CcEFhazVMUzQ3VzZvNHJqSU9p?oc=5",
+      "source": "연합인포맥스",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T05:26:38+00:00",
+      "title": "하나은행·현대모비스·무역보험공사, 모빌리티 수출공급망 금융지원 협약 체결 - 국제뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43VVY3aUpKYTh3bVdYN3ZCLTlkLTZPQTZGZ0ZGcDlEUWR4ZGR6T0t4WjA4S2Vhb1MzSWZkd24tTWtRbDlqdU8yWkplbC1KaG54YTZ4bkdBMFJRZlRwT1pOaWtVSjNmYm1STG5aY0h3?oc=5",
+      "source": "국제뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T05:25:47+00:00",
+      "title": "현대모비스, 상생보증 프로그램 8000억원으로 확대 \"협력사 지원 강화\" - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PcWFNMG1fem5GT2tYUDRYX3pfdm1iVTdLalNId0N1dTk1Njd3QWVHclM4MHQ2cjBMdkdTbHJtc290SVdFX2VkSlhvWG5lVXZDNWJJRm84MUEzQi1GQWxoTHprYUg4UzBWNDg0eNIBckFVX3lxTE9TT2hXaHJnQ0tXQi1yRmVhVVdzVHEyRVAzZDZPblZ1b0h1ZmI0XzA3R0UxTGlIM1pKZ0N1bkx3ampVYTlFazFFY3pLR05Fb0hrbDNBUkFHMndVM3FndTZrSFJ5NjVEelVSWkVEendaSWdWUQ?oc=5",
+      "source": "머니투데이",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T05:03:55+00:00",
+      "title": "현대모비스, 협력사 상생보증 8000억원으로 확대 - 스마트투데이",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIUlRUdndlaDRHMWdXWW43UE5PMzYxZ3d6MnVOc01lSF8tOUk1amZhRFJhUUZVeEFGZVlTSU1xZHpyU2pvck0tUjYta3B1SzhIMTlYXzdKRkx5eXdRalBj?oc=5",
+      "source": "스마트투데이",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T04:52:10+00:00",
+      "title": "현대모비스, 협력사 금융지원 '8000억원'까지 확대 \"글로벌 수출길 뒷받침한다\" - 오피니언뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kTGNObGJ6dlV1TGwtbWYybzBvM0NMZ29iUXVNRDVER0F1OFpkX2ZJVzdFdlpFV09qVmNRXzloU2xrS1BDZWpoRWZkU1FyXzI1QW16YzhBMWFXS2kzb05fYnBQUWpwRFg4anRhWmRiSlpfQQ?oc=5",
+      "source": "오피니언뉴스",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T04:43:50+00:00",
+      "title": "하나은행, 현대모비스 협력사에 3000억 금융지원 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFpxOVNWLUI4eEt6clVVUzcxS2JNUUJqa01CeEFSMDV6TFd5cmZNVDQ3NXl3RlZvMDJhY191bzVaR0VaS2RiMkJaY0k0aUlrcUNhVkYxX09iY3VLOVNNTE1vMnZmRXhuQTNlOUJQZmZvcDhCbjJlQkN3QUM0YkJ3V3R6eGQ?oc=5",
+      "source": "글로벌이코노믹",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T04:40:23+00:00",
+      "title": "현대모비스, 3000억원 규모 협력사 수출공급망 보증 프로그램 가동 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hY3BtVE0tOTJ1MVg3aEhkZmRjaHFoOVd2dHpIVU9qeUJVMTUyM3J1MkN3akRjSmV1eFB6V1RjajkwZEkxUzRvSGt1bDNsdw?oc=5",
+      "source": "전자신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T04:34:05+00:00",
+      "title": "현대모비스, 협력사 금융지원 8000억으로 확대…수출 경쟁력 높인다 - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53TXhoX191MnNPSS02aWZLd3J6Q3FCb196eWk0dlZUcmdkQmF1TjN6WGg1WFAyNUlUUUdocGJ2OFZvVWxPeUZoYjRjOGhYeVZNeEtkeVhYRnRxdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T04:24:56+00:00",
+      "title": "‘최하위 + 4연패’ 현대모비스, 12일 LG전 베즐리 컴백···분위기 반전 성공할까? - 점프볼",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lYThFaXp6RnA2M0d5UjZUb3B0RkxTN2R5bWprM2JvZnZSZWRrc2NrdjhqZU1rV3lNSFRKdnJORUpEWVNDV3lFRXhlQ0NWUGJKWmQyR3cyVHFzYkFCdGpkQmRNTklLc1pRVnhkQ1JKWW4?oc=5",
+      "source": "점프볼",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T04:14:00+00:00",
+      "title": "현대모비스, 상생보증 프로그램 8천억 원으로 확대… 중소·중견 협력사 경쟁력 강화 지원! | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcWRWQzJySDdudGdLNExvczlyYXlfU2lTR2JHMl9Ebk1TVnJrLUVfTU91enVPMkNhOHNWbEdKNXltWlRpRkE5OTZ0Z1RRVzQwdkZCa0xyY3FHcllSdk1peW4zcG40STV1WnE2OXdYQVE2eTJZNllKcU91Tk5YYndzMEpsSWV4NEc4Q3c?oc=5",
+      "source": "Hyundai Motor Group",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T02:50:26+00:00",
+      "title": "현대모비스·하나은행·무보, 3000억 규모 수출공급망보증 협약 - 더트래커",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzTVl6cE1GOVpTTkJVUGQ0VEpZZW43Y1o0bnI3QjVRekEyQmgwc3oyRHJxNDR3ZEZ3c2t0djI1VnQyendSMm13Z0RLTWxzdXc2NUJVcEU1YTI?oc=5",
+      "source": "더트래커",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T02:46:00+00:00",
+      "title": "현대모비스, 협력사 상생보증 8000억으로 확대…수출공급망 3000억 신규 지원 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yVTlyRlhmVjc3LXg5eGxjUURqdGloR2VGV2paY0hleTdFMHMycENJbXU0M29lSXl1bnFVQzBnTHJITEFkNGhPN1hZVHF6TW02anJtYUk5bzd5SEZm?oc=5",
+      "source": "뉴스핌",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T02:04:03+00:00",
+      "title": "현대모비스 협력사에 3,000억원 규모 우대보증 - 산업통상부",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95TEVHRERnVDhmMUViX2dfNkpPWEFJeGI0aE9fek5yTjZGR1hRYU1GRXUwS0RSUy02TVB6Y3NSTzhiMEptM0VpeGpJYzlsOVJDbG03RnpNTnpmRWVyQVhsWmdKVXpMTWlKUWhXdlAtcktpQQ?oc=5",
+      "source": "산업통상부",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T02:00:01+00:00",
+      "title": "현대모비스·하나은행·무보, 3천억원 수출공급망보증 협약 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56dzdudEw4aEJRQ0ZqSXlfNFFDb2h5RXVGM2RhSFFZbnA2dnBvOWF4U3dBQkhUVGRlYXlWcDQ5clV6NEU1ekwxa25PY2dkemNsR1dVSGJxWVVONzTSAWBBVV95cUxONV80ampiWlBjTlF3LWo5S3E4blVmZGRMRlZrTDd3MTdRTkNCOWFuYUdubkgwMlRMejd0UUlTbWM1TElzcXliWW51MGFKTXJWcEp6aXg4Nkl1T2ZlN0pTMjc?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T02:00:00+00:00",
+      "title": "현대모비스·하나은행·무보, 협력사 대상 3000억 규모 수출 금융 지원 - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IcTVNX3JXb2RTa0h1eHhqNTM0eFozb2E2YUoxRU41WC1DbHVHdlpTaGhNSU5YTGlCeW1MYVlEb1dVQ2kxRDV6SWJiaFJlcmt2ZGNYZkJkb3dMaDdqMllR?oc=5",
+      "source": "뉴스1",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T00:38:00+00:00",
+      "title": "[리포트 브리핑]현대모비스, '실적과 로봇이 함께 간다' 목표가 660,000원 - 다올투자증권 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2VzBYdUxxMlpFUVNjLXpSd3VsQ2FsZi1WX3JST3E0RlZabThMbFRXVjZWQnBwWUN6WDZpVkhGRlVCcUNHa3dyblJyS01PQU5OQXhHVFNsRHNIMF9K?oc=5",
+      "source": "뉴스핌",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T00:21:13+00:00",
+      "title": "\"美 국방수권법 수혜, CES 기대도\"..주목받는 현대모비스 '로보틱스' - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Nd2hXakx1VVdyY1EyakdsbmFNV0FYal92eEc4VUMwOE1qY0E1eDRXdE5uVjF2Z1BsOUJRclZxbVRmQWx6VTRIQW9PVGM1TnVpRXdNMl9aS2t5dWVsWDBYdHZMVTBmZHdEQkpzbNIBckFVX3lxTE01bnAzbExrT1FmTFh1YmVHT3o5NVRSVkRxQ3ZpenVPd05mVm44SXQ4dWpUbTZQWTNQcUpiNERhZ3k5dGZmODVueEZnbDdXWW1hbXMxTk5vUDdSdlVJSDRSbWl0T0ZlMi10ZUppaE9paHM3QQ?oc=5",
+      "source": "머니투데이",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T23:51:00+00:00",
+      "title": "다올證 “현대모비스, 피지컬AI 수혜주로 재부각될 것…목표가 66만원으로 하향\" - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTHFIR1JCM3dqdFp4anNKdFZLYTZiUTcxRWZrTTNMQ1lITmMxcms0dTc3TnJBd09TemdVUEw0OURkLThVWFkza2x5VkZoY0FTdU1MSmtRMDVrZzFqZURydS1CcmdmUEVyUHpQOXdWaGdvUXRHOWFOMV90WEcya0R2c3BnQUV2WDZB0gGcAUFVX3lxTE02ZWU0LS0zblRTclcxYVN1TWhxR0lKRXRtMXBzQ1JXWXRseTN5dGtsOU4zWExqemxEU2MwWFV4TzRMVVBxam84aUpRaXFhdzVOWVNOT0hVWWZYRnFfdXlsS0pzVFRqVU8zWWlIY3ZUTG50M1JveEJiSFRTbEJaaUpqZlRZX1p0bW9ibFBQanBDN2FEVmRSQ1kxVVBzYQ?oc=5",
+      "source": "Chosunbiz",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T23:33:00+00:00",
+      "title": "[모닝 리포트] 다올투자증권 \"현대모비스, 피지컬 AI 공급망 재편 수혜주 부각\" - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lNHE1cEs3blFSVUhubkdINnhVbmdPbWUtNHlyQ0dCcU41QUctZkl0cC1aODBpSjJGZ2wtU2NGand4S3pvWmhYOEphYlotOXJ3djcxWEpWLWQ5UVBS?oc=5",
+      "source": "뉴스핌",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T23:00:00+00:00",
+      "title": "낯선 꼴찌 자리, 날 세운 악바리…현역 때도 이런 적은 없었다, 현대모비스 양동근 감독의 시련 - 스포츠경향",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtRU54WkR1dkRoZUhyUGVLeXVIakJfWEFTMnk1VUNpRnAxal82NzcxLUdoS1hZUVBQelBSa2wySmlCaTMtZHVGcjZJOG5KMHdXSDY4WC1JempwN19hd0HSAWNBVV95cUxPN3ZFbi1ER1RRY3R1N0h5M2pEMUtuaGRwRlptaWJnaWNzdVBzYlZYU2hvdnFNS2kwaWlxLTFfb3R6a280VEcycnNoeWxvaUtXREhneEZPNERUTkJyTTVWbjQ0T0U?oc=5",
+      "source": "스포츠경향",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T21:20:00+00:00",
+      "title": "9% 급등한 현대모비스…회사에 팔면 3만 원 더 받는다? [이런국장 저런주식] - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ubXlhUWtXbG9Vcm5RaE5ETU5wVzJ4V0hva194ZjV4TmJCa0FHUUJQVFZua1RROUQzUkN2bVR6Sk1KWmJJdVVuZ3hMLWFiMmZyb2fSAVNBVV95cUxQdlFuajE1RzhqR0pIa2gxVFVydWVUcmx5LVVHYmRuTkNkVnNGU0podXNNWGszNTM0NUFvQ2RZaVNFQ1E0UG5CdnJKdUhlZVBERllZbw?oc=5",
+      "source": "서울경제",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T12:12:00+00:00",
+      "title": "[마감영상] 12/10(목) 관심종목 10선 — 현대모비스 385,000원 돌파 후 지지 - 네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcG5zb0pZX0xrUXFabU1lZkVlWkU2dHRjREFoX25CZEFxclB2dVNTU1k3cWx1aXJJZU5lU0ZRaTh0LUxlbzAtRDZ1dm1QMkRCZTBLSTVQeWV2SE9LeUJsaW51UTQ2c1RXcVJtZHo5Z2VHcHBZb2dndTBRVl8wTWJ3elc3dnlRbUxuTXpJTUlmbmI?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T08:56:14+00:00",
+      "title": "북극항로 상업화 본격 논의…현대모비스·무림P&P 내년 시범운항 참여 의향 - 해사신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZVEhrLU5lNGhVTGFRdUEwaEFIR2M5eHFhQnlyQ3hvRkRBeFBZTUpZbjdQdU5oOGxnTDhrM1BtaW5wX0ZVSXlRREF0WGdpLWs2QThEUENwaUd0NlFPNTd5U2xNRndKRlNSX1A4?oc=5",
+      "source": "해사신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T07:52:42+00:00",
+      "title": "\"美로보틱스 청문회 유일 등장\"…현대모비스·그룹주 주가 '불기둥' - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pZzJyc0pnR1IwMEFCZmduVF8xX084dWNYaC1MXzdQRk5OQUpsM0RLbmd0QkpyOUtvU19QSnVmUGF0ZkUyNFJqb283VzBWTW0zc3pkM1kwUjc4QQ?oc=5",
+      "source": "한국경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T07:48:05+00:00",
+      "title": "[현대모비스의 선택] ②미래사업에 3조원 투자한 현대모비스…사업화 성과는 - 스트레이트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OMVpjLTRneTQwbElQYWN0MjI5c0dqck45ZlBGOFpFSjZJelN6cVFCNzZ1Qml4OU85VV9SNU03Qzd2M0VLMUtqMTJ2b3IxTGYwdk1zbzM4bGExNVFHRmJLeXUzWHJPYk5QYndPMVQ4U1d1eknSAXdBVV95cUxQZlUzaTBiVnU0dFIwUVNYMnJ2a244X25vdmVOVGQ0b0pFbDI2ak5US1lRZG5KejFsbk94eTlFaGpfZjR6eEd0UHhQa2lGek1vaXNaSGV0WHJqdGp1Q1VMX2JzWDRqQVJmeEg4RWRQREZlZG5EQ1ljYw?oc=5",
+      "source": "스트레이트뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T06:57:38+00:00",
+      "title": "[특징주] 현대모비스, CES 앞두고 피지컬AI 기대감에 9%↑(종합) - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zamZYRFVndW96RGRiNXBudHlRVHQ1RndJSU5Cbk4td3pidlpreVppRVBlSWExVTZqdXZ0WlRuT0h4VWhFR0ZWRkRVM092dUI1SkNKQ0w1SWNmSkU?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T02:33:18+00:00",
+      "title": "EU, 韓·日 자동차 부품도 '유럽산' 인정 추진…현대모비스·LG엔솔 수혜 기대 - 더구루",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JQkN5Nndrb2dVM1E5UXIwTVdEZVpJbGp0bE9HSTJlRGFvdmVCaFctUDF4bkVZYTVFbTNuS0JvOTZ3Z2VGSVN3c2tVRXM4Q3EtQWtpYWNzNzJ1MWNydVFZNG5Pdw?oc=5",
+      "source": "더구루",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T02:30:00+00:00",
+      "title": "[장중수급포착] 현대모비스, 외국인/기관 동시 순매수… 주가 +8.99% - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsNHdUcTFZT1M4UHZRdTZfXzU1VWR2ZDhIMjhDdV9PZmNxOTR5ajA3V1NxNWozc1VOeE5Nc2xfdjhUamRJeTNqajNiX1Yyb3dlSldkYUppejhPczVS?oc=5",
+      "source": "뉴스핌",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T01:34:56+00:00",
+      "title": "“삼전은 사고 현대모비스는 팔고”…초고수들 하락주 집중 매수 [주식 초고수는 지금] - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02Y1g0Z3dzQ1JOTEdRMmtJaXJva213UnlRMFp2U2JOQTREM0VnOU11cElpVmJfREYyMVBOcjZ2X1pTdHgzUWNSSk5YeDFFRVFFd2c?oc=5",
+      "source": "매일경제",
+      "pos": 1,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T01:30:07+00:00",
+      "title": "[특징주] 현대모비스, CES 앞두고 피지컬AI 기대감에 장중 10%↑ - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fZkYxeFFYeXFzTFFLZ2t3MVBpQUxoQlU1M2VkVnZJLTMtMS01TDRucXlMQjZ3X0JiUmM0dzlDVExrYnQ2eFpfeDc2cHpUOWNEM21oYUNFbndoSkXSAWBBVV95cUxNYlF6ajFuUjBHVThBZHhET1Y5VW81RzduTVc2NHhRQWU5aHV6VXItQXJpRXg5MnI3WkRHMUhEVTR5ZFlRRG5CaWNaajFqQTNaVWJGbEhYb1lsb19mWkVpSlA?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T12:50:00+00:00",
+      "title": "프로농구 정관장, 현대모비스 16점차 낙승…승차 없는 2위 - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pR0lkVWhITFRRS01iUlJCVC1nU0g1NmlUc3F5TGVSOElYV3dwUG5JRmNjc3NjcHpWdF9ybkw1U3ZoNGo5MjB3bUVuQ0Rza2YzX25wZEhocmgzSXlnQ1RjdmlJcklTS3c?oc=5",
+      "source": "연합뉴스TV",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T12:04:58+00:00",
+      "title": "프로농구 정관장, 현대모비스 완파…선두 삼성과 승차 없앴다 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96aU5xRTFPLXluWWJ4X0p2QWFZUi10NmhkbE1jRzY3WktMZGw0VUhvZGoySmNPdWY2MUJ1aVJPbWZlMi1lRHpLRXVxTmZ2TTRqbmhNVW1VamRMdjTSAWBBVV95cUxOV3hIdkpDNTJxZzl5SllqUEJWZS13SnJtNlVVMnJWdDU2Z19VUGdMLVhKVVhpR01ia1ZhUFZZWlgwajdfaW1LcGM0Z29rY25PSHZoTklPQk9RRGVrVjVRNkY?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T01:47:51+00:00",
+      "title": "초고수들, 오전 현대모비스·삼성전자 담아…SK하이닉스 '팔자' - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11OTBtYVloNWkwVDN5YUZyNmMwYWpsYmthRm0yekJlOTB6MF9LdFJXVTJ3WlZBcGwxRVU0R2NxQlRuTG4yY3F5b3BCZ09ldUxuWGRTdThBYTFPdw?oc=5",
+      "source": "한국경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T08:43:05+00:00",
+      "title": "현대모비스 또 中공장 청산…구조조정 ‘악셀’ - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pLVAyeUNRYmNOeUUtM29VTlNJaTVUbzVnNXpwdDh2NHJrcXY3Nnp3NGNEeHZrU1RKSHlKMHFUWWNySWZaZU11Zjg4MmcyZmc4ZXfSAVNBVV95cUxNSGZLeGptanhFeGQwRnAyTVBtZHFOY1E5UXhtQXg5QzI4SEh2cXI1WWhGYVYzTjhna3NXeTJ2a3pEdDVPenhiZDF4RTUtSmxuRlFmdw?oc=5",
+      "source": "서울경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "title": "GIT, 현대모비스 완전자회사 절차 밟나 - 톱데일리",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zVUJ2NzFCbC1idWNUb0Nld1l6Tld6R2Y3Szlyc202ekR0V3U0RjFKM3N2a1pTZEJFMFZRaDk2ZTZiZnNJU0kzVk1OaVRtb21E?oc=5",
+      "source": "톱데일리",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T18:00:04+00:00",
+      "title": "현대모비스, '2조 육박' R&D 투자로 미래 모빌리티 경쟁력 고도화 - edaily.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUHRGOXdvd2FBNS1tNzI0c0JnRWIyTFZ0QXdtNFVRNG1kbmZPaWVOcUQ0ZThTak4yQ0l0Mk5RWm4zdmFYTkprS3BWUkVjVnRGQ0MtYTB5TWEtU05oSjFCTEQteUpQRTltYkxudHREWGRubk10aWJnQWptSXFKYU1Ncg?oc=5",
+      "source": "edaily.co.kr",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-25",
+      "publishedAt": "2026-11-25T08:00:00+00:00",
+      "title": "[단독] 첫 1조 전망에도…현대모비스 고강도 긴축 선언 - SBS Biz",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BWk1aN3lucGNlSnBWYktMSEpseU4zVzd3MklTaUxPVHgtOWpLUEVRMG9PWHBaSmJrX0laRjhaWEpJSkxHcTc0d1RsWkZlT0FSZG5R0gFYQVVfeXFMT0JzamdwTDk3dEYzdzFMOHJpcE9HcENrR1IxZU4wZC1MNHdFVHg3MWtYbm5RWlBsM09qejVBSnZiRjd0cVpFZ3R2c1JrRVh2cDBHVjlvclNWQw?oc=5",
+      "source": "SBS Biz",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-24",
+      "publishedAt": "2026-11-24T08:00:00+00:00",
+      "title": "현대모비스 램프사업 분할안 주총 통과… 6000억원 매각 수순 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tRGY0NU9Td3NHa3ZHRVI1LUpCWkxhX2ZXYmMyT3hCRFNYVzVzYW9weUpGeEhZTkNydkEycjdoOXpWa2U0aElnZmEybWY2d25zTjV5TkNOVDJIdEc4aHluaW16MlJXcVZTWlAySDE5MkJJXzJvMTREUFNGYnVSZDTSAZMBQVVfeXFMTm93dW8tb09KUlNhekVZbncybFF0eGdWcjBnRzNJS1JMZjlXdXNXeThLYmVzVVIyem1TMmhKbkVDdlU4dVdHOGU2eE5WWThRRFN2bXBDVWtYTjVIYVFSd2s5ZzRZZGVvZGhWTlc5bnNkNDF0RTdybThtekRIWUNqRkZhRk9PcHBZTWRUbUdsZXBWdDFN?oc=5",
+      "source": "Chosunbiz",
+      "pos": 0,
+      "neg": 0
+    }
+  ],
+  "byDay": [
+    {
+      "date": "2026-11-24",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-25",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-07",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "count": 13,
+      "pos": 4,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-10",
+      "count": 37,
+      "pos": 13,
+      "neg": 3
+    },
+    {
+      "date": "2026-12-11",
+      "count": 11,
+      "pos": 3,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-12",
+      "count": 11,
+      "pos": 2,
+      "neg": 1
+    }
+  ],
+  "byHour": [
+    {
+      "datetime": "2026-11-24T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-25T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-29T18:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-01T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-07T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-08T01:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-08T12:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-09T01:00:00+00:00",
+      "count": 2,
+      "pos": 1,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-09T02:00:00+00:00",
+      "count": 2,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-09T06:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-09T07:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-09T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-09T12:00:00+00:00",
+      "count": 1,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-09T21:00:00+00:00",
+      "count": 1,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-09T23:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-10T00:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-10T02:00:00+00:00",
+      "count": 5,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-10T04:00:00+00:00",
+      "count": 6,
+      "pos": 3,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-10T05:00:00+00:00",
+      "count": 6,
+      "pos": 3,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-10T06:00:00+00:00",
+      "count": 5,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-10T07:00:00+00:00",
+      "count": 3,
+      "pos": 2,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-10T08:00:00+00:00",
+      "count": 4,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-10T15:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-10T16:00:00+00:00",
+      "count": 1,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-10T17:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-10T22:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-10T23:00:00+00:00",
+      "count": 2,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-11T00:00:00+00:00",
+      "count": 2,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-11T01:00:00+00:00",
+      "count": 5,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-11T03:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-11T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-11T21:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-12T00:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-12T02:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-12T03:00:00+00:00",
+      "count": 3,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-12T04:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-12T06:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-12T07:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    }
+  ]
+}
