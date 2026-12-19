@@ -1,0 +1,931 @@
+{
+  "ticker": "AAPL",
+  "query": "\"Apple stock\" OR AAPL OR \"애플 주식\"",
+  "lang": "en-US",
+  "geo": "US",
+  "fetchedAt": "2026-12-19T18:14:34.000409+00:00",
+  "items": [
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T13:31:04+00:00",
+      "title": "Apple Stock Up 20% in 2026, Trades at 37x Earnings - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2hMbVZlTWJGZ1l4MFdyYlVBSmZiSVV1eVItUkpXNWhiQU5pUWU0RzVIU3RpYU9pV3hDUEZIQ2tzWGNPOHBvb3dfQzkzTFloVUtUeF81M0dEU2UwUVY1MFd3MjN0MW84NlEteVdKaTNndEJiUTlPNGdVSUJzanczRWg3Zi1TVG80SEFtMldJWF9GWE1makdn?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T13:09:16+00:00",
+      "title": "Apple (AAPL) Stock Trades At A Premium As Its 96% Run Stretches Cash Flow - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSXZlbHE2aEVoNVYxTnlBeE9hSmpZTDA3LWVMdUJFclBWM3dtbHJMTmtLbnVZRTVIVlJOYWc2NDVHS3hONEwzclBlV3dDSmVUdkhHdzVVVUhoZkNVbDFUNDktNUszbzE4NXc3S1pqOFpLTk1aTVNzSzg2bE8wVEh0aFY0Qkc4bVN4aEx5UFBvVE1VMnBBYWJocDZ2Z1V6OVRLWWFoYUZvNzNQWmRGdWpiWnQ0a0x5UWIwN1Fpb9IBwgFBVV95cUxQaEtGS0NBTXpfS1g4cks0RGR4S2E2SjJNbS03eGVTWjI5SGp1Mms5UndLWng5dTEtekZBWWh2VzdCcjZKd3NOSDZEQmxpYUFzM2FWelVjUjBkcnNHNnBteXJhVnBleDA3aVBBaVN3WHNRY1B3dnBJR2RKbGE2cjFzSF84S3pnUGx3ZGZOVUUwRE5iSEhDMkNIbHBFRnF2M09SZFZmUkpEOFZfLTdrQUhHZWNPdEhIaUlxNkZ2azdOYXVpUQ?oc=5",
+      "source": "Simply Wall St",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T08:20:00+00:00",
+      "title": "Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in 2031 - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRktNMlpUajBzZExUbTNtSm1QZUZaNE1EbFJSUTJ4WkpYU2lJUl9xYmRUZ2NnV0RCdU5FVXVIWlNIMzhHQWprWFl0VEEyQWlNazg4SURES3NiZXZfSjY2clZzZUczZUxmNmZsMVBlaGt2MG9pRlBsWnNmbV9vVjF5VEJTaWxLcGxhUW9RSmFNSzktRk9ELTFsWm9IUW95ekZM?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T06:09:58+00:00",
+      "title": "AAPL Dec 2026 367.500 put (AAPL261221P00367500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OZ1ZFam5QYk9KTUs4YWZJTVBKM3F0QzlZdzlYMzJJcUpqSVR4aUhrQzhCS2JwbHVjTmpadzBWM3JnWkx2V3pRT3BFWXl0eFRBQTVkSFJPNVV5dkZzVm1TdXpiNVBFZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T04:03:06+00:00",
+      "title": "AAPL Dec 2026 315.000 put (AAPL261221P00315000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xTVFIcFBIc1hsNEhfN1BOMmxUY1U3czc1cDRhZDktQXFkUC16S0l4N1Q1MUo5NUZhRUFCZGk2QnhaSXhWaHlFNzJfdlhELWhzOG5ncHRMck05YXM3UGxpQUI0T1B4Zw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T02:40:00+00:00",
+      "title": "1 Major Red Flag for Apple Investors in 2027 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN3czY2o1LWJzTG5fUlpWVFhUMUNLVF9Fb3Q0azNrMDBYOUIzeDE5SGRZWEtTWk1PRjhwZU42QTNzaDFIYndaTXJ2aGdSeDlVU05rRl8zczZVcWxlVk1YN0liTXdLc0IwQVVMNUhXLVFFN2lvbVVJQUlCNU9Ob1UyQzFoRlVjQ2x6Yjd3cU1pQ1I?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:09+00:00",
+      "title": "AAPL Dec 2026 310.000 call (AAPL261221C00310000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DNXh2ekR1TWpwQUgyXzRjN01ZYnBJR1Nyb0FVaFBsMC1kQ3c4el9MWFdKUUhiMllaSV8tOVFwb2Jhc1BkaGNTV3haNkJfMUdOdlltX2NydE5jTWh0aGFaTU1OSFZXQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:09+00:00",
+      "title": "AAPL Dec 2026 310.000 put (AAPL261221P00310000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lbVhXWnNxZ1NoVHRUVVB2d3ZlSll6ZmY1X0t0ek8tT1o5MG5iLWV3MFFRTzM1SVpUcFdGbzJzQmFNQXo2Q29SMFZkb3dieEJ4aENxaEdldE5yTEhmdURjMFA4MU5KZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:08+00:00",
+      "title": "AAPL Dec 2026 350.000 put (AAPL261221P00350000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBycVdsRWxmMVBGdUs2MWlTc1dHZDNtR3JkNFBXRW1KUjRjSy1IMlBrZXZDLTJnU0tfQU1sNWVrNV9uMHVBUnlWZzBUVzJuTHpBQ3MydVppMFZzV1VLeVJ4Njd3T3VuZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:08+00:00",
+      "title": "AAPL Dec 2026 345.000 put (AAPL261221P00345000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MOFJrTEpqTUlrNWo2Rm4wbzFrUWNaMmV1eGtDcXRNekM2VWFYb1l4U3pGWmVFZDRpZHZtV2wzOElzZlFNdEVFcGM0bFUtQi01anRhTV9ka01acTc5Z3kxV0dVdnFvQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:08+00:00",
+      "title": "AAPL Dec 2026 352.500 put (AAPL261221P00352500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LTy1scGpwaXJjc0lGbVRjUXlwNlhwN1VjX3Jocl8yUDhVREYwYjdXT2dzZFhVVEV0WmZzZDVDcWU4R0dPUXZoTWNxS1NlbmZVaFZ1dFN5WF9Zb21jX3djeUl1Skhidw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:08+00:00",
+      "title": "AAPL Dec 2026 305.000 call (AAPL261221C00305000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3R2lyblFvdW04X1dqMFRicVh1ODNOaWlrR1NYRlpEQTBXcE5Ha3gyWWttSEVLNlZpdnNPZ1cyR3lfVVdmYkNzWWRyWUxXNDFCUHVhc0lNUDB6MG1fRG9FNUczMXdYdw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:08+00:00",
+      "title": "AAPL Dec 2026 330.000 put (AAPL261221P00330000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fTldIX1Z2cWM1ZEtWeTM5d0RXOXpoUFVIV2hTOTZsdElfX0lhbmtBaThua1VsSXp6VUZqOWVKeHdMR1FTczZCc2xHalh6aTFldDM0a3B0RThIajVGZU1sd0l6QVVDZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:08+00:00",
+      "title": "AAPL Dec 2026 330.000 call (AAPL261221C00330000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GV1ZMckRLWVNSZ3pFc1FmNW04QkxNZEE1eS1UTTBMOHczb28yVGtjQVNMNXNlSmg0bXpHSmpDN0FUYXNOTGN5ckdCVWZfMThlVklQN3ExWGxQYXY1bkNFUlZKRWNndw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:07+00:00",
+      "title": "AAPL Dec 2026 340.000 put (AAPL261221P00340000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wa3NyOW5Eb3ZEWGl3WjlwVkc1emNPcGp5bVRLMi10NVA1dHB0WVhuQ0FZZ0tac0ZqTlBVam82amlmWXN2TFk1TlVUUHlHM0lyUnhHX21oYmFpaGVXbzE3SGptanVBUQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:07+00:00",
+      "title": "AAPL Dec 2026 355.000 put (AAPL261221P00355000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mek1nSjdCQnRyY1NCcElEVS1La01FbTNiNzN3U244RkJtZFF0VEJqZWdpNzU0UjJ3dGlDUnd0NVZ5c2w4SGFhMUc0QTJFMXdyMkxKZC1rUjEtbC1jNEN6NHZDV0N3Zw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:07+00:00",
+      "title": "AAPL Dec 2026 342.500 call (AAPL261221C00342500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nRXB4ZGQ3bkhoR0JOOEdHYloyT2o4ZFJ1RG1Sc3dqY24tN01Cbi1nbjBqejRtQ0p0MVlTZ2oyNnowMi1rdVBIc2cwTUpyWDNqeFFnQ3hyejFKVV9nc1BNNTFzRnhRdw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:07+00:00",
+      "title": "AAPL Dec 2026 360.000 call (AAPL261221C00360000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlanFCQ3diclVWODR1emV3WjJLbC0xcEVWWEpKVW5nOE1Ec3V3dEJYeFBzNGR2VHZ5M2FzRWpRNm51NWRfcS1sbmdUOWljSE5BWW9odnZKQ0twMzJCU0Vnb1hwc1N0QQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:07+00:00",
+      "title": "AAPL Dec 2026 342.500 put (AAPL261221P00342500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Rdm85VjNWUThXczdmZFBRdTk4am5QWjZHWnhnMHFRVWN4S0dVV2pMaTl0Rzc1MC1LMm4ycVQ4WVFlaXhEXzFZc0oyWVN2T0lXckRid1pNeEZiSWtoSVFkUnhrZ0szQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:07+00:00",
+      "title": "AAPL Dec 2026 385.000 call (AAPL261221C00385000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxZlpZSEE2RTR5N08wZDFyVmRzcHhTbWF0Zy01RFdWVkU0S2Z0dFJZWkhXemwycHVRLVAtVjdITVRRVFBpX1I3ZWhhNk9NQnFnb0FQWWpPdEpRVDJweTR1LU40M0taZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:26:07+00:00",
+      "title": "AAPL Dec 2026 335.000 call (AAPL261221C00335000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rT2lYX1JEc2w1ZXJoVDl6X05xbGhjQ3pBa2pYVXR0OGk3bmx2TTZ5RWt5SzdRR2x5dFRFMlZEOGVpeTI1U0J4eVlacW5MdHFVOFdfOGFPZkNwdW1pR0UwN2xYR1pkUQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:24+00:00",
+      "title": "AAPL Dec 2026 332.500 put (AAPL261221P00332500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HMk5Odkc1T282eHo2Q3JNZmYwdlVCTGE4MUFfNFRpUmFaY0pMS0ZZMnZVdjluX2d5MFBza2NLYzYtTzlsdjYya3pnVUduSDc2X3ZXOGpsQlVhaHRMYWRSeDlrcFhDZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:24+00:00",
+      "title": "AAPL Dec 2026 362.500 put (AAPL261221P00362500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tWU5RRExjU3hURHlxX1hUZkRNNGFhZWNVMjhlMWxRc2hmcEhqY292WUltTEhKYWN2WFN2aE9PMkpsa0cxUjNxTk42M2JIVi1NOFl0NjdLV1M1blh2TVJnMXJGekZDdw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:23+00:00",
+      "title": "AAPL Dec 2026 317.500 call (AAPL261221C00317500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SdzIyUHpHa2tPZDkyczFHV1I5SnRVdjN6M2stRTVtd0p0NjY1bGZZTHlEM056RmxQdWlwMktDZmdQODM5dkEzTUFadkFFOXRmSWdDejR2T1NTLTRrYmNpaklVQ1FDdw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:21+00:00",
+      "title": "AAPL Dec 2026 380.000 call (AAPL261221C00380000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoTUtRdnctQTlVd3ZEeWEycmZxLUJWdHZlVndvbmMwcXRjdlUzRVlibDhvX3kxOFVUaHFKSEt4MnQ3UDh5ZmlORTRZdy1jb3ZNelctNGs3VW5TdVFjTzFDazFodVgxZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:20+00:00",
+      "title": "AAPL Dec 2026 355.000 call (AAPL261221C00355000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yQ0p0ZmF3QnJnNXlCLTZPeUtsdkRDYU5NSmNhSHVjX2FGcmp5OFlCb0FyYkkzU2xOUnpRN29lT3J3Qng2NDdZY1JNSzVmVnFqLWg1dktKbFZEaG1ueERlcjY4QnQyQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:18+00:00",
+      "title": "AAPL Dec 2026 337.500 put (AAPL261221P00337500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XMmV4WmR0bENBYnV5dmhqTkNtV3lTTFRGV3ZJTXVqLWxHTzZVVDR3T2Fycko0dWpoLTREUXZ2eE4tWWdsYVV6LVEybTBKWTh2cUd4OHpGcE1wbVBTckhhNk1hcXQ5UQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:16+00:00",
+      "title": "AAPL Dec 2026 295.000 put (AAPL261221P00295000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JVXdQbThNcGZVQlF4cVJtN2k5M2RZUmJYdmt2dVFLbkh5YVlQM0MtUmdxamNQNEhvamdtaFc3b3NqaEcyNEtXUXh6VlpmbVJmcE9kdmRBajFITXdJT0VXa0QxTzdSZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:16+00:00",
+      "title": "AAPL Dec 2026 317.500 put (AAPL261221P00317500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54VERVSTM3TTlZMjBUdDdIbXlzRjlVRU5OSVoxMzJ5RHcwMzBjRUlHM3FVNGctRmJjSWRKLTI5VVdJaW5KSEdvbEtHMlNVS1hPemo3N0VNM2hjR2I3U0JQYzRpMjZlZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:15+00:00",
+      "title": "AAPL Dec 2026 352.500 call (AAPL261221C00352500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TRG1XbzFrOWdHMERqUHhTZGNfSzN5OEFBNmtORXVOY1RWVm10aXVmVWpJRGEycnNHbEJDTEVOTnltS3FEd0swYXN1cWozZmY4UGwwLWNPRzVidDN4LVNIbTMtX1pPQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:15+00:00",
+      "title": "AAPL Dec 2026 290.000 call (AAPL261221C00290000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0UlBiXzRLSUlnZ1NJS1NuNjlQTm9NUGVRWjNZR3BHcmt1RTkzTmNCbVhXMVVEWWRrX1Vwd1R6TGVFazJTUEFhdmtBZEMzcGdkSXM3blRpU3plZTYzMDRyRXYyeVluQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:15+00:00",
+      "title": "AAPL Dec 2026 305.000 put (AAPL261221P00305000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CWFM4MXgzWTk0OTZ0V2Rab01jc1RJX2VRalRLc3A2UThROXFrZ2EzbWFFUWRRRkU4REk5VDRvR2d0c3hiUklnUlVwV3RHeVFRd3RVaUhYY24tVTFVOUt1YUVqTWluUQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:14+00:00",
+      "title": "AAPL Dec 2026 315.000 call (AAPL261221C00315000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1udEtOUktrWGYxY0lqWXhOZ2pVdmg2TFRlSUZXU2hrbUxIVC02SUFFVzVvS1FwYjFSYjJIQW9GUEg4dXh2bl9lS0I2LUJRZkVMczhqM1JJdkg4MTI3bmlWWUVja09XQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:14+00:00",
+      "title": "AAPL Dec 2026 327.500 put (AAPL261221P00327500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1d2gxbVFmMzlJM3BfVXRDeGVvc0wzNU5pdXJidzdpOVdiV3dKcldadHJyemRPX0RWYjZzQU1HSklBRVBDeEVVdS1BalVfYXAtYkdRaW5fWW01V0hWaDlLVnlFWndPdw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:14+00:00",
+      "title": "AAPL Dec 2026 365.000 call (AAPL261221C00365000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tenI3ekdMSGh4RThuLTRfUGlqN2E1cDQ0YzIzb1ZXZzVwQzYwUGJxNjZoMmU3cVFENlBkRWNKUlhiZndzWGx0MzZPMXFlbzgzQ0pCRzdKVW9Sckk0Ny1iRy1wLWhDZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:11+00:00",
+      "title": "AAPL Dec 2026 325.000 put (AAPL261221P00325000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IMW0ycWRodDJsNkJ6N1Y4aG1kSG5Lai1SaFlKM2JyTXJ2bzBRMy0zRkJuQVNtWEFWa1JjRDlTYU5wY0llYTc3V2JlQjNxRks3elppMEQ1dHM1THJhTU9rdEVyX3E3QQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:25:09+00:00",
+      "title": "AAPL Dec 2026 312.500 call (AAPL261221C00312500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96S0RfaXdWbnBNMU9VSDlQcFdFcjJzUUhjTEpLcnVoQWhKTE5BTk1LTnRSLVZvMmlZZTlBMVF6ZUxvSHdxV1J1M2tFT3YwLWN2THB3UGJ0b0s4MGtWSXhqczUzTzhBdw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:45:12+00:00",
+      "title": "AAPL Dec 2026 347.500 put (AAPL261221P00347500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qa2pkNWUxbm9YLVBnYVlVdG15NWdXUV92OFE1bFE1OFVzRE1FSzJDNXd4S2QtN3h1cHRRTUxWb2QtbnJYQkV5aktWMDFxeUVmSE54dWl0MnA4VFhIV3dQYUFEZ1VzQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:45:07+00:00",
+      "title": "AAPL Dec 2026 285.000 call (AAPL261221C00285000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92Uk44M3E2NEpyWElXdm82ZHVSQnM1OXdMMWJ1NXd4U29kVV9aUHVPNzVaQnVTOFRHUDZNZC1hQ19nQmkzdy1aaElIUm55MGhWZjU2YVBmX1Z2VHBWVHRTUVdBLTdjUQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:44:47+00:00",
+      "title": "AAPL Dec 2026 357.500 call (AAPL261221C00357500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWamliRU1QWnYzaHUtS3FmMTNJNDVoLXZVelItWjVnSXJnYUNNUDlnSmFWaEh4UlRLdjJsU3M4NmdOMXoxNjFxR3hzSTNjX0h4c3dLems5bUFVNWZjbmV6NGlDaDZqQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:44:46+00:00",
+      "title": "AAPL Dec 2026 357.500 put (AAPL261221P00357500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CdGJzeEpJOWtSNjJNSXJwNGVxNmZpQUZOdW9DZTBXSS1DZERmR3NrT0ViU01nWWtjckZsYWdoZnhoTUw5N3d6ZGlSZEVEU2F0WmljdmI3b2Y3MURndDZWZFJsMWgtUQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:44:43+00:00",
+      "title": "AAPL Dec 2026 370.000 call (AAPL261221C00370000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16VzRXNGFjTW9GN1l2NWhFTUtQVGFTNXFnX3lESDN6Ul82c0NIajNHU1diTF9HYU54ejE5TlJFdGlCSkdnYXhjUW1nMDZySTBsWUJELW50WHpYajBNc2ZJenkwU0lHUQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:43:29+00:00",
+      "title": "AAPL Dec 2026 347.500 call (AAPL261221C00347500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TSVpkaVBYbGc3Mmp6TVdNaTV5aXVkZGxUNUFnX3pPRE1YbkI3eWlVbTB0V0VsQVIwejRpbnFzSE5pMHZJTEtITkFkWHI4TUxOS3ViUWp1UVF6b1pTQnBNSV9UelJ3UQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:43:28+00:00",
+      "title": "AAPL Dec 2026 362.500 call (AAPL261221C00362500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CTDBGZWU1UEtsTG94ZEt0SVpjalc4VEF5bHItN0trSmZFRm5BRzdqWGFCYW1oVkl4eUplN2JhTHk4bjVzYi1BVEN4UjlpdUJEVGFzTGZlbW1ZNUFDNXRESDNoQzNHZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:43:20+00:00",
+      "title": "AAPL Dec 2026 327.500 call (AAPL261221C00327500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lUzNIRkk4LURtLWkwTnhlQW9ZNTlIQjBLTHNpaWp0MmtJZUNDeV95cnNjVGFKTnZhS210QUIxeEk1Y3RBZXNtRXdlczEwZ2NPZGUwYWFOYXRJZm91OExqMHJwMk9fZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:43:14+00:00",
+      "title": "AAPL Dec 2026 377.500 call (AAPL261221C00377500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Oa2tCY2pETlV4cVlXUUZpTy1xSlk5TFp3TEQ4R1NSRkJXTGp0XzBNOGRoTUxGQnRlb3RzTklUYmNib3ZOUTY1MFpZZHRzVnJqbXcxODFwa3gtMzFIS3hkVVB5ZDFFdw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:43:13+00:00",
+      "title": "AAPL Dec 2026 360.000 put (AAPL261221P00360000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jQUtBTkhqUklwT1k3eEt4S0tQanR4cTVYY0JLdkhFNzllbFhJWDBkR0pweklkaDRBazVJX1puWmZKSC15YWRZeHVpcDJNSUNZNjIzNEVPY2k5M21rUVQ1VnZhWjFUZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:43:13+00:00",
+      "title": "AAPL Dec 2026 290.000 put (AAPL261221P00290000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hb2dlTlVXUnBkVGVDYnNhdnpZMW0xMHR2d3JFUlhtaE9Qbmg5MmZ5Z2JUNXczZl9pY3lXZFhnZlRDM2ZBSmxvLUIza2tYaWJpd1hsWmFCNHNfZm5IUDZqby1YNkhpZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:43:13+00:00",
+      "title": "AAPL Dec 2026 340.000 call (AAPL261221C00340000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xWTNpdnU2anpmdE0tMmVGUXlkVjJYTng3a3MySDdEVUFWNFhVRDFELUpuSkhrdm1oU25zWEVCNWdMMzdFNVUwZHJMdFdVaS1FMUQ3UXRoLU5aeDlWcXZjZE45bHpndw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:34:19+00:00",
+      "title": "AAPL Dec 2026 320.000 call (AAPL261221C00320000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aN1VjTXRQQnk1WG9LOGd3WnJ0MV8tUnpUN2JpaFFpd2t4NTlsbnVPX093RkE1eHU0b25EQXFvcnRqRjBFOThLRGxiUTR6cjQ4X3IycDlvNnNRVWxiOTJBRDVyM0tYZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:30:20+00:00",
+      "title": "AAPL Dec 2026 300.000 put (AAPL261221P00300000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85NTI5aExaZ3pCYzJ6anZlRDN0V0JtbGROUVUtcHQzMlRRbktLT0dTVmdudWpqOHdCTjhzYVNza2xmenlhTmhjbmVKVDZVdjlra3RhYVljRTYyUFNwcFBNQmJ4SkpGZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:30:10+00:00",
+      "title": "AAPL Dec 2026 350.000 call (AAPL261221C00350000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yczk0bVV3aDhTUXoybWh4NUI4Yi1kLWF4YW5JYklway0xWHNxelVRWUpINDlNUkRRc1F3OUctM0hMaE9TRmlWbE83ZUJDcldkdVRjQVV6bGg4dnJhRlNUazRIYmc2dw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:30:10+00:00",
+      "title": "AAPL Dec 2026 345.000 call (AAPL261221C00345000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaeGEzTHQ5bmlVMmxrY2pLbHVwYXBWakFNcUtPbG5jZzlkaHFjbnk4Q3duSHM1LUZWMXkxZVMzUkRpYkYyU1FqV2M0S0lKRDZsMlgtdzhacmM0cnFoQmN2Z3ZJeEhsZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:24:33+00:00",
+      "title": "AAPL Dec 2026 280.000 put (AAPL261221P00280000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qcUcwb1NFOVRTV2ppbVh2MWtRR1VhRGlZQ3o2b2VSbnJpT01wcGhrQjJqQ1psQnlNMDJGbU9kVG9uMFFrSlpvSG9RR1lOQVFwcXBibEVUQ29CWUNoWm5mZUYtbkF0dw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:24:28+00:00",
+      "title": "AAPL Dec 2026 275.000 put (AAPL261221P00275000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYNHRsSVpMTmQtOFVSclJxX1dZdTFqLVdqNW8tQzlQZmFXVGJNVjlEbG9vd1FYTU1FME5pRzZKVURmSXZsRHdhU2dROUQteUU1WVBHZG82TE4zVll3ZVdLVk5Zdy1yQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:24:28+00:00",
+      "title": "AAPL Dec 2026 382.500 call (AAPL261221C00382500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iMTdmMy01VGJKcl9weU41d3pWajAzQnItRG42NXVNRnFUSFlhNzl2Y1ZENmpNLUgxb2xoeFRZSEdxSjZrRW8ybU1GZmJCZHNLRVpJSm5aWXBHM3BvSGY3Z2NaTG9Ydw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:24:27+00:00",
+      "title": "AAPL Dec 2026 322.500 put (AAPL261221P00322500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16WUxtVUVuQXB4b08zaWRNdmdwMmluREw0eUk3cXlJLUJpeVdDR2huckdJc0hvNVVwRVlZcTZ5bTY5eTBLVjBwT1dnNlJyOXhUMmUzU3hDUEpLSmpPOEJjZDBCSEJuZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:24:27+00:00",
+      "title": "AAPL Dec 2026 320.000 put (AAPL261221P00320000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zVHc5T1kwR1JKbWluVV9HSVA4X01EdTlsTTRnR0h5YjhwcmxEdkVWWkdwMTRHd3gxZndnT2l3NlJVUUlJb3IwUWI0c0tRSkZaSEdhdEY3TDEweld3bkFuT2ZLUzF2Zw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T21:39:11+00:00",
+      "title": "Apple Inc. (AAPL) Stock Price and Data - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5INHR3cW1odm1qQ05LYWh2NUU4Wmd1Y1RLWktsVTlNTnFLR1BsVF9JY3hSekh4VWROa1o5M3pVdEFFRDhCSnp6NEl0bUpQdWlQaUVBYTdHODZYUUpGYzhJdGNxWmkzenRR?oc=5",
+      "source": "Business Insider",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T19:11:35+00:00",
+      "title": "Apple (AAPL) Is Scaling Back Vision Pro Development - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZFZkSlNYM0NuSmVMMGM0OW5DQ3ZVRUE0Smo3dG54bm5QVjhZMnNkRHB5UlBJUlp3MXk3RjFnMi1ianEySFVRODVEb0F4eVRIckZ6TUE2TWRxZUFndk9wVFJ0X3pLcHVXQXJGUTRPdjgyTkJOaVF3NTBZMm1VblJCTVFBdmxiSU9Sa2NoRlVkU0RUQXJWeHc?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T16:10:54+00:00",
+      "title": "What's Going On With Apple Stock Friday? - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZHVQcXJ3M3NDNjNyZDJmYlk3alU5cjdQZGZLTWx4aGJ5dHAtN1Y3SFEzYTlNcVpEMFlHd1BGMFJFX1V6SW1JbndNVG9vb2xEMXRJcTZQeWNTbkRPaUtrelhtVVR1RjJPU1ZreEFvUHYtT1haenJGVmhTUnlPUHdOcVRweDZqLTFyVWVIRzhaTTNjN05Ga3ZKTA?oc=5",
+      "source": "Benzinga",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T14:03:26+00:00",
+      "title": "Underweight Position in Apple (AAPL) Detracts as Stock Rallies on Strong Demand - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORERiS3hMVXBUdVBXWlE3aXcxenhGRWJ3V3ozODJITER5UmQxdUxzMlVhZDNfQjhqcks2aDgxTXVLc25pS0pWQ0lJamw5NURYaVJ0UXYtVmNxVmRfR2tMVkpKWmljd1RWRTNjUWhsN0h3aGFEN2xmMGpQTHY3aTFRbzgzUVF4R1BtR2ZWWmlyZ1VGYlE5N205Rm1zVkFuR1NITjY5NF82ZnM?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T23:19:25+00:00",
+      "title": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR1lhWklvWC1UdFBzcHBwUGpzMGdtZHZnVnpFbUQ1T2E1VTh1Wnk1VUplenlHZGI0dzN6SGpvWkt5cHgzQ2NuS1JTd1NJR054STV4a2JBdmJadFc3SlQ0cTZlTnphSGlGZGFCR1VqUXhtMXhGeHJCS1hxYTRTV2c2TlBkbTFza0RuTGtxVXZhZWxBbVd6cV9jOHV1bEY?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T23:04:00+00:00",
+      "title": "Final Trade: DIS, SKYD, AAPL, TSLA - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wWFBCSGttUTItUWlCUGZwOG1yQ2dHN1VwSmtEMFdZTGt0NzIxWGZ6d1JNdmFxa2ZFNkZtd3lmamZNSkNGdnRlRVFETEt0UndjV21oOVJIT2RrUXZrV0NKYWNjZXVaSGV6a2YtQTdOLS1QUUtSRC1ieWNkblhFUQ?oc=5",
+      "source": "CNBC",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T14:22:00+00:00",
+      "title": "Apple Stock Sinks to Its Lowest Since September - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbEpJTzI1MG9kNHpZR2NIRTdUVzhES3dhX2ltdHZWNWN1TW1WbW9JaXc5cC02d1hic19KeWlZYXBFaE5KaUVUVTdhX2J6VEhLbnY3ZVJQNmphQ3JiYVhjcWJmbkVCemtVc09NRGVQTHZMSEhBQlNCOUlhUVJuM1BVdXVjb0g5M2EySUtycUdCSGRsSE1RcHc?oc=5",
+      "source": "24/7 Wall St.",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T12:55:01+00:00",
+      "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXVLdEF6NmhRXzk1bEh3YXNOYVBLMjhFUktOcHBXUWtxeFB2Yk9ZUWlwVnRyTEJ3WkJGSzJCYkVicWVSaHh1LU81ekRJSFVjcERFbnJwc1N6WXl0UWlZWE1PMmM4N0Z2Y19mdDc4SHlOTEI4cFZxOHYxdWxrcmp3aDE0czRHMTE0cTh3U3RVcFVMUVdrbzVodGRpaVpSYjZwWTlXVjgxNkdWOVdn?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T11:57:26+00:00",
+      "title": "Apple stock could be in serious trouble in 2027 as these risks loom - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXRoV0d4QTV3OXdtRXJxdUV6RHhqSk5qUDd1UU04ZkhiXy1YUHNpTng3S0VEeFotRm5Zdnp3ZW56WWJNaU1Yb3B6b1VPVlNTMGkyOTM2YUwyalgzNkphQ1cwQWVMdXhzU2UyTnZNUGVHTll2Nk9aTzZ6aDFRUzh5aEVSYmJkUS16dVBlY0NiR3gtMnFDWlktM1ZBcUxFREdjRVN1YjdwRkU3ak5YZnhZM3lzVHdTajhpSXBQb0tRU013dw?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T09:01:02+00:00",
+      "title": "Here's What I Think of Apple Stock for 2027 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQREJNMEhtN0ZyU2tZYmFIOHpPX25sUGlhUThlSTRqd1QwY1VBU0tBQ293dVpYYUNBXy1pMWNwdEZZcXc3Uy1GdF81a1ZXSVJUUzE0b0w3dV8xeWlHakVLNkdFS09EYUpjZ2FRVGRiRUlZOVV3NkotQ3NxYW1TdmNVSUJNTXFobGV4RjJQNVUySFREZHRfNlFQZA?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T09:01:00+00:00",
+      "title": "Here's What I Think of Apple Stock for 2027 - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9naFE3LXBiTmhYS201WEREdnVZd1A1ZUh1bURPckZmUWtJX25CbkRyQV9Gb1IzX2RTUGw0MnlJTkRfT19LcVlpdFdiWS15V1dkTndmWEcxalpuRi12UGt4WHZVUHRELWNyUGhqVmxMTVUzenQxclE?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T17:26:36+00:00",
+      "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2E5UkhxTDRIOWVyemJmamh2cldyakRVZGpJOFBSSmVCdEJwR1RrNTd5SVExaENTc19velEzeVhXdklyc1ltUExlUnQtTWVDS0dyT2RmcDA4M1RNY3dyYS1BWlhvMHdER2RDdkgwcEtadUVVSGd2WEhmTWlXYTVvdks0TFZfemNmSlVXWUlYUU4tU0dNS2xvMG1NWFdsZDhXb3BpWWdyOXZ3Y0I2Y3BJX19yTEZ4SWxydVlyREd6WUo3SG9C?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T15:48:56+00:00",
+      "title": "Apple Stock Falls Despite Micron Memory Deal - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlFldUp3MTl3OU1UVTktTG9yUTZMMm5iZWJCWWYycEg3RUw1UHphdEhHMGc3MTg0TldoeWJGeU5rSWFLQXRhUlV5eXkzaDcyb3JIOThGaEYzMFVUMUZ1dWpWN1h4RDgyNGNDTzdwWjdSTFpCZE5OeFhqb3phRGh5bFowYVZSY3ZIai1hUDcwd3VzY3NvalVlUFlnYUN4R2ZzNTBKNUN1VGo?oc=5",
+      "source": "Benzinga",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T14:35:00+00:00",
+      "title": "Apple Stock Faces a New Test as Its $123 Billion Services Business Comes Under Pressure - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRTEtbGVzZURhTlBtRk1TUUpGcy1UN0hJSnJ6U0J3YlNGNjdzQXZrSjBjdkI4R05oZi1HRkxlbjExU3pTYjBwTGEwUDVBRWFfQlBHaTVkazZHMEpWVHFZeE93Sk9XTmNPc0NieGVRLXZSYm1pMl90SURHLWpUaW84VXhvbE14aG1BQ3RMYWxnTF9VMU5vZEE?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T21:45:04+00:00",
+      "title": "Here's Why Apple (AAPL) Fell More Than Broader Market - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZi1aZ2ptRHU0a1VDS1Z0ZVQzeDNMR1VIR2I4aDZ1VmxIWHBkcmxBMG8yWmhmbWpRQkI2dXUyX3o2LThYVHcwN2JpLXVITDNrNXdoQnFFaTcySmdVaGRWaWhqSHo3aWE1WXlSLVk1WXlJM0xwNURVWjM0NDlxR2FfVUNYZUZibW5kVjAtRDFRNUI2b2U0?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T16:28:31+00:00",
+      "title": "Apple (AAPL): Disciplined CapEx Strategy and Double-Digit Segment Growth Drive Rebound - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRVhVODlUSDk4R3FuUk1QU05ZMDNLZEM3cHNvNHEzcmdaLUxpal9TR1ljQ1MzdmRRdU81dWZNUU5JYm5jck5mVHdwZUpLbUpKYnRTMi1wc0wzaFZzOUVLQlhBZnIwS2hleXFMdzNIWC1rdlR4UzdHM3RNaS11LUNHV2VUaDRqMWRmNmlqSi1FOEd4eVliejJWZmV6aUpDNVVHWWtFWQ?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T14:15:42+00:00",
+      "title": "What Citi Sees in Apple (AAPL) Amid Smartphone Market Pressure - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOektUREtSRFZXc0Y3MDFEWDFnQ1A1Umc2QTg1WjIzcGpDeTJ1UGJsWVVjQTZuZjBnSU55V21LTlpxbmsxZVJNQXdGYmFUMXI1WUYzZVZBVjFDSmNoU0E3UTZDaURjdkJuNEREWTgwU1laUkktXzNyQ094UGhWTld6dVpmWHhoaHZTX0oxVC1QemoyRmJp?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T19:32:04+00:00",
+      "title": "Apple stock is not cheap. Why it's still worth it in a market looking for value - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa2NBWllza1BUZ0RqTXB6UnZHVUlTbEhrRGNIY2lPWTNBQVJhM2gteU9GODZIQmZoRHBfTlBUU01Dei1iV3hlbmpFSG92a2cyYnJTOXhmbnY3MENRaUhSWWtKUFEya2ZrbWhiVExFMWpJODlSaWxkZmJSajU1bFdiRHJfckgzMkpVa2lkR1J2a2hpS0gxdEFwdFUzSlRQd3B3d3pnLWI0NjdJUWxYcDZxd05HTjBEbFBycl95dnBVU3BmT1A5WmNN?oc=5",
+      "source": "CNBC",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T14:35:00+00:00",
+      "title": "Is Now a Good Time to Buy Apple (AAPL) Stock? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82VjJLdjR2MmVkXzc2UG5sYTRyZ1YwUTJ4S09rcHZ5NjYyYnhJWjJYNlAtVVF5SC1aVHEwMFpLNHFDdmw1SDR3eDdMaTl5V0RIRDZxWWUxeHlXNzU1SUVvR0RHMDBvelVVaE9DZTlCRXdPQVc0?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T13:16:19+00:00",
+      "title": "Apple Stock Could Outperform Again In 2027 Despite Smartphone Market Pressure, Citi Says — Raises AAPL Price Target - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMzVyVVBlemdkRnBWMjZyYVZQY3NGQWV3TW9GS240bVBkUmJFcTBlbnY5UTV0dDdrbk5JVFFCMzljVkZmbDZmTmNmTmw1RHNxeUVNSTNaNWtkVVBzaF8wRmt0TUtKVmpCaDNwY2ZtaVF1RFlXaFpseTNYU1VVVXJOREhDSUZHMWVtYlFuUGlSdEZwVHZfSXpmTWk4T2FfVVZ3?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T08:00:00+00:00",
+      "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWS00aV9jN1R4ZnpSRk54ZjFrZVJ4VHpMY2IwekNHT3E3dkRnRVhVTnR6RVlXU256dnBwSHBjWmpPVi1VNFN5Tm5qMkg1RndCVEFQMHdzWTdxZlhfaWd0SXhCMHhXM2R4a080T1FsSm5pWlZrRGwtX2Zma3c3LXNSRnhvY3BJRHJVZFhER2plSXVsNXFZREJjRk1wY2paYVE?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T08:00:00+00:00",
+      "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQczdocWdoNFpzLXc5ekdMVkxpcERQOERCSkhvMkdLX3EyLW1tTjMtamc2ekFtZi1KVWlFUDZ5dmo0MVFqSTQyb3BZaFo4d0E0TEl5NkM3S3IxMEZudWdLRmhhUGliZkFRMjc2TjlnVFBJTjhZQ0ZuR1BuU3YzVkgxQnFMSlFCRU5sdm1QSTZCVUV3MU9odTFHcUZXZFdpY1NsX2FBbngzc2kwS2FT?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    }
+  ],
+  "byDay": [
+    {
+      "date": "2026-12-05",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 3,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-15",
+      "count": 3,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": 3,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-17",
+      "count": 7,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "count": 4,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "count": 58,
+      "pos": 0,
+      "neg": 0
+    }
+  ],
+  "byHour": [
+    {
+      "datetime": "2026-12-05T08:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-14T13:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-14T14:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-14T19:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-15T14:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-15T16:00:00+00:00",
+      "count": 1,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-15T21:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-16T14:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-16T15:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-16T17:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T09:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T11:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T12:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T14:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T23:00:00+00:00",
+      "count": 2,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T14:00:00+00:00",
+      "count": 1,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T16:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T19:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T21:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T00:00:00+00:00",
+      "count": 21,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T01:00:00+00:00",
+      "count": 31,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T02:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T04:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T06:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T13:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    }
+  ]
+}

@@ -1,0 +1,1015 @@
+{
+  "ticker": "GOOG",
+  "query": "Google OR Alphabet OR 구글",
+  "lang": "en-US",
+  "geo": "US",
+  "fetchedAt": "2026-12-19T18:14:43.939768+00:00",
+  "items": [
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T18:02:39+00:00",
+      "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+      "source": "blog.google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:48:21+00:00",
+      "title": "mwezi (@mweziverse): \"not sure who told google about me, but thank you.😌\" - Substack",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1U1JNVkVtRHA0emIzbmhnVFZKN2tXUGtrajdGRXhPNzJrb1dSRVVzV0VRa0YwSUxYYmdVRjhpMTM4UW01QjVWVG05RVNLajJzTXVzV0RkYjZ4S2tmUXc?oc=5",
+      "source": "Substack",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:35:36+00:00",
+      "title": "BYU socials put together a ruthless Google-themed takedown of Cignetti and Indiana after Cougars' CFP win - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkh2djJGQld6UDd2VW9zSzNJcDZ6cy1OMmh1aWVLaWhJYUhhQ1doc1NZalNWNnVPaDh3SUxBOTZMa1JPOFRPQ2RvMHFWLWE3cG85WUxVWDZpXzFCS1hianM3c0dWZE9YbHdIZnFadTBfTnVuZVR2WUtQNHFINWQ1djNERDRSQVdtTk5Bc0h6akN6bmYyT1FXSDZNV1ZBMmhkOUhkaVlWMmlsclc3WnNJdUI5WDdNUQ?oc=5",
+      "source": "Fox News",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:19:19+00:00",
+      "title": "Google AI lead resigns, calls for development slowdown to stop 'AI Chernobyl' - Mashable",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zV0QwNjliblpITENzNlBwSkhsQTBGUnpkTk9WY3dSZ3ZySHpnZE9SdUpHLU5VV0JFQkNCckttRkQ1UzhQM1R0TXFMbWxYX1JEejNOVFh1YjRjRzdnSTZKQU9MTWtEME16Y3JqMk51ZHNWQQ?oc=5",
+      "source": "Mashable",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:09:39+00:00",
+      "title": "Another leading Google engineer resigns, warning AI is 'going too fast' - CBC",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnZ3Q1RiS0tCeXBvLUpqZ19IZjhDN2IyeHpyVjJqUGFVaUZWakNFUjVzOW9HZVNLWjVGTE1HWlkxX0YxOVFWcF8wVXRvYm42VUdra1pycDNCd1FBcGlwWHlWZXVtMDM0NHE2RUZfX0pXX2ZEYkhxaGJzVUpsSzUxcUFFLWg4VU0?oc=5",
+      "source": "CBC",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:00:10+00:00",
+      "title": "I love my Pixel, but Google needs to stop ignoring these basics - Android Police",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zRl9CYmFaRnN4VjVYVGxmN0c1MDVzTk54ZlB1T3YyYURyTVZSVUs1N29aUTIxaTlTeDJrTlNjUkpfSmxjZmRER0RRZERLeENUT2pyb3g1OFptTGRUUTM1VU5kZUpjMENOakdPcFU5TTl2VUwxWDc2NVNn?oc=5",
+      "source": "Android Police",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T16:30:00+00:00",
+      "title": "Google Released Gemini Decision 2 — Here's What's New And Better Than Before - Engadget",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTXFhMGVjZ0V1ajVQQTBBYUtEU09zS2FjRUpZUm5YYzN1T1RiQm4wVHpydzBEckVuM0ZRRk9SUmM4cEs3VXJnaVRzUGxsVnQzalJKblJrMzcwM21FekxzWXM2cEJmdUtOUVFaMUtHcnJIQ3BFSVlwY1Z4VVB4YWNaODlDaWUzcndkbENfYw?oc=5",
+      "source": "Engadget",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T16:00:03+00:00",
+      "title": "Google Stock Has a $515 Target in Sight as Investors Begin to Recognize Alphabet’s AI Potential - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZUhtRHk3NlBnbVpNc0wzZ2s5MjNRczBiaWdadENLbnEwNkYtTzQ4cHVHQU5FQVNqZXhvTXV2ak13ZENvWjRYdk9JZVgwWWJGWkVlbHMtY3ZlcDVGUUY3WUhweG9nTHo3OWx1ZGoxdTJhR3Byc25QM0JCNm9FSTI0VUxYQU5pcW9jS1VXcTZnaGhSVTZqOHllV0twWXV5VVpwZkxlWmdiZmZsNGZjYldkNC1rR0NobU1vb2xUcXJyOTl4eGROVkowSFhuTzNLZWRFNHk4?oc=5",
+      "source": "Barchart.com",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T16:00:02+00:00",
+      "title": "Brokers Are Selling a Chance to Collect Google’s Monopoly Money - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3BEVDNmdWJtbWhVX1J3Z0dnLTM0aUdPc0h6SngtczdvX2U0UHlvVnI4NW9ZZGdyT2pSQm9tR1lDOGx3NjloNFBzU0xyMFFNQXlPMHpWTXVZeExRalFBeWI1WFh1bE02TUZGcTR4bnZvdHJWaWI1amg0aXdYdzA2bnlsLVVVX3VaQmhmZkdpclk3X1ZXZFJVc2tsUUhWQ0NONElpblZUUVotejhuOWRWTjZqcVF5TnNT?oc=5",
+      "source": "Bloomberg.com",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T15:30:16+00:00",
+      "title": "I downloaded everything Google knows about me, and the location file was the part that scared me - MakeUseOf",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IRTNSSHpyR0Z5NDMxR0RJclBqM3JaMUtOdDBkZ3VwYW9GaU1TcU5uSUl1YnJNQ3ZOVjhlbmFIaXhISzBBME5OYkZHLWo0dnp6eVR3ZUQxc0VJTFJhVWI4X3p5WGZtenRGYmN4MlVHOVpITS1sQmQ4bEU1V0x5dw?oc=5",
+      "source": "MakeUseOf",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T15:05:22+00:00",
+      "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+      "source": "Axios",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T13:50:51+00:00",
+      "title": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWluZ3lReFRfR21SeUw3bmNJS05LQXpYMl9KVGdBT280UGNzWFN1X2dwUVZtZUk1UzBxSDZUS240dDVmMi1fVGpCNWZ0Slp2R2pHdy02ZHhxMTBWQlE1MVc5Sl9rQTRoOTRVZzBmVHZjTW05Y19mOG9fQ0NEV1FSWThXakJwUy1sNzBYaFB6dmFOalRmdlpZ?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T13:45:10+00:00",
+      "title": "Google Tasks with Gemini is the only to-do setup I need for solo work - Android Police",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFhpT2ppbjFTUzROeTMxcUZtTW5BSGVxQ0stZlQ2ZW5Qclp6RUJ3TXhzNVdNR2FsYWNCQUpaNTRaZG9QVDJORGhPOV9FZElnS3M0NEFrMWNhNlZ0QklWRVg1bERtOTk3TnRiXzZ3V1BSYjFpeWNYR25BRHZQZUNYZElJUjhTU2dsbjhaakFYcjFnNlNiZk03aW9qMjIxdkt3ZkE?oc=5",
+      "source": "Android Police",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T13:19:18+00:00",
+      "title": "Alphabet Stock Is 30% Off Its High Near Its Cheapest P/E in a Decade. Buy the Dip? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQThXb3R5M2pScGN4T3V1NDZKNnp5TXlaN09pSklHVFlCMUpiNGczd0FGZTZJeVB0NGNrSkF4dExrR3VMRFpMZDA0anRWTXhHRFh3OUxwRXhPRTFCQTV4cFA1WTNIeFpHOE5qRmEtY2dZZGNHdXB3Q3pOS0FDUVpnZkx1WmFILVNwWHIyR3ZJcHBlcnFMRlBIUlpRWjMzSTBiOHV5b0FwWTFZcG9Kc0lqWTgxX0dVdVFyUmZ5TldvMVpteW9lenRnZ1dySTFhOEVyY0hIbFF4MmM3WnpRUFZ5M3VpcGFnUmdBMmJRSEdJNl93ajZhQ0hz?oc=5",
+      "source": "The Globe and Mail",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T13:19:01+00:00",
+      "title": "Top 10 of 2026: OpenAI, Google Transform Effingham's Future - Effingham Herald",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdE9NV194VWNWMnRibHBicWpjZEtrRE9veEhsMXNwTTJuazJqQTB2a2JwZW9ta2VhUDlyX0xKWkxIdnBaeF9jT2ozRndxRVF0dTZnVklwMUEyUkhoV2RNdk5sVHplTFJlWlk4NERkZXNCaXZoSGM5ZVZPcDI4WTZNSTUxbUlNZzZRZHBkWGJZMkdTckZxR2M3cWpoanFGTXhmT0ZyaC1vbi1jQkVxakpaVV8wbkV3bGtGOHgxZXJsU3F1ZUo3aWtkeUc0Zy13QlBrX0JIaVFra0syNWE1aUs0SUwzbzRPMU5ReHc?oc=5",
+      "source": "Effingham Herald",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T13:13:00+00:00",
+      "title": "BYU, Big 12 taunt Indiana coach Curt Cignetti after epic CFP win: ‘Google it’ - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOUp2YWVDX0l3TG03WExsdko0SUs3UElVeUo3cXViLVB6Zlk1Q01kN21EZlI2elJURnNrVm4tMEhWZm1GQkpuOGY1UGJkRUVDUGVtNm15Z2VwTjVGVGRCamZ5WTAyUEdnOHk2U0J3clFRc1hsS0s4Z2VjR2FkQUUwX3JieG9tNnktMFM0MW4wZW9TR1dpR3JUQ09nZFZyeTF5N2Jua1RhYjFocExoOGhyVg?oc=5",
+      "source": "New York Post",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T12:47:37+00:00",
+      "title": "Alphabet Stock Is 30% Off Its High Near Its Cheapest P/E in a Decade. Buy the Dip? - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TUkp3OXkyNDN6UXZ4eUpnQmc0ZEE1NEY0QUJHSVRKcXQ0Q2lTNDV5dld3YmhJd3FnVWRiM1VDTVBiTFY1b18wZEQ3SzNrc042Ri0xWDk2WVZVRC0wNEgxY2ZjS3Jqa1l2bl9zeHJLd25nVHhCRktqc1V3?oc=5",
+      "source": "AOL.com",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T12:47:00+00:00",
+      "title": "Alphabet Stock Is 30% Off Its High Near Its Cheapest P/E in a Decade. Buy the Dip? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSkpEWnlLN3hHNk40V1cyakg3dC16MENwQUxzZ2FjSEZMZko5VHZJVjFCSF95cl9Ed3l0YmFNZGtUdy1CbVNkTktOWDhYdmVFM2RaczFFMU45QUY5MWVlT3UwMlR6SWZZSXh1dFUxdDZvOHhKQVpqQzZyMXZXbnJKMXVQVndNUDlXMHpheExaN0RsVnl4Qk9VUFRyYXFEWmk4eG1SQXN5UnRnLXBWNUZSbE1ad3YwYS1KOXR5aV9qOFA?oc=5",
+      "source": "24/7 Wall St.",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T11:30:10+00:00",
+      "title": "This Google Keep feature turned our family plans into one shared space - Android Police",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPODB5d0JQYjlnVmVrTDhuWXVzMVloRjRLWU9XU2E5THhTZDRRRndvM1VUbVRLVF80Y05CeVJaQ1JobDR2clVjeEhINmdHdDBDVW5LckJzSi12dkk1ZGk0ZnRfRXlNcHBjbDloeXBSNV9tU2tuTEg3VmF4MDgyMDRqWDlQZkJWMU1ybnpUOA?oc=5",
+      "source": "Android Police",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T11:09:35+00:00",
+      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdVF5cUR5OXBrZTdiRlZIeHBkNzQyM2YxM3lGTXNQaHhhLXNUUU1yMkI1QmZFbkwxUy1jd2Y1RlRmLWxweVFnS1RoQzdub21YQmZzeXh1a0RXT242eF82OTdPWVpndmdiTm1fbFJ3QVR5NXUyLXdQaTByLWl1ZHRRZXBvX2o3bTJnT003ZTk3TFZNSmNKVnZWaVc1OFF1SmZJZ25wR3B3?oc=5",
+      "source": "The Decoder",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T10:02:00+00:00",
+      "title": "Alabama loves this classic Christmas cookie, Google says. See the recipe - Montgomery Advertiser",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR1pDTDNSRmNqZVZWcGxsS1A1ZnJILUttR2tIdEJTVmlIZHdaU2dXZ0VJc0l6WVhpTGJoaTdqR3ZLcFE2b0VZLTROVnhzUVozVG1WZDFPVlhBVkxlX2dwRFZRWWRXc2NkYkptUWxUOWxXaXFSeDJBbjZYMUFReGRQR2x3VkV5aWxUaUJfQi1BeU1rRWFkT2Q3SEtTZHFvc3gxRlEzNUx1S2ZLd0NMcklXZWg0Q1RRM3B5d3poWVJDZGhBQWU2UnExTw?oc=5",
+      "source": "Montgomery Advertiser",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T09:25:19+00:00",
+      "title": "Leading Google AI researcher resigns, warns tech industry risks an ‘AI Chernobyl’ - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTFPVFFyeTNBWEt1YzRiNEtUQU85ekhGWkVVLTNGNUdkc2N5NUNfcV9BQ19DeV8yeV95bGhQZDZKdDMyQldiVWhxcjZOWlphLVFNY1RLRjM3RE51SkVjdzJCLVlYdWpzVE8xZ1pWaTBnRllDeTczOWhYZUtXRDE3eTdlS29sZ0xDRmdDZFJIYTNuOVJDOTcteV9Jc0FwdFphaUNyYjZ3TmNydXotYlHSAbMBQVVfeXFMTlNsZnVWX3l1OU1ZbEpvZy02T3VrSEFKVDZkd2NOT1VtOEl6UDZ4RGxPdG9WQlp6SFBUVVJDdWVqcm9YWVZaQm9iWXRlZ0pCRGhLWWs3SE1CX25RWkhKaEd3TTZTTzVVWWZFRjdRN2NnZE44aUp1S3B6UFJTYTZ3UVVZVG83c1psUy1kRHJab3dxQ0ZYaWRLbTRQR283aUFuQ3oxdlgxSmsxRHZJSFJsODlsaG8?oc=5",
+      "source": "The Times of Israel",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T07:37:16+00:00",
+      "title": "Google releases Android 18 Beta 2 with the hint of a new HiLight capability - PhoneArena",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHT0NkU0tEdlNfTjdRckZfTFMzUC1XMEF2S0oxUFZDSFZZRV8zSDR1R3dueFhWS0EwVHl5WHYzekhaOTgySDJLa3p6QkFQbVpvYUEtZFpFNmFGSmJQQXQyaW1wN0RtcFpzWTlFR0xFeE5HUVNlc0JZOUhuc1hMOWc?oc=5",
+      "source": "PhoneArena",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T07:23:00+00:00",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TbTQ3NEpVVjMzQ19VTHBiYXp6U19kZ0pQNWdJRm5hMTdocmdoY0xvUHF1VF90SWptRS03N3c1SVdfenVEQkMydkRSRHZOaXJUN3BMUjctcS00ZUczSTZiQ0JZUVU2YlF5RXpsX29maWMtcW5tdk5jTTNR?oc=5",
+      "source": "The Hacker News",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T07:02:00+00:00",
+      "title": "Second Google engineer resigns publicly amid AI concerns - AP News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+      "source": "AP News",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T07:01:42+00:00",
+      "title": "Alphabet: Misconstrued, Unloved, And On Sale For Christmas - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHo5YmROVG9MWC1MOXlmdnQ2VVc2bnRRc293U3ZpSjJmMkJPaThLcGx2cEVyRENxb19vV0JVMk1HaTlxWnNuMEJxQ2FTb0FVQ0ZlejBxMHdiTEJXMTNsQTBhZGNJYnhtTTZ0WktsRHo1Z2pIRzFUb29xS3VNOVBYR19pYm1Ibnp0MXdaaE1VS2o1WllNaFRBVU5aSDM?oc=5",
+      "source": "Seeking Alpha",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T05:33:10+00:00",
+      "title": "BYU, Big 12 Troll Curt Cignetti's 'Google It' Quote After Indiana Eliminated from CFP Quote - Bleacher Report",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZUluR0lyMG94dk9vcDY4dG1OVUxWTFl5M2JkaS1rcHNzQzF4eTR5Qm84TVYtZEdOWnh5UjE0UGYxTW1YRjBFNXhaOW90bnZweWYzWnNvNWN2SnpJbnRWRVpxM1IxMjM3X2wzbmRfY0MydGp4OHR4SlJjaER4WklhNGZ3VUp6N2llaHRSRFFoYV83M1JBYmhTdjV5SmJrbUM3TWlyZC1lc0JEQVpNdFlkUF9PUFR3VGdMSEpMVU9LUFNGcS1qaFE?oc=5",
+      "source": "Bleacher Report",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T04:59:00+00:00",
+      "title": "BYU trolls Curt Cignetti after beating Indiana in College Football Playoff - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcHY3cTB0RzJLYmJ5NWdqX1dGTHZwWE0wTHJXeUx1b0NvOU1hc3lpN1F5dlVNYzFlYlctd1p2TG9GR0plYnh3Z0p1NVhkRklxb2NYX29SQ2RRUVRCNWEyc1VfSUMyNzhXWmtMWXRsa0dWT0c0TGlzVEgtaXN2VGUwNzBJcENKMnFQY0c5cHB0amdiMlE?oc=5",
+      "source": "ESPN",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T04:02:57+00:00",
+      "title": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’ - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlJHV1Z3VGZJTWg3b1lBaF9Gb0pPbHl2WFFrWW9DbkRUZlp1Q0NDV0dpdXp3QkdjazBCa3JiRk1oU1hBMmNsVXFveHhuQVVRSEI4SXpNRXk1bFRMNFU2LWk0UXJuTGRTODUycXNsS3ZYc0w1MTFGd2lBR3RMczNlQjJhU1k3UEFaUExMaXZR?oc=5",
+      "source": "Gizmodo",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:17:00+00:00",
+      "title": "Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWEtbjFmWHVmNDJvNXk4N0xNd2JZbFJjaUdOa0hkSGEwYWgwTHdLQnE1U3cyaUhHeDJpWlRVX0htMHdlM01iRTZzLThrWHVGX25EVTZnTm85WnB6VFhVSGtLTEtna1owQ2hWTm1lZTRsemhNVVFvc25pWmNoZHlUby1jVDk3aVFtNGlnSTJrcWNrd3l1aUFiR3J4cnlzUTNE?oc=5",
+      "source": "SiliconANGLE",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:04:00+00:00",
+      "title": "Google’s deal with U.S. Army grows to nearly $443 million - AL.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVElXS0dzVThMOWRmTjEyMnJsWlhSeGlPZDg5eVV2RGVTeFZXajRiaFlERXV0RDl3TFZSeGgxT3ctdXZxcThmZkZqa19tNG9sWmhFWW5nZUh5MDBjWVh3emRBQnA2dXlRd3VJOWQwWWs3NGEwSXM2RlRJcEhUSlVtNG5BYlUxVkI0dmVJOTNUSmNjQ2RE0gGoAUFVX3lxTE8tSnYxVmowdjJkNE1abkNodXRrQUNIcnpjVDFSN0pjTGs1QWFoUEhRSExNdGlJdnpBbUxXSTBtR2IweGtTcHd5aGFsZHpLVGMyalhNTlJoUzc0STdYb25Ga1RScGtKNUxDTERyV2FWUU5PeGFRRFRhVzBCUmFTdE9lNTJLZ2FrUTlfblRXUF9MaTR3RkRla0U5UlJOM1V1ZWkzclEwZ2tUcA?oc=5",
+      "source": "AL.com",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T23:41:00+00:00",
+      "title": "How to enable the Gemini app’s deeper Google Messages integration on Android - 9to5Google",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSksyV2NCei1pdlhLRHRnSjVoUHNJLXM2Rm5ha1Q3RzN4eVJ3TVR4Y1FwcmxwaGxBb2dvLTc5ZHhtbGxqcXZZU29sZTc2WVBqemc5X1hmb2wyR09fcnpscTJDT2hJTklESnZFRnVMa2UtbmJyeXpIY2hvOEJKU2ZNaVJFVQ?oc=5",
+      "source": "9to5Google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T22:22:00+00:00",
+      "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5",
+      "source": "The Guardian",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T22:19:44+00:00",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPakVkMFJuX2ZncU40OTRMVzJ3Uy04aW1zTmthd21sRXkwUzVPU1RyWUV5OGRIU3B1V05MUXJxaVVVMkg4akh0NldHRW1LWWNDN1pfUFh4SW5rNE5GZ2t0Njd5UGstcHpkSjlzaERrNjh1Nk1SQWFFMEhuZmY4cnhpLWxGVGJ3V3puRnJsTnVSSFpoTTJIN2VQRUdJLUJjMkFLaTB0YWhFbXF1ZW5pY1lvYThqTXhITDl0STZINGxtektGbWNO?oc=5",
+      "source": "TechCrunch",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T22:00:10+00:00",
+      "title": "I wanted a Google Keep replacement, so I had Claude build one - Android Police",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORUFXWVJQSnFLTXFaR2NzMVN4WHY0TjNBNm5iczFyYjZRSEFpTWJTcDdTWjlHalRWT1dxcnBkZ1VpSkVKNjJ1SEFGSkFlTnZ3TVhFSTFnY1d0OVNlMFVOMTBhd3JFSG12LV9RX00yOFZFOUNldmJfeGFIYWl6Vkc3THNWdkI?oc=5",
+      "source": "Android Police",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T21:59:31+00:00",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away - Ars Technica",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRnRQenlMd2FoMjhsQ1M3MnhxWUwyWUY0SkY4RjIzMnpOUEdCUHNoOVQzeV9XNEJvVFlvLTlGQXJtX01Wb2hvdEJsbFUyQzl3XzhmUlN5VGNOM3Q0Z3lxa2ZLdnIzWXBxUHYtUlAxNnFaRW1TaWpCREZLOHRFOVBya3lfUVNLTWRaSC1HYXVLblQtOFhvLXFjU0dIOXNFLTRsMmhMR2tWRQ?oc=5",
+      "source": "Ars Technica",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T20:42:32+00:00",
+      "title": "Alphabet Stock: Google’s Powerful New Gemini AI Agent Could Unlock Billions in Revenue - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZDBmLWFhOUM4VUtxRnBPU1VnT0hJTTN2Uk5MSWZta0hDbV9yWjc5MjNJWHdmR2VQaDNjdEVidnpBRHA0dE1IY3FucUgydXNNdWpKekd1VXJ2UHk2MWplWmYzdnFodWVpYkVLcUs4czk5ZjNTWkFyczdIOEVXeUxlaXdxak9mbURaYUhhc3JJZm9iMWpEaVhLUVd4bWxhRC0zbDRueGxobXdFSjNqMnM5ZmhTN2VKeHBEUy12Yk1MajV1QkhhZ25j?oc=5",
+      "source": "Barchart.com",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T20:00:10+00:00",
+      "title": "I tried the new Android Auto experience; Google finally nailed it - Android Police",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRjY4VUF2TjFaTTF2eFZyYjVMQjlKU2d0LS1qa2QzbXNmWW9DOXRGLXZXNFJ0WWI5bHZsSzBsenl1cUgzc2p2aVZRMk82eUl1UGhfQUo5T0JoOGhaRmE0eHFZT3ZVZkJrQU95TGRsX0VkZW94QXdZeVBPS3l5eVJzRTBmS2t3V2Fr?oc=5",
+      "source": "Android Police",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T19:59:04+00:00",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5",
+      "source": "blog.google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T19:37:00+00:00",
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
+      "source": "The Guardian",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T19:20:10+00:00",
+      "title": "Just Google it: Study shows search engines support independent learning better than chatbots - Phys.org",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yeXlGV05mTU1BdVh3NjdGdE1zbUlFOWgyN0x6WUNOcUt6RmUtbk90cWt0eUNNdzlYY3h6N0pFNi15VjZQLXhXeXVhaXVMLUhpYUdHUng5MHlRdGlncldYa1NLWmZtUzBsQzQ5M3F5bw?oc=5",
+      "source": "Phys.org",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T17:14:37+00:00",
+      "title": "The year in Google Cloud — 2026 - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Dem9rMXpJdFBqUktmRUlkRzE3cXhrSWVtQkI2OE14M0YyLUdkNHBSc3FpNVRNYnZVWXkwYlE1Q19wM0tIYVNMVWJYUXg3eVBncXdOczhHNmhNLTk1aWZ1UzhfUUx1dUlQU0xOSS0tYm9tMFJwQUJhY2JuLVo?oc=5",
+      "source": "Google Cloud",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T17:05:00+00:00",
+      "title": "Google Pixel Tablet 2's stylus and keyboard were clearly almost finished when they were killed [Gallery] - 9to5Google",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9seTVsUmxRRWNaQWYtcGp3WTZBS19zTE8yY000N2ZGazctS2hBeS14cERUMjhtQ1pNNU9jVjRjQmJGc0JhalNqSzM2eTF2LWFCWkIzaEdzczcwMzR0TWxPeE9qN2VwUmVmdTZNR2pkamE5ZnhibDNlWW5sUmRxb1E?oc=5",
+      "source": "9to5Google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T17:03:13+00:00",
+      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity - Google for Developers Blog",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEZsZ0xOaFJGX280Uk5NWnJqOHc3b3NQNTJsbzZfRC13aGJza29MS293OW5zdm9Xd2lYZnJadWFaQmQ2MUV3TWxRdXkxV2hnSXVYZmdNb0I3RmxlN0pQRlBwSlJOVGQxUktQRXktWG1kS3V1NkJJVW5tbUYyUWRIWFpTWjdFVnFYSHEtd3ZteHhYMGRiTktqNkVJNHRWaHE1T3dId2NCeDkza3BLREdkeA?oc=5",
+      "source": "Google for Developers Blog",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T16:35:20+00:00",
+      "title": "Gemini Helium: fast AI for high-volume workloads - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5",
+      "source": "blog.google",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T16:33:45+00:00",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen - Ars Technica",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5",
+      "source": "Ars Technica",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T16:00:01+00:00",
+      "title": "Google launches Gemini Helium AI model that can cut coding costs - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
+      "source": "CNBC",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T16:00:00+00:00",
+      "title": "Google rolls out a faster, cheaper Gemini model as the AI race shifts to price - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWHdJQWUxN0E1ekc5VU05cFg0Ums0TjIzVWItVXNIQWVUa2FENnd1bXRRZ0JmQngxMFJuc3h3N3VvZHBuRmpIQkZ5S1JVSmhTaGhBajlKNXc1MVd0ZFg5dmM5OFdNVGNCRkRZR3p5dnVvT3NZamt0SGxBdmp4enJncDlKNFd2VldRRFp5UzhyYldGT0h5cDZZSkMtbTN0Zk9MQmY4YU9lVlRTZW5TeTVOSmlkQS1CeXYtZlVBenVQODFXcVhYbFZ1ekFGZ2laVXFLak9N?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T16:00:00+00:00",
+      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen - 9to5Google",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16dHZzZHFUZXFfcjV5M1A2cy1WZWc3V1RmRHVfYWlFaVhQcC1yclBkM0llQWp1eDR3QmZiMVNSUnhVbUtPb1VWdFZ4M2lzSDZ2U2tpcDEyS1REMFpm?oc=5",
+      "source": "9to5Google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T14:59:00+00:00",
+      "title": "Reddit’s Expiring Google Deal Could Pave the Way for a Bigger AI Business - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLS04cEZQX1Q2bnpVX183dEo1a1gtRjRsR0czOGVFcjlXQXdFRnZfRXppa1Y0VW0zNDFBM3F0bjJlaHJlMlhDdnRDd0VUcWJ3Z1Ztb201MTBtV2poYzIxNlcwUDA4dVFhMDlYY3VyNzBnSTlqQ04zdDB3Z3NNTEo4TXI2aw?oc=5",
+      "source": "Barron's",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T13:07:30+00:00",
+      "title": "Google’s December 2026 Core Update Finishes Rolling Out - Search Engine Journal",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdC1HVnUzbEpuWlVzRUpBWmRzUU1qNVRoalEzc1lOdnlSYnM1ckdCa21PckNod294a1VJMDB3UnBvaUdZQU5vclJUbU5XdEVWeFhhZGhrcjh4VmtwRE5GVkZXVElNTUdPcXVQQzA1ZGNXNzNQZTZvUk8xcjRWdWY3czRnR3JVVmM1czlTX0lR?oc=5",
+      "source": "Search Engine Journal",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T10:03:30+00:00",
+      "title": "Pixel 11 vs Pixel 10a: Google’s Holiday Sale Leaves Just $50 Between 256GB Models - TechRepublic",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DVVIzODl4elQ2Qk9UaFVSQl9oLXhPa1hfSEl1MHdFUDdkQ2cyLWo2a1RHRWJrcy1sSnViX1ZwVDV5MVBaYUdxQ1ByR0dwaC1Pa2d3dV9yaHZCUk5sbkZjSGdISzItVWNnaFBYMTE4RG53UQ?oc=5",
+      "source": "TechRepublic",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T09:06:01+00:00",
+      "title": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcW9OeFZaS3Fjcy11di1lbWxCRmtZYnJoTWRKemRUMGtSY1FxbjAyLTVocnFPTUQwTDJNNkpoZk96Tzh6QkFzMjYtQ2ljbmtHak5fQ2hYeFdDTmJWN3VMbzlDSllqbEpROXFobzc2RVcxRUVBbm1ReWpudU9RZmxjN0dlZU4xNVNEaUVjNTcyNTJHTm5sUlNIMnN6bzBRZlVCTG9ZcVZMQk50elRwSXkxck80SQ?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T21:52:28+00:00",
+      "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search. - Electronic Frontier Foundation",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGVLSlV5c2xzdnhhSzgzbGdtcnk1WVFqZjZZZ1Z1R2I5WHZMTHZUTVVHRm9ZdllrUEgtQWJGX1lENUFCRnV0UXRBSHNVY19YeHJsOUtJRDRVNmYzNE9aTGxHQ2xob2tSQU9YdWRlT29LVGtpRS1iNWYzcW5yNkl6NFphZWRzR3V3aUVDVVRqMXZLdE50ei1qUzZ6MlZCX0E?oc=5",
+      "source": "Electronic Frontier Foundation",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T18:06:51+00:00",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators - Google for Developers Blog",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXRvelhhaUhrZkVweUI0VDdIZHZOMXk4SVdwaXp6Z21TZXIxU3B2TVNIb1VybXNpaGdoQm1qTVhqU2pablJ1Zm00eDhZeVcySmhpNHFnbW53R25jMkN1WFJ5OXJ3R3JuN3JMdTRWY1NiZ0tTU0d1WEhicEtzbDZQRmI3MEZ1SmVWbUx0TUhtQVVUTG9HY2lSOA?oc=5",
+      "source": "Google for Developers Blog",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T18:04:45+00:00",
+      "title": "Inside our project to curb stop-and-go traffic - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYmplTnRhNHVrdURHb3NjX2hUVkQ4VVBUeF9BQmtMNng3anMxRU1TMmtSNHktXzBybko4RUZyaUlGZlhKUEc4c1V6VXZwMkVYTVhUTW9IaXQzSWxWc0lBRU81eTFFNWNjRHFFcExQM3h2aUxDT0ZpaWFOX2xvendBT0VmNzl5VUZQTHljY1NfaGtyczZ0ZjJRMHJCMHNxVlEySjBuYzl2OA?oc=5",
+      "source": "blog.google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T18:03:35+00:00",
+      "title": "Inside Google’s Decision to Roll Out A.I. for Kids - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdG1KdDdLVE1wMVJrOHhZaEdJZXBSLS13Vmh6UlN1Y2lVOENSS2Faa01pb3ZrNnVRLS1WNmxTYTZHZm9zTkVPVkNCRkVLRlo4V1Jhb3Q2bXV2SjBFTWZyRWJWNGVZV3I3eG5WdHN5MUlrU0dXUmNscEZaWFZKMGNybg?oc=5",
+      "source": "The New York Times",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T17:08:55+00:00",
+      "title": "Introducing EmbeddingGemma for Biomedicine - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdzhzNnByd3BkSFkxTVB5clp3TnNtbENEV1RkenJSQzdEZHFLekpPYThFVWRNUXpOMjIyNkpaZUNwZGRtbGtyOFFJbE1RT1JNckN1YjZ0V1VqTDBESk9ZVXN6YWFWa2dKZjhXWHBtWkJCQVZkdV9ZMld6UElDOFVtUFFqb00?oc=5",
+      "source": "blog.google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T17:08:55+00:00",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights. - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUU0VDhjLUxYNG9BWnJxNWlzdlFvNFoxR2tSUm5PRUpjUnpaS2RkSnJQUXBOTWp5d1BPZXBtY3FQQWRfRlV5V1pudlRpY0MwclNwb3lCODJXNU1yUk52NTVoanJremVNeWxqekI2SVFua2tUWXNpQ0N2N0tBN043N0hXZ3I0bDdyd3c?oc=5",
+      "source": "blog.google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T16:04:56+00:00",
+      "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc3h1ZzRURm1NUHpKZlZtNmtjUWRoLTRaLUNEOVJncVpteVBPRU9ENU5zR2JIOGlmOXVwM3gzMEh5QU0zV1BVM21FcDVFZmZwb1ZpQXAwcHhPdk8ydVJfTU1ZVkp3V3dkdk1JRFhjWVJFVER2c1dfSGdZTGlqb2Zxbk9fc1dIb09RdFV6VVhyVQ?oc=5",
+      "source": "Google Cloud",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T11:26:21+00:00",
+      "title": "Google is limiting Search results for users who aren’t signed in - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnJnOW4wekEwcEQ5NHQ3eE1WZ1o3YkJvZXZHWkVvV2thTHZkTUFWSTFFRnZ0RmxWUkpLSkowQnlsQXE3N2JURmFjaU1tUTY3QmNqWlJ1ejFCUm9leEdFaVF1R25TNVNQTzAtMjBYUWo1dHBDU00xWWpxLUs1NDZKSDI0djZwb1cydnY2LU9ITk9oSmVfd1YxbzNQaG9pdi02dTR3?oc=5",
+      "source": "The Verge",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T05:14:59+00:00",
+      "title": "Sergey Brin’s remaking of Google - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbWt2NlVqMlh1MHpETUo4bFFGY1ZUSnJ1c2xhSkJiVFctdHNxT2tjMUM5N3hmQ0c0Z251ZFZMNHZSTnl3VktWMnpQb3laR05xTm1qdldlUDdTdFhFVlZiWnh0b2lEU2o3RVhJakY1YTlla3RXUHVTUF8yWndEWjFub0tid2I?oc=5",
+      "source": "Financial Times",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T01:19:32+00:00",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+      "source": "BBC",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T22:11:43+00:00",
+      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+      "source": "Reuters",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T22:01:11+00:00",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFNSalBoSUc3Nl9xSjF0UzVCT1BNWHVsN3E2Y213Q0tDam0yTExoaXVtSEhrX3UtM2gxbUxKcmhPcGFiWHZqREt4TUdYSDVsZ044VnMySjdDb0hqZGNNdTlrUkhvX3VaeTAzdkp3Y0dYc1NFc1h5eXR0V0FicnEtdlJFdEJySGRHZXp6Q1N1RURVanpyaC1SZ2VtRlE4YzR1WkE?oc=5",
+      "source": "TechCrunch",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T20:04:19+00:00",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlhSYlVuZERJTWlOOXJFMjhHTzRGVGJBcDAtQ25nWDFMdVdiVmhhRUtvRnhXT0NtTzBXNFJVZTNubUt0RnFRZ1g3MXhRbkpDYTA5NjVoVnE5d0RDRWxLR1cxbjNPUk1YVlBGZjdmdHJjNEZUVVBJUm5lRlpyZm1UdGxoMkV5SWhYLWl0bF83cWdFaHBId3k1VA?oc=5",
+      "source": "blog.google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T17:49:10+00:00",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion - Ars Technica",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekh2ZEUxQ0ZqdlJzc0JkUmhlZUpTa0FtOVF5eXl1eHYyX1VZYThrT01zd1pXMHRiSkF0X01VX0tNZUlZeU5ZdUpDUkVHUWpWZ0RhOGMyYjdlcmxxX0ZGYnFOSW1oVGNtbWI2c0R2eVhvekZXZ05uQU9JSFRnSy1FeWNSeGhsdUJ1cjllRVZxT0VEakZ1TnZLVjNmaFU1dF9fZzBwT256dmpPbFJtV3Vjb1Fn?oc=5",
+      "source": "Ars Technica",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T17:39:53+00:00",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaS1NdEtuMC1jNG1hUnhfX3VYSGVjQTcxMWJVUlRWcGNjMVZmLVBGT3V0S1hQMGE3bEY2alZRVjRfX3cwR2h3ZHJZTXdDMUJ3SjhMUFpRTXJrRGVXeTNpY1IwX2JMQUR1ZG91SmU4UWc2am9mdWZUSFhpbEg5WExVVDdNXzJPTldFM0l0ZTRVQUtaS3dhUGJEdXRvUkdBNHdnRnFrUWZLNlMwdw?oc=5",
+      "source": "TechCrunch",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T17:37:42+00:00",
+      "title": "Run Swarm and Orchestrator in Google Antigravity as a team - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUpxckhqYzI1LXdmazFCOEUwN0ZaZDZ3VkUwU1oxQlFkLWQ4Q2JKc292cFV1SFJsMEJ4dmFPMGhDeXI1OW1LRFhXbkdfUlFpX1FURUx6SzBIWERwZGpkRFJ6ZFVLZFd2aTVRUl9xZzJXUDFYdjNkZUR6dW52VVMxUnBFNGJ0SExlYVBHYUFZVWV0U19xb3IwNWxYMlZrRU44TFBERzBfUFYwMnJmRzVnY0tPVQ?oc=5",
+      "source": "Google Cloud",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T17:16:36+00:00",
+      "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
+      "source": "The New York Times",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T16:45:17+00:00",
+      "title": "Providing schools and parents controls for AI products - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnVmUGpQaWkybXRiRUFNd19URHRTTGRqd01ZZ203MWJ6NHlaVWZ6X1pwZHNVcVFWV3NTQkVBd1RtVzc5LWpkYjlCVlN0NGR1UG9EMTRCTy1sWXNNdkIyRERRdEF2SmZrUEZyRlk2Ml9wMnlfQ092d2pDOS11TFJzeHJsbWY2SVlhdFUw?oc=5",
+      "source": "blog.google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T16:04:25+00:00",
+      "title": "Advancing frontier cyber defense with Gemini Titanium - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhyV1dhYW4wa2RHLWwxUnZJNDUwT1N6bzBRbi1fOUpFcTNYcEFDdWk0enVOdjVMd0E5MmVFQml0NDVwZmhmRTJyR19HN1h3WmJlc201aWhMZVktaHAya1JuREpJX3pvMFktVTNHdmU1UUQ3OVB5SVRYZjNiUl9yeGd0ZEcxWkt5dzNVZWZwV2xBT2JuQWhIQW5DMzRGcFhCejZzQjlwcjA5ZnVFSUVSVA?oc=5",
+      "source": "blog.google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T16:00:01+00:00",
+      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
+      "source": "CNBC",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T12:25:32+00:00",
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
+      "source": "CNBC",
+      "pos": 0,
+      "neg": 4
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T21:51:41+00:00",
+      "title": "Gemini Decision 2: A frontier decision model - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkdEWEtyQzVGLTFKMHkwZTlMWk1IZDRSUzlEMUtzaG10eXFFazd5VVNEd3pZbVR0VmI3QTRCVlNUQWxaemZvemQ5MXk3bDJaNDNNOUdTNjhvS0ZtaFdMd3lQNWFHWWllcWpxd3FpNmdzeXZkTGtvNWxvbXNNcXUzVWpEWkFyalRRcklSYXJjME40bjUt?oc=5",
+      "source": "blog.google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T21:00:31+00:00",
+      "title": "Asking bold questions, accelerating breakthroughs - Google Research",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMy1VV0lScWVnaFJrcmV6VjlYSm5zbXp6d0RydGI2SEtEYVE2R0pKc2dlbjFUYkJpcEJEV1pjYWdWSEE1eWpkOWhtVU8xSU5INmFEc1Q4NExBNEFfdjFGVU84ZWZtUEExX0MxbXFVSHYzSHJZMWxvNE90dC1ONHBZdmZCc2E?oc=5",
+      "source": "Google Research",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T18:21:47+00:00",
+      "title": "A more helpful creative agent in Google Flow - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajNQMUV2VDlXNkxMMnhsMm5LQ3ZFSGxiRlNTeTlDQ2tpSE50Y1BoRGZDMzkzSUdzaG9XbHB1UWdXeURfeHVtMFhUMkF1bWZoTlhBZkk2VVpyalVMMVdYY2NGdGdaMGhoc3RUeE5BbkdtajRtNXVYNFZEZkpSMV9NOUVFV0RaYkd6aTZKaWMxTXkyYWhLUE43OUdDM2Q?oc=5",
+      "source": "blog.google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T18:04:40+00:00",
+      "title": "Lyria 4: Evolving music generation into co-production - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd193Zm5ERmxUYTFibkVSamZUOGZMT2hpbXVFTEJFWWJ5Z1JiQmNlcGtiMGpfcTJxRGs1V0FkUXpZa1hPT3lFelZCVU9HdEppM0ZDTDJQbjZoXzFYLU04NkFLTW4yR0ZEdkVqZkxFTzlLMDB0Si0yRWdoUmw1NV9LRVJ4czZFNmkzVHc?oc=5",
+      "source": "blog.google",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T17:00:00+00:00",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdC1fWmNDX0FLbl9ic3Q2aHdrZVRkUGFmWjlUQlp5M1NDbEZEQ3Z2b2k0azVBWnV2UWtTMU9qTFpoZkU2bDlHT1VHZUthVEpFWTEtWjFNakt6emp2WG9fTC1mSW1tSXJRV1A0UFNNeUlUcldlM2pSc3YwMHo4MmFFVzNnWjZFNDR4ZjZVR2QtYw?oc=5",
+      "source": "TechCrunch",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "title": "Whats new with the Gemini agent - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcDA4cXkzajMyekJXaXJtaDF3VkZSYUtYVkVoMG5SZWk1VWpjVk91UERfLUVLY1ZCdmNBZktDSnNfcWFzc0R0OTd6RGp4NEhfc0lVYVBkZ1Z4YXBIMmRBdlBjdTJ4cEw4eUtVM1IxTUQ1dTV0Q2E5bUtGLXlmYllpR25nT05Db2M1?oc=5",
+      "source": "Google Cloud",
+      "pos": 0,
+      "neg": 0
+    }
+  ],
+  "byDay": [
+    {
+      "date": "2026-12-09",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-15",
+      "count": 4,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": 11,
+      "pos": 0,
+      "neg": 4
+    },
+    {
+      "date": "2026-12-17",
+      "count": 10,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-18",
+      "count": 22,
+      "pos": 2,
+      "neg": 4
+    },
+    {
+      "date": "2026-12-19",
+      "count": 31,
+      "pos": 12,
+      "neg": 4
+    }
+  ],
+  "byHour": [
+    {
+      "datetime": "2026-12-09T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-14T17:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-15T18:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-15T21:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-16T12:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 4
+    },
+    {
+      "datetime": "2026-12-16T16:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-16T17:00:00+00:00",
+      "count": 4,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-16T20:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-16T22:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T01:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-17T05:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T11:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T16:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T17:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T18:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T21:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T09:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T10:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T13:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T14:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T16:00:00+00:00",
+      "count": 5,
+      "pos": 2,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-18T17:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T19:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-18T20:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T21:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T22:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T23:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T00:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T04:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T05:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T07:00:00+00:00",
+      "count": 4,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-19T09:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T10:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T11:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T12:00:00+00:00",
+      "count": 2,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T13:00:00+00:00",
+      "count": 5,
+      "pos": 6,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T15:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T16:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T17:00:00+00:00",
+      "count": 5,
+      "pos": 2,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-19T18:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    }
+  ]
+}

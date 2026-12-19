@@ -1,0 +1,1027 @@
+{
+  "ticker": "TSLA",
+  "query": "Tesla OR \"TSLA stock\" OR 테슬라",
+  "lang": "en-US",
+  "geo": "US",
+  "fetchedAt": "2026-12-19T18:14:28.992458+00:00",
+  "items": [
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:56:00+00:00",
+      "title": "Tesla’s First Megacharger in Europe Spotted in Germany Ahead of Semi Launch - eletric-vehicles.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT05uWjBtcEgyU0pOZ3pNaTZGZUNXS3NTeDBpVkNQV2k4blJCaEkxbFVWd1A0Y241ZzNSemwzVDZzdl94Ykg3N2hhUUVLd1oyQllCUjNxNDZmdVJENnZEMVZhNllYbUM3YzZLNUM0YU9VM3RYaUNzazlKS1U5a3VDYWJuSDdzLVg1NURZWWVMa1gzbE9XZHA2amNTTy1UUHFrb1lIWHNZU2VmaWIwTk9J?oc=5",
+      "source": "eletric-vehicles.com",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:43:23+00:00",
+      "title": "Tesla Robotaxi Trademark Filed in Switzerland: 22893/2026 - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUHAzUlpzRUdpNDVyM3Z1bjYxZ2NOa2lTRWluTXVVOGdULUxPNzAxTWdCbldJSnVsWC1TSEljaGEzSWR3NUFzQk1nTEZoRWZaazNpZmdrM3NWTDZFS2tLVU1VTE93aDFwSnBySUhvSjhBblU2N1RuZTMtcmxnN1daVWw2Qjc3VE50SnkzRU8tZzhwdw?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:38:02+00:00",
+      "title": "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027. - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVU45V3V6TXhFd0p3QjhoWGtoZmhjNEp5RXdGYWw4NGtuU3BWOTJZeWxYYWt2b2xRUU45Y1NEcW1CVTNDMUxaTXRmS0xwaGZQbEV3QlhwLXBzYlZrZFZfaHAtbXRYcHNsVnd4bTdkM0pJMXhXVktCeHUtZ1JYcnFGTWxvRHFvWmpOSXBscGtLbzRoVDZkNEFWLUN4VzEtSWdiaktKcHFIcGhDbmFBZDVxek1weGU0c05SckllNHdjWmdEWDlpaExPT3VFcmQtZ1lzQVdZNFl4RlFHQmFfLWszY3o1RmFVOTBOWnFJNW42cFBuZWs?oc=5",
+      "source": "The Globe and Mail",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:28:13+00:00",
+      "title": "Grok Bots in Your Tesla: FSD v15 Is Still Level 2 - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVZyeWR6ODBTQmRHZkdwQ0lZWi1RQVBYZUw3X3dLOFRpa3Btb2l3bm9rdmQyNkhzek5YcUQwRmplNUx4SXl4ejZxRWluTHpuLUlZcDBCZ2dFVEdpd3lULVR1endlMF9iLVJXNmJHMU5OY05HMVJ1RmtaNk9GZV9xRkxKeVdZUQ?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:20:59+00:00",
+      "title": "Text messaging in your Tesla with Grok just got so much better - Teslarati",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTTJ1bGNSa2NYSENtVV9nclF2VGdMaWlXYUtuVE1HRUhIYTNLUlQ4TmlSeDN4X2g1c3lLNXgwSmdQRmVhb2FQZTdubnVsODhCWFF3bkkxakFsdXdNWnRXX25LWUJMZjdyTS1xTnVDSEVEWlBMM2w0YjNJenVxczBmekZn?oc=5",
+      "source": "Teslarati",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:20:02+00:00",
+      "title": "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027. - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3dhMk5jV25RZ1V4Tm5qaHlmSVdLVi01WWxXcWZ6Ql82YjNLVGRVSEptbU9sdVVYbGNKY3otVGRHUzJnQk0wekZfUmt5bnVIYzFlQ0pVUzVSTkFpcUgwYVdPWHpRMlExNW5mbFJLZnpmbzFsWlhfUHlKWFp6b0tObWh2YzdVN0dKeWktR0VlTFh3cnBoMlhZ?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:03:04+00:00",
+      "title": "\"It's a Public Street\": A Detailer's One-Time Tesla Wash Turned Into a Standoff With His Neighbor - MotorBiscuit",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMmJxT05LODlVREdJdDJncl9fdFp2NFcwZ1Jfb3RsQTBfb1ExU2hOc3NqdllkT3ZWcHU3YVFlcS03dHJueFc1SVVHaGdZaTQ0c0ZaWlFEQjFvSEphSFBFSVhVRkU3Y2k4VHRDU3B2NkFQejlqTk94Z1RJckk0cW91NmRFczhEb29ZX3ZDNFNSRS1jOEVBTzBtM0ttX3VwMHFSejYtdEQ2NXFKeHNMNkdrbzJrcjFRU0hFQ3Z3dEFVSQ?oc=5",
+      "source": "MotorBiscuit",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:00:02+00:00",
+      "title": "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORFpZU2xkdm50LThwUFNIT29hcVlCZGlmdmZBVjlVemRoTHpiME8yM0hZZ1BGdVI3X0Y2RVVudjI2YlNjVnhkR2FlcWl4OUpaZUN6aUxhalZVVGtFNVFZM1VxcVlIOF9rdWJTNEhQUlVmVkZYYXR5eVhidF92VVpSR3djc3hUUDY0ek1laGluNXVHT0pMSlN6b0JNMjFuekhYQmgtaUhvYVlIQ1lJenJsc0lUMk9JVDVfV3c?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T16:23:00+00:00",
+      "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5",
+      "source": "Investor's Business Daily",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T16:00:12+00:00",
+      "title": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOTVJYjcyZU1NT0p0Sk1mb2tmd3E1TlZSeEFhUEd6X2VSZmlMcnlmakJSRS1VdzVFbTBlLW5aTFZrRHFVUmNtYno0QXIxMmJhRFFWQ01PRGVJVXEzQ2IzU2xsZGJsQ2lOOFlocEU2ZHdldTFJS05ldmppYlNhUlBQSGlaZUVTSi1IV2RKSmVSWThSc1pTSUlsSExaRXY2Tmt2WWRFbXJXUGpQdnVTQlhmM2hLeDk0RFdxMDFlYVNFSU4?oc=5",
+      "source": "Bloomberg",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T15:20:00+00:00",
+      "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months — massive 2-million-square-foot fab is larger than America’s largest chip research complex - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPYlk3NTVIS0tYSzJpaHY3RlRJT2RfZDdvS0ZQZVVZdEtPWldTQWJWdTBJVlUyRVE0dzZWd2sxV1hhbXU2a3BFV0VrUEVJZXNPZ2dSQkVYSGpIamxhTENqMUxfZU5CcUozUlhCUlZfb1BEUkFmSnlFVnA2R1VrV0lsMUpVcWVEU3g5U2dTeFRKWS1FY2xBWkNMRjVIRXJtNmo0Sllqa3FpMFdFaXFZNkJWbUZnNFFOR29qelg2TVBnZl9WbDVvdU9XZm1icUZoTW5lSGE2SnZsekJOOS14UXhPMld0UTVqQndqSmV4SFQ1VnFPT2VGQklyam5wNVJZeTVnSnc5UjFacmNVdElHQTVHeDZFaHBvSzJsRWpNMGlKU0d0bXVPZkxKVFV0b0wwMXRnb2ZWSWRoZmR0M0V3dGZydFFhN1kxeDluWlpuTWlKUTYzb2xpajZRcXpn?oc=5",
+      "source": "Tom's Hardware",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T15:15:00+00:00",
+      "title": "Tesla May Restrict Supercharger Access For Drivers Who Skip The Virtual Queue - Engadget",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc1g5b3pVMGoydTg4OE9CWmFQSWhSYXMzUHdveVRUN2pPa1NHYUhMRmNhUjBWcHlQYlhndURfb1R2UnZ2X3gtMmoxNHFqLWlyUnRPLUg4OXRxX2NSazdGTU5KMW9UU3RsTUJWMDRxVmlMeDQ3VGxvNndfLW9fY1RveExfOFQ4ZU56VV90bFNra2R3RlBsOFhrMU94YVBxQWdD?oc=5",
+      "source": "Engadget",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T14:39:00+00:00",
+      "title": "Tesla Engineer Says Full-Screen Map Improvements Are Coming - Not a Tesla App",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNS1yY1g0UFBoZEVDOXcya3g0UjExTXNxdnpKd2NSOWEzc0pqaHZBTnNzMXI0cWFjM0g3MjJaZmdHZWpTMWh6S1FlOHFhSVYyakNCUVhOa0pNaFUwZ01oelA5akNZY1BabUpNazFYMl9UWEZRM3lCQXlzZ0VGV2dZTnMzREV5Sm9CWVJGQmItZTFyVmVWM21fMUxUQ05CbWs?oc=5",
+      "source": "Not a Tesla App",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T14:00:11+00:00",
+      "title": "Best Tesla Models For 2027: Which Ones Are Actually Worth Buying? - CarBuzz",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wUWRLbkRoOG1EUTl3ZTNXMUhHWXdmN2NqWkFoMjJINXI5SlZjT0k2ZVJyazMwVVlRRFRxYUhYRTBCa2NQV29GNElFN1Q1M0lJTktuNFBR?oc=5",
+      "source": "CarBuzz",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T13:50:51+00:00",
+      "title": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWluZ3lReFRfR21SeUw3bmNJS05LQXpYMl9KVGdBT280UGNzWFN1X2dwUVZtZUk1UzBxSDZUS240dDVmMi1fVGpCNWZ0Slp2R2pHdy02ZHhxMTBWQlE1MVc5Sl9rQTRoOTRVZzBmVHZjTW05Y19mOG9fQ0NEV1FSWThXakJwUy1sNzBYaFB6dmFOalRmdlpZ?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T13:50:00+00:00",
+      "title": "Rivian Is Catching Up to Tesla Faster Than You Might Think - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUl9fWjl3c1BHbndYY0wtM2xGSmpLSnVld2FtVEZ0dDJUXzZpbWlNNGlaME9nRFhKREZXYzdsVDBzeUtjeTFfMDR2YVgwa2djUUdabmw3ZDdKXzBQQUtOMjBjbGhKcmZlSS1NNUtqT21tNzBwam1UcE1SZTRjcTJfN1JR?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T13:12:38+00:00",
+      "title": "Tesla passes Waymo in Texas fleet size, but miles tell another story - San Antonio Express-News",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHAyNlNSUjllTlR0RDVpamhfTGZFWVdQc01TYTNGeVFOX191M25NRkFvZ3pTVVA0NUhtdFNlZFBPRUZOOHVrMncyN3pjU2lESHZRTGd2WFNsbHN0VGZtUkJWRWw5ZjZMVElhMUc4Vm9KTGtYbzdGM0RGRi1PRTBwVEhGbGlTUThZR3Q5WVN3?oc=5",
+      "source": "San Antonio Express-News",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T13:04:54+00:00",
+      "title": "How Nikola Tesla Lost Everything to His Most Ambitious Obsession - TheCollector",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Xc18xQzdkMFBVN3l4RVYyYkZNNlRKeGRmRTgwS3FHTjUweUVybzVlODlicHFYRGotVzlZQ2FUTlV2UVpfWFluNElfRl8wLUJ3MU1TWm9KR0FtemFtd0Z4QmZ3WFhweVA1UFpjZHhiQUNsNDNfcjRCcm5tRQ?oc=5",
+      "source": "TheCollector",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T12:27:00+00:00",
+      "title": "I Expected Tesla and SpaceX to Merge by Christmas. I Was Wrong, and This Is What I'm Doing With Both Stocks in 2027 - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc1A5SW1zUktONnZvYU9Sd1Z1YnVxNHNWNm16SkN2MFk5dV82RHJEenVQUEJmM1BFUlhLV0Y1V1JLRzMtRTZHYi1JNG5sSG91QklVaEFOZEhmVXlHdVdfSjJ2WW9LajJ3M09tMzhTRWpKWEdiRFdWOHJMbzVCQ3JHT2gzOW1adk5zZUQ3WF92NjBacmpJN3BCVE9IRzJEa19OaVVlaDc3azlTbVAtM1o2cjNxUVI0bmlRUTFOcmR1aw?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T11:20:02+00:00",
+      "title": "Should You Buy Tesla Stock Before Its First Delivery Report of 2027? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGRpUUdKNF8tc1psNW9xUGZwVzV3OTE4LXFlTmw1d0t2MlVlYnNib0EtSUR2N0JTRmNiYVUyX0M1SmdlT0tGSDd0Vjc4dXBMd3pUWDBFRHhlbmJJcHdfUC1CVjlFOUsyYXljSDdJMlBOY1UxNXVUQjVWbWF4VjJxT2NjYWtYdkNBMDZWTEJ1RmJmZnNxX1oxQ0Y3QQ?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T11:20:00+00:00",
+      "title": "Should You Buy Tesla Stock Before Its First Delivery Report of 2027? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUEhkeWNOQ211bTdsMjlfc1RnX191NVJtY29zckNsc0lqY1ZMTlhJc0pidmxQbXc3aVpHVC1qSHZoTTBSdzRLMUFaMGhLMFZ2ZnpPNjBRVVUzSHlOMWZnSkRpdzFtLU1XTVZIeTI4bnBmODJTWXo1cEZFc0l5UEMxVmFrSkdFQ2FvcU1RNGY1NE54S1U?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T11:05:00+00:00",
+      "title": "Musk Says Used Tesla Model S, X Will Top Their Original Prices - Electric Vehicles",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYmR1QnRLOW5pN1o2VU1Ub2NEbG9HODloTDQxRXBYbFdQYUhlMmhDbDJ4aXlNS0tLOXptRDZIbVZfWnJsV01mMm4tMFo0cmhQaU51X0xEeEF1QjFhUlU3dGl0c1lNUERaUXIwMGVtdlhNc21weEFZT01SLUg1eVpCT3c4ai1ZNDFhNzJxTzd4cFJhSjgzZllJMmRkZElTZw?oc=5",
+      "source": "Electric Vehicles",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T10:50:00+00:00",
+      "title": "Tesla’s Giga Texas Chip Fab Put at $8 Billion vs. Musk’s Earlier ‘$3 Billion-Ish’ - Electric Vehicles",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWFidnVwcXdwcy00UkpYcTZ4cERVU042WkRjdEtBczBRV1gxUkhhN21sbzlXa1RXdnphUm9fM0RVd1pRVGlULVRpOHRmbXl1R3hmRmFhVkdpV09Pb3MtWXg5QlJSRGdJeFFncDBZay1EWk1KNFJTU0QxcHNnX0NILWJ3UERFcGpnV0padFd5SkhuTnFGUnVPRHgwaExwSXhUa2dsZmZKY2lEbXNYVURj?oc=5",
+      "source": "Electric Vehicles",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T10:33:24+00:00",
+      "title": "2026 Tesla Holiday Update Features: Santa Mode Driving Visuals, Rearview Camera in FSD, Blind Spot Camera for legacy Model S/X, more - Tesla Oracle",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNV09kSV9wUzd3X0tZZHhyczFvMEFERUJKZHBvYWlvSHp1WWhQLTJJQnVWd2F6aXl2SEg4bmxPdTQtN0hMWEwzUHNzVVJzYTlVdzBfZ3Z6cWd1WjVDSHBaM1dSV1ZOQno0cmNKc3NIanFXMWRHODN0ZDQycEwzLWcyWElaWlFyQ1c4UWktX1JuOUdtamozSVdiZVVwN3BHYkpONWRVQ2ppclBPZkk5UjNPQXFwZFJrYkV4YklxRzRZUGlsLWlKX3JmNFdtYzIwWklaRXJDaUdBMmhHUDYzRzhNaGtEVDFDN2VpMm5iSVVYaURmUVhKQ1JrRFBBVHY?oc=5",
+      "source": "Tesla Oracle",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T10:30:00+00:00",
+      "title": "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ycHl4NUpwNDVsekhNc1pMXzFNeW52bURLU1Q1OGlibFFTREtQODhYaFNEVjQ0eUpTdktjY2dDLU1UU19RUUdZRWQwRDBscGoybS1QMUVxRTBCZkNLMWZEWG1pUHUzMUstUWJ2YVhSMlhiclAyaUtKZTNabw?oc=5",
+      "source": "WSJ",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T08:52:16+00:00",
+      "title": "Tesla Model 3 Most American Car: 75% Content, Ban Nears - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTUZJV3NWMmlKVzV0bkN1cTk5ekFMQUxIdGN3blY1X2pKM3dpWVU0T3lXRFpKX2JfZ2hXZlhOblBCN2JyU2RSc0ZIcURhWEZSSmpJTjY4dDM2eE1pY2xQS3BfLXBlVGV6TERmTmF0UnJEYm1TUmxBRHRjMEVaM2JqVGF4NHExZWVjQWRvaTF0NjZRbjlOM2t6c29NbUpRQUJJX1dLeTQ5VWFpd24wQU1wMW1XRQ?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T07:51:32+00:00",
+      "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYzNDcmVsR0pHUXVCNkVsbnJ5bkJib19lc3BOeUdLRTU0RS14RVVQZ3FDOVQtR09Jc2R3ZlQySkxLd04tU0dqbWNkOXBMVkphYVhHY2xHWHBJM2U3anRQM2dXbkJkTHpUc0ZnSWZnT2xMWHFQd3FDRzdyRzJkal81OFNEYzdIWmZCRmRja2pRUEl6S1dsLTl1MHFKZS0teC1TT2JRSzltNm9CSW5qMV94dzFxRXo1NVRzOTVUTjkzRnIybjVYbXN3b3RB?oc=5",
+      "source": "Investing.com",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T07:48:33+00:00",
+      "title": "Tesla Stock Jumps Nearly 5% as Robotaxi Plans Gain Momentum: Can TSLA Cross $400? - Coinpedia",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbW93b01BbWcwNGw5MkVYX0xMQWtKYVpJNUJMN1YyOTZEVXd1RF91VnJkcGtzcVpMZ2cwT3F1OFpHQ1BXcUR6N3VvdEFad3VIOFZRLXNPVkh4eVg2QmVkQzE2cEtKakZoRFBQLWZ2R3JKNFpkLXhTSndHNXJUb0UzNFhFejJtZVNnOU9iWVZ2S0g5TXQwS1R5MDMyUVVCczU4aGFTaHNQVnBERlFDQnFmblJadTJ4TGZNUkHSAb8BQVVfeXFMT1ZaMGRHTTJuMUo0cTAtX0RnbDl0QTBCYVU0eEM1WEw0TGdSTHRGU1Z2VUpUWHdVUTdvSjdBYzJDMVhFX3RkRnFFLXIwdjkxRkh1NmR2ZF9VY2V0cjc2YU9STzNJR0NtVUh5MmhOWW9KRC0xSDJqa2txUjhyQ3RFakJTdm5PdFdLZzN1T0E1aXVDUjFoUjdqMnRtX1BXOGpNQjUtSUZBUHh1SmREQkh3enhicXI0VlFDUHhFampTa2c?oc=5",
+      "source": "Coinpedia",
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T06:06:48+00:00",
+      "title": "Tesla’s “Ecological paradise” gets green light from City of Austin - Teslarati",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvakxrQ1BNcko1OUtScXNaR0dzR1FrVkFHM0VTb25pSDE3ZENjOXdkZDdJV2JodlVFLUo5SlQzUG1IZmFHNE05TXNhaFJ3QUM5Q3ZfdnRWRDVFbm5uemVrRWh1Wm1hTnpCb0h5bU5KSjg3SDMyMUhXSEo3SW8?oc=5",
+      "source": "Teslarati",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T05:18:13+00:00",
+      "title": "Tesla Optimus 80% of Revenue: 0 Outside Deliveries - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRF9KeTY0QlhkUFFfNTRoSkZoQTVzVVZ6dTdjX3pVaWd1aTBuMEwwRFVxQ20tMUd5ZUJaWWxxZ2xibkdfaHhJV1pvSjdHR1o3UkJudVdmTDVNa0EwVVdpN2x5M24wZmNtZkprUWtVckJPS2ptMU03bGI2WVEwOEJNYkt2bDliWGYzS0xvYS1MemVQQ01f?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T04:48:12+00:00",
+      "title": "Tesla’s 1,345-Acre Fort Bend Buy: 38 Job Types Listed - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdzNxc0NsQTNDTjRnSHNFb0F4WmJDc2ZvU0I4eHFwYXRVZGhlUloyc3hXRlJxXzMxbmxWX1Z3dXllTG52R1hHREhoZDA4ZjgyVENnT3VYU1Y1ZThYTWtaSFNmN2h6WjQwaE0xOU9lZ25nNWQtamlpYWRLVGVYdnlfNE4zU2xnckRKYmFQX1dSYzhEdmswb2JHOGUxVQ?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T04:08:12+00:00",
+      "title": "Tesla Car Wash Mode: 6 Changes, Auto-Exit at 9 mph - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDJpSnhVZU9PTjZGMDJLdFJjRmd3SzFqWEhrdS1uU2stZDBVVDV0UEExQmRCQUNDZndIU2VaMjIwQnZoVkt3cnA4QWFNRG12NXRocjNkaFBkRUFzTHk1SjZGWTluUXZqOEkzclFzQlkyU1d6X1Q5akFxNDMwbFRuVVBMTS1hLWVlMGZYZw?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T03:47:47+00:00",
+      "title": "Tesla Robotaxi app blocks rides in Round Rock and Pflugerville after Cybercab crash - KEYE",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdGEwQlFRV1JhbnEyNUkxZzQzUEptUXJ3el85NTJxSmFVdTltUF9UUEhQM3Z0ZkoyaUtpOHJhYllfcm9RaHlVQXFGT3AyLWNWQTlCbHpGTlRYNmFkUVd4anQzUTMxdW1DUFB6LXBEc3VBWDA5aTNEakJhR2c1T0ZzLUR1WFZ1YkJtX1FuQlJOUGduNWxrLVhNY1MxUHhMQUJyZU50cjljdWtUNlk2d3BuM290dHUzbFk?oc=5",
+      "source": "KEYE",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T03:17:00+00:00",
+      "title": "How To Use Car Wash Mode On Your Tesla (And Why You Should) - BGR",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wdy10bjhCWGhzSFNhLUtaNGlFaEhPUno5anZIWWZIMGFleHc0SWJEMHA2T1UzbkxaaTJ0SmozYVRicXlhNi0wWXBRZ3p6SE1vN1Y3SW91UFBLMG5PQWE1NWNIbGs5WU01d25Z?oc=5",
+      "source": "BGR",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T03:00:00+00:00",
+      "title": "Tesla purchases land, Yepo Cosmetics opens: 5 trending stories in Sugar Land and Missouri City - Community Impact Newspaper",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ0J1RnFsNk1uU3laVHBDNXNPMFp2QXVFOHJTYVdiZktESWRXQk9aZUt3TUFCVG50dE4zQlNCVlNNMXdYcWRyZTN3YXZCUlMtVW5obURGTHpsbGllM0MzSVlQZGc5YTJoTWdmazZWckFRNTNKNmIxSV9EQWhqLVlSM0N0NHBNTzBrLTUybkstZk5VbkF1Q1NKdm9YNER3Y21fZmljNFlDd2FwLXpMWW9ZU0FFUlhvRVI1Tm80YzlwQTRaaDM3aVZTWk92Y0xOaGstb2k2a3Z2dHBBNmQ1TndQaHNxdGtDbkhheVAw?oc=5",
+      "source": "Community Impact Newspaper",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T02:54:00+00:00",
+      "title": "Tesla Model 3 is 2026's most American car as Trump ponders Chinese ban - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbktkamFsdUcxdTZuSnJmRWF6MkU5V1lqTF91aFYzM2lIbm1JZEg2a3R1YzR1OE9MRFc1Tmt4U3hhYUk5eVVYWjE1aUJVN09sdG5uNHNWal8wOUhBYUZNeXg2Tm43RnR2WEk3SG5Zc0hNY3NIUVZMNEoxZFhFR3E5RG55VG9wcVZpMmNCMkFpRjJhbzRub0NLa3M5LXFlV1hMZEV3djJNaXhrVk90QktQbUFWdUkwNWhqVVZQbmQ1LUlaQQ?oc=5",
+      "source": "USA Today",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T02:53:35+00:00",
+      "title": "tesla-model-3-redesigned-product-page - Teslarati",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTBDR2xUSVpGUjVXNmhjNUtDSERNTllJeFZNaXdjWmU1VFV1clduQmdERG9UMkZacF83VDZ1RlF4eDR1aGtKRjdKb01xTG9rdUJXU1dnRmxRNThVX1FqcmpaVVdZaGZkVzVvNXQ4SFhSa04xNVRGYVZpSzZ5THlwb3pIXzB1OE5fcy1TaGhVbjRpd0ROVWdOTW5B?oc=5",
+      "source": "Teslarati",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T02:08:55+00:00",
+      "title": "Texas gives Tesla $40M to expand Austin Gigafactory - KVUE",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWpJOVFxMmNoVDhQbGMxN2xqSUdab0tLX3dUQlBnaFRhQVp4NnlGNDJmOWI0S1dEV2poS2NGOGRHWF9DNXdXcENGYlgxTDJVR2VHMkJpY0hjS2FOd1NsZzlSb0FTVHNzc0lRTnBaRFRrSnRSaFdYRXVXQXE1dXJlQ0stZDktOUE0amFsd09US2FBYURmT1ZEOTlTMnlUbXVjbWM2RFpjU01rc1ROdkVPRjZzLWxIWjlNU09PVWhBdw?oc=5",
+      "source": "KVUE",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:13:00+00:00",
+      "title": "Tesla Falters in California DMV Fight Over Autopilot Marketing - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEdTZG45NTZOb1hUZlNwZ19EaW9RVHpzYW1nUzBZM3JyazFmODZ5cjNIOFBnd0ExQWRYQ25xYkEzZTA2ekg2RFJnaWFpWWlRSERxR3JOeVc1RUxYMHcwbWlMdExGM2ZtZXJRM2h1eU5kaUJtejY2SFZFSVloVmlEdUlSZS1kekxtUDFlUXZweVE2cXZYU2lnbmw3OHhTS1FSN0o3ZlBhWHQyVkVmRURCSkpxVQ?oc=5",
+      "source": "Bloomberg",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:00:00+00:00",
+      "title": "Tesla Vs. Alphabet: Which Is the Better AI Stock for 2027? - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaEVGSG5wdVVCcHhBRU5XNXloRkE1NkVQVnNRd1pkcG5QSmJHaTJwamRac3FEakxTTExZNkw2ajBzNTJSWWlQa2pfTkZBNDhENHBYclN2ZnY1UkVuS3lsajJZRkVpWXFTQ0hEbGJUb1k5dy1nTDVxVmpxVUZrVnlacEJR?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:38:12+00:00",
+      "title": "Tesla Splits Model 3, Model Y Pages: 3 Trims, 4 Cards - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalNCbW1XXzJ3RzhRZ0RiQ0psQWpReHpxVm4zS0hyRnN3czE1UE5hbnZweFZoVGlFN05Jd2RWUlg1VlNmRlR4REUwRE1oOVpVRGZaUllJRkJQaVpPbUVDQk13SDJMYUs2NzFWMENYVC1oZ3dGYVp3VzM1UXZiVFJhTi1adFZSWC1xb1dubWVmQThnMGdwZnRzaEFHcC1jWV9MSFE?oc=5",
+      "source": "shattered.io",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:26:26+00:00",
+      "title": "Tesla gets $40M grant from Texas to build semiconductor facility at Gigafactory - FOX 7 Austin",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN0ZxeERwUm9ReXF3MUtsR3hPeWNpNXZfUGRfQk5xaU40Qm5ZWUpVRERzRkVnUmtyeEY1enFxcEVpVXdTRy02RUh0alRKTFBtXzZVbjhpek8yZXVPZlBSMy1UYUQyMy1FVzdPdUZBNllDdVBkc2tLX091MHEza2FQem1SUnB2UnVIcHRXVmdfbVPSAZYBQVVfeXFMTXdTWW92alNOTHFXa1oyWjN0OEo4TGFPdWdpU19wSGVIdGdjQUxBSGdkX3llbjVFTVgtMDNReXpUb1Jmckhtc0o3am1mZjlKNFd0dGFqN2pBSERqQndrbkhZOVc3b0hLMzM1U0NGN05VOVNhV09KVmRncUlwTUpKbTgySjFGcHdrSTdiSDF2OW1zQk5tSzdR?oc=5",
+      "source": "FOX 7 Austin",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:14:17+00:00",
+      "title": "Texas gives Tesla $40M to expand Austin Gigafactory - KVUE",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZWhsZVMxcjlRamU1TFFMZlFYYTNkQjVZVzVaMER0THotbHY2M0JfU2x1Z2xMaFM4WDA1Um1BYm41SlNsaWwyTm5DRENfcjZVVlM0OW12Slg0TTVzVDhXdlJ4UjlTcUU4bEZCNDFEYjBJVEo1WWI4cnJDX2hNeHhXc2VxZFUwNXFMdFVuR1hhV3NFWXl2T3BKTUp6RFdsM2QzYXdVZ3RTMnRnUEtBbmpmU2dIamFGbkQ4YmdlVXJWWS1qU0N4LWJPRQ?oc=5",
+      "source": "KVUE",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T23:58:19+00:00",
+      "title": "Tesla driver blames driver-assist system after crashing in Pinal County work zone - AZ Family",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMjU2YmZCMmJ4UVc5X0F5N2hVUHJPWi1rX19wS3UyNHhfWFNmZEZUN1h6QllYYmF1N3hDTlloSlBjZTVDZHd2MVd5WkM1Y0FHVjBabm53NVBKcUlrb29jR3FtN3czRmhiME1LVTJGcGIyNllmVXZhWF9SWm9tMXo5dG10LTdaZWxRdlZxQ3lTc2xpSC1NMllsd1RIRWNvZHZuZFVOYTFVSkF6UW13Q1JiUVdZMWJ2cVR3N0JGam9B?oc=5",
+      "source": "AZ Family",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T22:55:35+00:00",
+      "title": "News | Tesla’s AI ambitions fuel $8 billion expansion of Austin headquarters - CoStar",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQXFSNGhZTENvYTZtdEJ6bFFkNVgwek5aUFMtcXgydkZaWGEwS2RQcHRYclg3bGY4b1BEQVVjWDdKQmFmYWJaaXpRTUpraFdGODhtM1pXWU50aUl6ZUZaUTJxMEJJRXRyQVE5bThqaDJZUVJiMWE3UTNrVEE5Y2tJcEhSU2JISFJlT2hPdF9LV2hYMFQ2XzFTR2xIUTd1aWRyS21HaHpxa0Y1N2tOa2c?oc=5",
+      "source": "CoStar",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T22:53:00+00:00",
+      "title": "Blaming Tesla? Troopers say Arizona driver was speeding in work zone - AZ Family",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUlpOdHJTVVI2LV91Q0ZoQjVRV1lZNlNYMy1kUUp2OTlvLWo2VTRQSVgtbHUzVGJrS19PU3Y0TkJyYmxyMVdIenFuQW90SDJrNm02UHdlZ0dSVjU0LTd3TllSN2phRVBKQ3VxbG5FQkxsZjlNNjB4UlZXQVBUbmhBV05Vb3Y1RHczMVIxaEN2NkhsTWNCcW1FY2JjQ3BTVTBXa1VRWldIYmRYRVk?oc=5",
+      "source": "AZ Family",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T22:14:00+00:00",
+      "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54R0VMT1AzVktxbU5TYmdkbU5qMEp5TGtfUXZCX0w5ZnRGRzd4VFZRWWxDeHByakVGZHAxa3Y4ekhXcU0xMWF1dFNURF8yUTRmOGllMnZJTmFhd3JDX2xnZ214UEk?oc=5",
+      "source": "Barron's",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T22:02:29+00:00",
+      "title": "Tesla And TSLL: Gravity Doesn't Apply Here (NASDAQ:TSLA) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ1dINVBHaV9Ra3dKRERiQnN5cVdySmJCa252cFRTX0Q3UkxuYnZPWkU3aURUYlhTLUtWY0ZFR1RTV1N1d19zRkpCR0htd1dPeDl0cU9KVnljSExFd0NUbXA0eWxVYXlGR0gyaVNSUC0tU05DRHpSeU5tMHF3LTE0UmdxemRWeHVa?oc=5",
+      "source": "Seeking Alpha",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T21:53:35+00:00",
+      "title": "Why did Tesla halt Cybercab usage in Round Rock, Texas? - GovTech",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUQ2cFQwU18xbWZVMXlBdU1YcFVQSzVLUjh6R1psV2twTkpEX1ZhUEtPYkN5cUt4NFp3TWI0OWg4VkZscm9GN2dtOVotX1BDck1PSVFqYXFtZmVNWjNVclBWdFItT0xTcTFsN0V1ZWlyVWNZa0FlUkRHVjdid2hNLTU4cjNBa3RsWU9DMTFDaVNNMDVqRzI0R29CRVprdw?oc=5",
+      "source": "GovTech",
+      "pos": 0,
+      "neg": 3
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T21:45:50+00:00",
+      "title": "Tesla linked to data center conversion of Dallas Market Hall - WFAA",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd0J0VEZHSmRtSE52YkNpek5UTXhLNVZjZ1MzTW1POVRZZUttQ0xDM2tfenQ5em9WMUw3WmREMVdfZnV2ZzFhU1pvSkgwck9mSjh2aGdFbU02RnlQeDU0UlJlUUROcXJwUXE2Z25ZcmJoSlBSeXVRQ1JMbFZlVzJZTlAxWmxLQVhoQkVMTmx5Y1Rqem9wRDJXMEc1d3F5S2Vid0xYWFctTXB0LUVKYTRVbDZKRE9HQzh4VGJMMEFFdXBlQkZNd21yOFUzbnVzTkxJMXZVZGEwT2k?oc=5",
+      "source": "WFAA",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T21:35:00+00:00",
+      "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laXZKSldzdHduVXBzNTA4RXpDVjhiSmZETC1LeGVKTkZCRVB1SEhjdnhIZ0pLSnVockxCWGZTQ0pVaTFDV2FOZHNHR2VYOWlsVHpQa3ZlMjNpTmU4TjJWOTRwQ1hpd1hZX2NoNVRmV244RE80NFJlVnlYMmhJNzg?oc=5",
+      "source": "Barron's",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T21:15:01+00:00",
+      "title": "Tesla, Inc. Common Stock (TSLA) Stock Price and Data - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zSmlqZDUxTnozb05CWXAzbTE3WDZGQTJta0VEU05ZUXRzcUo1a0w3b0xpVkE4aExsamk2RDRHelVVNjBlYnZXN0dUSi1NS09WLWV2ekozOWMyZWhuT2tFMjk1WUtSOVR0?oc=5",
+      "source": "Business Insider",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T19:13:41+00:00",
+      "title": "Does Tesla (TSLA) Face A Bigger Robotaxi Setback After The Texas Crash? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQzM2cWFsOExkMWJteDlMcXFqclNqdlg3VndKVG5zS0NFby1MQkV4RTVCRGhMTWQyaGoyM3hNSG05OWswajk2czF0OVd3Q0tyNnRod1NFU29MZWV6RjlLUk9hc3J5LW5GVG1WXzE0ekIwZ1UxUDM5OVZtWTlxWjZ5TUxoRUc1OXA0S0JSTl9uSi1Mdy05dkkw?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T19:09:07+00:00",
+      "title": "Tesla’s planned Gigafactory Texas chip facility gets $40 million grant - Austin American-Statesman",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWjFrVzZRZnN0S092dDFYTjJ6WDBJNUVRVE9jbmhreFQ0NzRCdF9NWnI2ZTRTWGZCOXRGMUptUE41VVpjdjNUTkZCZ1F2QnYxV2tHMGFBZEhmMUNkQ3lCTm9kVGV6b2VnS19oVlptR0FNS2h6ejBTcUk2NmJYMTRlSzBsVEpObWphRzBDZlpSUS1YZw?oc=5",
+      "source": "Austin American-Statesman",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T19:02:33+00:00",
+      "title": "Tesla redesigns Model Y and Model 3 product pages with new trim layouts - Teslarati",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSZG05Zmc3YlZIeTRsa3lGMjdPS09wYVZEUXdQSTZ1UFp6MUZBdndWX3EtODROYXE4WEFjVmVZT1d3LWlRY2tEWmFONktPN3MtU2plczYtWnRiV09QUzlLeWVvak1NTE0?oc=5",
+      "source": "Teslarati",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T18:51:00+00:00",
+      "title": "Tesla driver blames driver-assist system for construction zone crash in Pinal County - AZ Family",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWGlGMXlzUlZCbERLSnUxM0UxZklub0lxaHRHUkw4U2FHdVNvYmd0UXhUdTJNVjZKWjc2b3Nwb0RXNVpHMHEzanpuM2JoZzE0LXVrZW4zU2xZbHFtclU3Q05sQlNvRHRBWFZIRHhXOXJOYjNqQzkzVk5WU3JfT2Nyc0I5MDVsUTFPcWVnYTVzQVVpaDFKNXpEUVdMSFdQLUlSdVV1eG56UHltaUc5U3RVOWc1X2LSAcgBQVVfeXFMTmRrMllfbXNEVTZtSDF2eGRRQ3ctQlYyMklUV3l6dGtvTVRhU1ZFa3RTVENwT2tjTmZqNTg0MEdOUDVfZVNXNE93bkIyX3plTFlMSzVBSms1b3phWWp1VW5GWFJpaWJYcW1qVWNfcDFwOGFFczNKeUNPMmtLazlpcmE0bW9STzZIUF9OOUNIa3ZjMHB2MkhvOWZfY0w3UG8xRkFDd2ZySy1Wd281YUUxMnFwajBIY0MzOFRIbkdqTG1oVHFFdFU1U0w?oc=5",
+      "source": "AZ Family",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T18:01:02+00:00",
+      "title": "SpaceX and Tesla Just Called Off Their Merger. Here's What $10,000 in SpaceX Stock Could Be Worth by 2030. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQXRXS1dneDVVeUxmUmg2cWNWUDdveFpCbEl2THV5cFBqSmlEMDBuZFd4Z0pLaVI2Slp4RTlJS01sMElVZFg2cFkwN0ctYzh3YkJsQ1BldEpYUEVOQUNDRlpERHk0VlNDRUo3bmpvZ2RGaENSMmktMWhXamJSSXplTHRPOU9lMlJCR2Z1REZKdW1rWHY5UmQxTmUxTlFNNG9YOXN2NU15ZFdiRzJPTWwxdTdweXRhTWdrZEp6REdPSFhzWGdYdm9Cd09POWVFLVRDc3pmcVk1NjFXby1kV05vaDdOZw?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T17:58:05+00:00",
+      "title": "Tesla Lands $40M Grant From Texas Semiconductor Innovation Fund - Texas Border Business",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRFBwQ1VxM3FFUFZCRFFFTWNGdmx4VVpuRFotZWZBcTVsRlNveUVwZzhIeUpvR3FRaDBNbzBwY3lPblNDbEg5TTdzTXhBUU9VQi1aMGo1bXdYU0xBZnhHTWVWNVYyNF9Jb09GbDc5V3FiQ29JSDNXbi1ocXFwTXVoUTNyOFlkOERPdDJ3cGlWNTNqT0ZRaEVVVzFpZw?oc=5",
+      "source": "Texas Border Business",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T17:51:25+00:00",
+      "title": "Officer, suspect in Carlsbad Tesla charging station shooting ID'd - NBC 7 San Diego",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb0RneURtUi1ZeDAwSlBraHVnREt5RUc4cVF2cEliLWhBNGtyQ3BRRWpoeElhdWozUVZCOEpnby1VZk1XLTNtZzQ0NmZ3T0JkX1NmNXRUZUJWQndEZDlKUHV3elp0T3NZQTNIeFk1N0tmX3VfN0VWMUVha1otdFR5ZFJJekVrQU1qWjJkWnlfemVNTk5MV3drWjBrdUtqYkNSOHZxem9pWndFOTBwckV6ONIBuAFBVV95cUxNOEVtSzBCNnlqMjNBNDA3R1dCcnFXQWdtODRWRDhZcGpqMW9vMUdTRmFPSjNJQjg3d0k0NXBmMXJURXhLTEUtc3NWaE5pOTVHQWNXQnliWVo5akJDY3JaRXdxNW9XeUt3ZE85eFJkaC1ENXUyV2M0Q2FzRU11RVVmbmVHOUY0RVEtcDYxMlo1R2ZfMXRVNk5CZmREQWZkQW5hV1dVTHhpV3pfRks5UXVaSFV3SlpneHR5?oc=5",
+      "source": "NBC 7 San Diego",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T16:22:15+00:00",
+      "title": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock; no one hurt - KEYE",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTHBnQVdXdFBaU05tNGpJQVY5eTMzQ1dYSVQydmUxNE00ZWlIeGcyaVB1WnFDLUI0X25JY3dQcC1aTTV6eW5mV0hkMGIyaFUzT1A2Vi1VTDNQRWwydkJ1SDZXNllVT0dtekF3X0RxaTJHTkszZlYySXJsQldsMUZ0ZjBkRXFzSllxejF2Nk5BemFiVk5wb2NfN2pRMlNCYW9SZTZiNg?oc=5",
+      "source": "KEYE",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T07:00:45+00:00",
+      "title": "Tesla Santa Mode gets a snowy makeover in FSD v15 - Teslarati",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZSlBPVW0zRGVRV1ZLaXpmUlRSMjhlUUR6WWF2bEkwRkoxb0FpTWhWLVFpZjN2LUNYUFNjcTNfcldXRFlRUjAyZllkV3M1XzFJUWZNd3kzVjBJQ0RTU2VIcQ?oc=5",
+      "source": "Teslarati",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T00:00:12+00:00",
+      "title": "Round Rock police investigating crash involving Tesla Cybercab - KVUE",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWTg2SkcwY1Q1WlBWODkwbTJMYnQ2SXhNUnVjMVlqY25VZnIxOFdBYS1ubjVFT1JoVGlySk1fWWtqNWdlbGFpZnA4aWVQeWF5VzdPaG9vVnNyOVBtSjU3VGYzMnRKVjJFMVRxNnNPV1JDMDFLWVQ5V21YMnlrTEFGNkl5NVFYbkd5dWM0U04xc2dqSmczYTFESEFqTzJEYko2RGZkcmNFZ3VDMV81QmQyczMza2F1R2F6UHdWT1dfRThYbDE3SzQ4QkFIdDBBVDg4TGttNEV3?oc=5",
+      "source": "KVUE",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T23:00:02+00:00",
+      "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbDZQY1pUMFRTWnQ5SHlyRHFuMlFOOU1JdVJHVnhuR3VWNS04NTJBcGN2WFNZcW15b252ck02UC14eDV2ajdkT0hRWnl1enVLTWJ4emJ4UkRiZUFMT0FEblZwLTc5Q3dMdV93VG01ZXJsOGk5eVNyWlJDdFhzMEIydXBnSmUyTXEwaC13TFJvM3FlNXZtUm9KVEJ2Z2p2TkJ4?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T22:55:45+00:00",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXdfeWFqWnp3ejZWR0NHczVnaHFnNnNMQm1GdDVjR0pWekhtX01hLTZNb1IzMC1ZS191TVJZSTNob284RWVScFNDZFlCcGFMNlNZdjc2QlJTeDdYLUplVms4YVZzZGJYX3BqYXVFc2dKWTVKQV9BaUZrMTk2R2U2OHk0ZDl6M2cxU3U0ZTh4WTJiek84QllKcVpB?oc=5",
+      "source": "TechCrunch",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T19:23:03+00:00",
+      "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’ - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFhCejVnWTZOdGUxUjk4T0lBWTFWOUdtcXh1eThSM3Ewd1UxR0hLU1dWRXktLWV4Q0Y5eURjSGdKaVFsaGFadENIVHdYdWdMSkh6dUJPWWh6RnJ1dVdTNDVCVTRCXzlqWFBjRENTNnRpVVVVWm1uZDNIbkVvUnJxc2pyUlVEcVh2aVNZa3hiampYNVFXbkNJYndGd2ZXSDl0VEJoTTZnUmV3VGJPNVNHMA?oc=5",
+      "source": "WSJ",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T16:46:00+00:00",
+      "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it - Electrek",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXF0ZnZidHpGSVUyQzhLNU4yVHNtSlphUDZFd09jSURaLWJnYi1yNmI0X2ZfWVBSMENwSzJJcUtaWlJnNnRLYlB3elE4N3VESXdqVnhZNzFLSDhNNzluMXR3QWcxS2c1UW1JUGZCR0V0bTRUUGdYaEJZNEFZVGZJS3lR?oc=5",
+      "source": "Electrek",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T15:14:19+00:00",
+      "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQajZjbmFOSHh3RDFsNFlNbEpCZ2ozQ0tvMUtGMVVNNzVYa29ZRjgtSXFwOGU3aGw4N3d1MXRyUm5rN3UtbEk4eXc2NWZGd2tBMjZpQ2VZeDY3ZlBKa0ZqM09ydWtRNHgyUlZSdHBURmhUSkEwMWFBWmtqU29mMTFmTEhGZVV3YmpNVGNuMFNaZzNsVWFLdllxbVJXYjM0d3I1d2I0b1QtRGFuYy1VdnNTNlYtTHUtVkptblkxME5zOWo?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T13:14:37+00:00",
+      "title": "Bicyclist stops Tesla Cybercab that drove onto busy Miami Beach Beachwalk; no injuries reported - WSVN",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laFNXWGpEd0ViblVaWFVJbkJiSERZa2ljNEEzUVJDNTVMT3AtZEgwbDhVdTVfSURObTR2c0tnTmZHZ0JUVXFwNWRpRkpRaGg5dWJFSlVpcEk5WWk1U09pTGJtbF9BMGlBV0VOLWFsbUhzVWM3bHBfbHAwUGpmbDQ?oc=5",
+      "source": "WSVN",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T12:00:00+00:00",
+      "title": "Tesla spent 2026 quietly quitting the car business - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZUFuZXNaSng1VHAtQnNhNzZBa19DTHVpTnhucjNNQk1jU2t5OVBQYmFUYVBaMTJZZ25EbTR2VmVBWUo4UDF3NEtCX29BMnRobnpENkViTGRSSjlBVk1obVhTanpfZlQwWVltaXBiNHdxcUEzeW5WV3FMYW8zbFN1dGJnRzJ5dllCOG8xVEFyMEkyYlJ0cF9zRzhZRmdiT1J3aDNOQUlFMGdrdw?oc=5",
+      "source": "The Verge",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T23:10:00+00:00",
+      "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service - Electrek",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS3BoT0t3QnlxNXVGTGFCMWpiMGxpVDU4dDRUX2RpVlU3QTNpRHk2YXJuZFg5SUJQUkRUc2RXdFlUVEdIT2pSdEZXWXRwQzdfaV8tbHZ0cE1DSkt5aFdORHhrRUFQb0I1RUY1R1lzUk56dkNIc1NvLU9Wa2EwQTc1OUVMNWV5aUlCMmdpcU9nSWl0SXVITDR3bEVqcW1nb3J2MW11TTVPWkJRamtfbkJR?oc=5",
+      "source": "Electrek",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T15:07:00+00:00",
+      "title": "Elon Musk says Charlie Munger listed ‘all the ways Tesla would fail,’ and he agreed with one grim warning - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdVFpa2hDajlJaXpTRmFHOXBYc3paWmNvT3ZGaTZMV1B6cDlhYzFNc0V4MU96SGt5a2dxU3d6VmQwQlY3R0R4NlBaYmtoS1VPZk9XVXlLMlM0bDJNdm9PMW0wcUFsSUl3Vi1JQWpkZDRQMEpDTEEteWc1b2VUdXlVNjBOa2lqNHM3NWhDZGRESVpmRy00WXdTbGx3?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T10:02:42+00:00",
+      "title": "Tesla: Shares Rise on EU Approval of Autonomous Driving Software - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNkNHNjhXV3FPSExBdy1yRnVDVDZMZjhGMG04N3N0a19oMndGM010bWlOVXBqa2ZQdk1jVnAwRC1mRk9WbzRkQlhjYktycU42aVpHZmFxRVhZZnk2WGl6MmE1cWx4WGgzOWp3T3V5NFQ1QnAxeG1CVFRmYTllTWMxcWpFNzBVNXg0MzJmT0J4N0tjSDl4emc4ZFFhTER4RWxwMWNF?oc=5",
+      "source": "Morningstar",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T09:54:08+00:00",
+      "title": "Tesla: Shares Rise on EU Approval of Autonomous Driving Software - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNams0dXI2Sk5EMll4N0dJMXB6N1lqREI3UjBPN2xFSGtiZnV0QUhaUG9lMWwxRjRSczhrbjBzV0dsWldua3dWWUhIUVdlckw5WWFtMzJHWmFVM1ZkTkxYMXJGUjYwbmVCMWt5M3dRVGVQRFJlVEpCckVPNzJKZFN2Q3UyVEJxdV8xaURHY0h1cnBFbWtzN3V5Yld5TC1JME50UWxB?oc=5",
+      "source": "Morningstar",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T02:36:19+00:00",
+      "title": "Tesla Futures - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90Mm1xcnhpVm1nLUdrREdTM01CNW1WVmtXQm5GVS1GejMxUEpxeTJFQ3IwWmd0amVRRTFVVTRPOW1qUjRoMWlvcUVTZ21VSTZiQkJUQzE2UE9LRzFrR3pZd3hNeTNYTlVyLU11Rw?oc=5",
+      "source": "CME Group",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T02:36:19+00:00",
+      "title": "Tesla Futures - Quotes - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wbXp4NjZBcnZtaVpDb1o2cHF2eHY1RmdMMjZQNzc1Z2NMUWZhejlfUjFPYnNTTDdKQjdZYUZJZ1JubXlycXlKcDEzSjdCZy01MEpxRHNsNGZqWDVrTVRQVzRWUmw2ODN0VndNMlZrTDZIS1JmNjhPTTYwSWk?oc=5",
+      "source": "CME Group",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T02:36:19+00:00",
+      "title": "Tesla Futures - Contract Specs - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKZGEtLW95Yi12cXduSG1ubDluWkxFNWVnMjIxcm9zS1VUaXdzMm9oakVibWZlZW13YlZqU21wcmREWG9Nd0M4cWRRbzRlSks1RVdNVHNYaFhJb1NsY2lhZTIyRjI1WW13ZkFaakMzTlpaXzhz?oc=5",
+      "source": "CME Group",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T14:06:38+00:00",
+      "title": "Tesla's self-driving system approved for whole of EU - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LeTBpaWlVRkxCSFduTTFVVWEtVG1MUjFweEpMRHpMZGRaUW5aY3dBU2htbWFXeV9NZjlFQ2pOTkk2bUM2X2lHTTBLUmVZVlZrQXFzVXdsVDJfQXc?oc=5",
+      "source": "BBC",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T11:20:30+00:00",
+      "title": "Tesla gets EU approval for assisted driving system - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyaVUyTUxlSWMxaW9acFlEd2p6c2JjajFmMW1OVmx5cnZIMVFJdmpCS0NUWWMwNVNHaWJUWEhfSEp5MEQwRDBuVWJlWEFrVDdZVzNtNWV2UWNtMWx4dUkwa29Jb1hYUFYtcndKTF9qVdIBdEFVX3lxTE5MMHhobzVsRFpvWWJCU000VDdFelpmVWF6a3FERU5aMWkzSC1WbjlZcTJJREJfV2tZV2NZd2xER0JTVFk4R2VaaHZCd3FEcDVSZHNLUkYzc3BjdjJHVDJWeHFrZVpkOElyMFc4ZHU2Y2s3RU42?oc=5",
+      "source": "CNBC",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T14:54:14+00:00",
+      "title": "Tesla's merger premium is gone. SpaceX has nearly erased its losses. - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbFp4VmJhYi05aEltZWhmNGhhN19HblZjNy03bEdoWjB5NDJuMkNYb2NKSHM4QlJfMXY0aDBlTkZuYlF4T1MzMXRuZ0tCWXB4emxjT05GMmI0UVprdV9zenowU1lCdUlwNFh3SHBtT1BuTldWblptejduODdGN3RKU3I4WllPbmprcjhtZk5IR2VQMkZKLTZIV1kwLWtSNEVsem44Nm9GNHlNS3FiTzE5NGEwMWJQaVdmRXN2Z242YTZPN0E?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "title": "Tesla and SpaceX call off merger talks after failing to agree to terms - PBS",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDlMdl95VkdBNVNpMmRQU0c1WTA5aXFwOGlVNVdOaU0xUTBzb2RhUUtWc2xsVGtRY3Frc3N2YzN2RE5JUURYREVocUhBaXFrUmtoSkhURnltTzRyZGlsUVQ1bFI3TFRZVEl5WmJLTmV4Ql83X3cxU2dTWVFmSlZmR2stRWxSc05TLVN0bENjSkFjd05mcVlObzM5OEl5d2hZRG1Ebko3anM4bEk?oc=5",
+      "source": "PBS",
+      "pos": 0,
+      "neg": 0
+    }
+  ],
+  "byDay": [
+    {
+      "date": "2026-12-07",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-15",
+      "count": 2,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": 7,
+      "pos": 4,
+      "neg": 4
+    },
+    {
+      "date": "2026-12-17",
+      "count": 7,
+      "pos": 0,
+      "neg": 6
+    },
+    {
+      "date": "2026-12-18",
+      "count": 19,
+      "pos": 0,
+      "neg": 13
+    },
+    {
+      "date": "2026-12-19",
+      "count": 43,
+      "pos": 12,
+      "neg": 6
+    }
+  ],
+  "byHour": [
+    {
+      "datetime": "2026-12-07T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-14T14:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-15T11:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-15T14:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-16T02:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-16T09:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-16T10:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-16T15:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-16T23:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-17T12:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T13:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T15:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-17T16:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T19:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-17T22:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-17T23:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T00:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-18T07:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T16:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-18T17:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T18:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-18T19:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-18T21:00:00+00:00",
+      "count": 4,
+      "pos": 0,
+      "neg": 5
+    },
+    {
+      "datetime": "2026-12-18T22:00:00+00:00",
+      "count": 4,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T23:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T00:00:00+00:00",
+      "count": 3,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T01:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T02:00:00+00:00",
+      "count": 3,
+      "pos": 2,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-19T03:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-19T04:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T05:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T06:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T07:00:00+00:00",
+      "count": 2,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-19T10:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T11:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T12:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T13:00:00+00:00",
+      "count": 4,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T14:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T15:00:00+00:00",
+      "count": 2,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T16:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T17:00:00+00:00",
+      "count": 8,
+      "pos": 0,
+      "neg": 0
+    }
+  ]
+}
