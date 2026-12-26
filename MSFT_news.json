@@ -1,0 +1,1261 @@
+{
+  "ticker": "MSFT",
+  "query": "Microsoft OR \"MSFT stock\" OR 마이크로소프트",
+  "lang": "en-US",
+  "geo": "US",
+  "fetchedAt": "2026-12-26T17:59:32.312219+00:00",
+  "items": [
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T16:00:15+00:00",
+      "title": "Microsoft killed off the Zune years ago, but I'm using mine again - How-To Geek",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWHRfVkpkb3JPQXF6eUphR3VoQnFuU1J1WF9pUlplLVJfdlhvRDdoQ2pUQklpTGVmS1JpQU5uaElpOXNPTXhndy1mS1c4ZHdrSXMxM2s3OXFCc29rdG9iZjczNTI0YTNzajd2VzVycFR0NmxMZzlqUmhvOTNBRmtWVGowcTlUdWx5S3JaNVN2SjVYeXFV?oc=5",
+      "source": "How-To Geek",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T16:00:08+00:00",
+      "title": "Microsoft-Backed Chip CEO Challenges Space AI Cooling Naysayers - SpaceX (NASDAQ:SPCX) - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSjlXNHdhN0VKdkVNWUcwZDM5Q1EwTEV4YzVBQ3ptNUlBaC1IX1l0WUtmcWVsWHRoclBrYnFBTXMzNnQ4ODNaOEV6ZFE1bEpTVXMzcjlnbWZwZDhpc1UybmNTN0l6dXV4UWhVNi1uOVRLbXZmV3RkOE9GNkctSlhIMmdKZ3FDNXc3T19UV25HYzNmcG9GRnh0VjRHYUhEQms?oc=5",
+      "source": "Benzinga",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T15:38:40+00:00",
+      "title": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3JhejFiZ0JNdF9kRUsyOXNwZkF1eTg5aDNUamZnbjh5X0hnZDh5YWtBdzVDSkdCSTFieU9mMXRQNmRFZW5iWlJLWGxWWGYzM012cmozVks0aERpZ3h3WERISGRBMkVpUzM4ODNLSS1NVHFva0M5V3ktSTVyaGlERVV5RGRqT0NnNGhRbDd6Y2FzTEl2cXc?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T15:38:00+00:00",
+      "title": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbDJCOUpjR0wwSklsSWs5OUZyNl9FR3IxTVMtYUNub2Zua3F0ckJIeWp0ZUxoVmNzQUNYUHdZeUJMTFMwd1ptdFVSdVY0ME5EM2RBZTBUZVJ2bWpaZWRuQ19iTmJNcy1ic3hteGVxSmtFeGlqdklNVHVtQWY1N01RUmRjZlNSQ2I5QU1HX05rM285dUFxcG9RaVZDbWVYY3V1cjdKZkNsUmxEME9WWmktazRTQ3pjNjdLZTlISklLbnJqNmZOa1RjaWF3?oc=5",
+      "source": "24/7 Wall St.",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T14:17:32+00:00",
+      "title": "Best of 2026: Anthropic, Microsoft MCP Server Flaws Shine a Light on AI Security Risks - Security Boulevard",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0l3OVEtUGhiRWRtY0poOWYtNVM2OEpZYmFuX1NqWGRFYzlaNTI5aTB2cl8wQXFTdW5VLUx5ZXJBLWFzcllRZ2k1TnJqeXJHQjgtZE8td3BnVl80VFVYMkRWQjVKYk02YVJuZUx6cng5Q2JiZ05rSGt2SVN6REZBUlNPMEVES0E3clh3amhsb0pCRnM2SERheXlTX0FSYXd2ZnpNMmpkOXdFUG9WQ0RoWE53QmJHN2MyNkZDZ0E5SDk?oc=5",
+      "source": "Security Boulevard",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T14:00:00+00:00",
+      "title": "Is Windows 11 better than ever for PC gamers after 2026's improvements? Let us know how you're feeling as we head into 2027. - Windows Central",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMFdHYXZqcXZyUUd0WmI0MFdlSzJtZE1ZdG1rLUtOSGc3cUxhT0R6Q1BrMXo3WVkyLTlmOG1PbHl5c3VnbW5DU3ctR3NraHZPVERBOXlNRUVURE9TNGpySDJyaGtuUkJGbkp5aXQydnZab1pTeldLNFZoQk1jOGdhWXVRSUNjVXZBRzV0QTBUQzFqd3h1dTRNVFdfMXd3ZVh2WklR?oc=5",
+      "source": "Windows Central",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T13:26:37+00:00",
+      "title": "Satya Nadella, CEO of Microsoft: “Success can cause people to unlearn the habits that made them successful in the first place” - MARCA",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNTzFIOFpzREdIN01KeXJtUjNhOUI2Qmw5bXJjeF9iNFBXUVJNdkg1dlJ0LTJHcTJod1pDbDFMeS1nMFFuVC1rN19GWHVuNzR2d201cWUxN2FoN28zenVPb1NRU1JRYjd0NE5jT1pDMlFxNUFHNHV0RE03MVZyU282NFBXX1VFdlNYUWxLT19xcmZVc1E4bVRLRGo1d0NKUjFjRVIzYlBDNk51RW5IVndVZnliVm1IMWJPdjhaSjVYQUJtUHBfaWZLT3hGX3VJdTREOFVneGVxdUJXc0ZQM0NRRmM1cTJJa1pTMzVkeUxWRng3N2hkZjV1enJGQjRpSjZ0eEdka2pnNGEweTRkYjZLVmNGUQ?oc=5",
+      "source": "MARCA",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T12:31:16+00:00",
+      "title": "Check your printer before Microsoft phases out its Windows driver - MakeUseOf",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPelJFaEZLM0tTckg3OVRtdmVfNGQ3WDViZHEtdDdERDNSdHZzMmd6aTJCOTNKX19BQ2NDWE9rVXgyTVNpOGJnbE9UclZaYVB5LUcwTkRPbG1mUTVHcTNIMTVqSkN5dXFYMExnM2ZNU1J6cEZITGRzOVVCY3htMkduaXZQVW9SYm9tOUdqbjY5Q2JrbV9RWjVz?oc=5",
+      "source": "MakeUseOf",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T12:00:00+00:00",
+      "title": "Microsoft fixed a lot of Windows 11 problems this year — but it needs to do these 5 things to win me over in 2027 - TechRadar",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVE1Yc3hXeHJNeDNhQmMtRExscGE4TXNpOWdfMVo2QnBGNjRTVUx0eFlOeU42VDVLUGl1a2JfT2V3OXRVMUJGTF84b2RkaHRtc3NYVHdDT0VTa1NDT0wxbHBjMlNYeWJlTnB0LWhMdmJLUlY5eWxCSXF5MmpNWlo2Yy1KV25aOGNPaE9ZNmpnMi1KenZ6cnc5TmhQRTNMZkEtQ3Y2Sy05RHRxSk8xLWZPZ3dUNm92MFVGc0tBUUw5XzY5SWhWckhuaEc1cFVyazJ1Y0wzSjlBNW04cWc3MktkMzVrMWZqVDRYOXNJ?oc=5",
+      "source": "TechRadar",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T11:41:30+00:00",
+      "title": "Microsoft paid more income tax to Ireland than to Washington - PPC Land",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSkxBY1ZtNFg4dG1TczZSbDNLRTZuMXNJcGNLb2c1WFROQ2VtbnBrY09HTkFYY0c0bWd3dk9PaEFMdmlVbE9IN09EcXlSUE5uX2lGQ05qaDVGdUJwLWZzNDZFaHlTNHk5bzA1ZzVsOWFNNzlMS1A0ejZqRzkxbnBTY3R0NlE?oc=5",
+      "source": "PPC Land",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T11:00:00+00:00",
+      "title": "Council members: Microsoft wants too much for its $35 million - WyomingNews.com",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa2EtaUkzT1FWUjZPZWlYWkVGWGFGZTloYWd5TF9hYU1KLUFVLVhqc2VKVDVfUnEza1BYUGYxdkhXWU02Z0dzZmgzaWh4WjVJdTFOd1NyOW0wYzBOU2hLaVdVSV83c3RKTFROQ2Y4amY3STdQYmI2THZxSWdjZWJiZE5kcm9pUlBtRmFGeXVDaHAyZE1IMldLYm9ab0hFdVV2VTZfMkpITlhvUXlTSG9yU202MUxxTFUtZ3N1OUpuWWJKaFNxdk5ITHFQR3pEbVpjSm1DazZral9EZXV1QU5FOWZtbm9WWGFqajVpbXUtTQ?oc=5",
+      "source": "WyomingNews.com",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T11:00:00+00:00",
+      "title": "Microsoft's GraphRAG maps how a company's documents connect, not just where they are - CEO Economy",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRngyN2ZGZy1LNGhwcDlwTXQ0eHE0SkgweURlY2lMYnJzbVNtQWRiRnVtcWgxNk1JOGRhcDVFNXE2TlJGWUs1T2hzU25HMGpNMm40dXUwaHJpYktPVzRjYmNtZ0Jtck40eThYb0ZBMmFiSnFLbzF6am5YM0NjVklhbGhoUVdSbHlPNHhPUGFNSlZub0FQalE?oc=5",
+      "source": "CEO Economy",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T10:30:09+00:00",
+      "title": "Do all green lights mean Microsoft stock must keep rising for NASDAQ:MSFT by chanceuponatrade - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNExFMm5TX2hmNUhHcWdaYUxqR0tvSWpsS2ZfX3NVOS1RWkRyd3JlQm5ZdE9fUUVwSDIweHA5WlY4d3FmUjAwcEw1a0ZGaGp4QzlDN29uOEwtYURoRGxMQUhMM2VXbUxnVml4NERNblRYMXJFRzJqSUt3Rl80aG1jSDNKTGp0NS1iVUw3QTY4VDZRQ3dsVVVSRnVZc1V1RnJMdFRnUTJRSExsQQ?oc=5",
+      "source": "TradingView",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T05:00:00+00:00",
+      "title": "Windows 11 gets a native NVMe driver for SSDs - igor´sLAB",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vV3l3QmRvNFAzejQtZXN0QUJUZmhPWFF1aE5XTmQtcXhHNUQzN2hqMTdqVy0wTXN3UE5ueGlQWGRBVl9mUHZVWEVnNURDUHRrWXdkazFFMFFTQWItNHFubG56LUtiZDFSQnBNMkJ5bVVjOExqelE?oc=5",
+      "source": "igor´sLAB",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T19:30:05+00:00",
+      "title": "Microsoft says replacing Windows 11's Windows 95-era parts isn't \"a vibe coded weekend project,\" because \"break stuff also isn't an option\" - Windows Latest",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNc3RZdTJuYl9iakMxNFRUUnhmWGxmT0kxdEhqZkNNVnFEb0N1N21UMHpNQS1PNnQxQVdOdnRyd19yOWQ0MlRXZHpTUXZFc2xINGM2OFdZeTR1T2t1QlVRSVVsNi0zb0szREpxZl9nRkxzeHFhdzA5d0N5YlYwLTBaYWczaERSZnZ1b2p4c3hiZWQtRERoODkwR2Z0NDFUblM0OFQ4QnlqZ3VFRDcwTEpYVFhrbVpLNzNzYnRwWEFRM2xXd05ERjc5RUU1Nmc2Rk45RU9YVDUwa3daTWdqY0Z4RUNhVmtnN19WVmZUSHU1Z0dSbk9HNlJKaUNDTzItQ1VLdWQxN0lYX0hidWpJV1lHbWRB?oc=5",
+      "source": "Windows Latest",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T19:07:40+00:00",
+      "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVk1eGlYa2N2ZlY5MzJUMzVGZUJsZmtISmdFaEFrT0N1VkxyX1Voc01Gck1pYV9LSGE2bHhkR19sbHJXTlluODRPR2dVRmhqd2lRRzI2NUdqWEZNdmVZY0lpWmFDb3ZPS3lGQlR0M3hqNjV3eFRGQmRIb2hJX2pudDF0Rjh4ekxSOG5qR3BkaEVsRG5HbVFDWW1NcmxNa3hGOVZVaQ?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T17:26:17+00:00",
+      "title": "Give your New Year’s plans a place to grow with Microsoft Office 2024 Home for just $109.97 - Mashable",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZk5KOXVLdHpWcC1OTUFtSzhlQy1nY2lsM2pFU19GS1VWckptNWRObVc3alo1dFlfbUdOVUpzTzNEVGFfNUtseDFVcFNqR21KeVdZaXczS0xxUDdmWEE0TDd4S1Z3cE9GMXQ5MmFkTnBYNURHR3lHRmRaQlZUS1RjbjVqOFc2Nmc5YVpLaE1nU3Izb08xamc?oc=5",
+      "source": "Mashable",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T14:50:45+00:00",
+      "title": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1dac29hcmppRk11QU5lVVk5dXVKVWluVnZUdXlEdVZzemdIV3F6eWt2eHJkUmx0WVNnaEJoM3RKdmh2U0ZnWkdwNkFkR202NkxxUjNTdjlrUTVNak9KOUNpMGZqT3VDMzhvRmVxNk9aTGRaNzU4ZUV4alExUkw4a3F3RjVlNUU2SWJXTE94OVduUkdSdnZjSklKcE5hVmxYSGRBSzJ0SnI0UkZLQTZN?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T09:03:27+00:00",
+      "title": "7 Green Days In A Row: Microsoft Stock Is Up 11% - Trefis",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDFtU0N4ajE0dXJNQzdtX3RMenBGaS1ELVVuaWcxbXRDaFlBYnlPNTZnUTkxUFE0cFZoaVRUbzFJVFdtRlRNc1dIZ0k2WDR0c0pwTTd3dUJMZHM0R29nNlJPMVJHQ0FuY1hRa2NSbGg0V0kxRWZjSG5KZ0FGb0hBVnBRZTlLM3MxRER2bFNaSmJlMkdidkdZajQ1RDN1TlhsN3FXVUo2VzM1M2c?oc=5",
+      "source": "Trefis",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T03:36:03+00:00",
+      "title": "MSFT Stock Quote Price and Forecast - CNN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQX3dUSG5UYjhqVm1nRmNzS2pFY0VvMjFRVlQ0WWk0RzFlM2NQZ1lnR2M0b1JKOUlFRU1KZTllYnJfODBUd0RKQ0FzT2o2SmFJ?oc=5",
+      "source": "CNN",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T21:45:03+00:00",
+      "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2FiNDZNa2xhaDR3TUNYZ05LSkc2VjVpNlRpTGwwMjIyUVBPX2FzeFg0dkgteHdWOUZqOXhWaE5RNTdmZUpmZmxaRE9fMlNEMnJRTldFRzhRMWtXQjI4dkoxLVFFTl9Ham4yV2JUd01WMFloVmFrOURDcVppVjRBZm5FTjlDeUVhOUxKUXQweVRnVFZ2SWpjaDhtMEhaNkk?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T21:00:01+00:00",
+      "title": "Microsoft Corp (MSFT) Stock Price and Data - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54MkttT3BmSDdpamVRcmRQSjJyWGdfYUZzaFBKdG0xRXJ5VGRDSXhKam9ySHJpam5lSEx3YXJaREM2cXJxVV8xQklNZDdrSVM4XzRwY09sMXd4QWh4Y0o3anE5bFFlTzJD?oc=5",
+      "source": "Business Insider",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T16:36:10+00:00",
+      "title": "An AI-run attack on 25 financial targets cost about $30, Microsoft says - The Next Web",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1JhZ1Y3WWRTdE11YXpWMm92MjZmUTFYUXdYc3kzNTVyLWYzQTd2S24zUlpxVWhJczJCREVhSEJYanZKbTZYVGtkdDJuYjJ1OV9iTWRxNnlVRmJ2QnB6MDAzZlFBaXRPZ0JodTFqdTQ1bXItSDdDb2M3QUtEZ2M4M1BWQQ?oc=5",
+      "source": "The Next Web",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T16:08:10+00:00",
+      "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON08wT2ZsMGdIOFRHMGVhcXFsVTY1ZUFUc09LZG5WSktzNE5ybmwtcThud3FndHl3aXVfSG9qZE0wZmlBZGV6NXBVdTJWY1FwYUp0b2cxNHgtX2hnLUMzal9kTzFsSEJyM1YzY1BaRHhadURNTHl5WjNkRU5xWG1ZS200UzFCNWxsQTQ5eXF5bW9oazVWQmkxcTYwU1NBOGs?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T15:10:19+00:00",
+      "title": "Microsoft (MSFT) Rents US Data Center AI Capacity To Chinese Firms - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzFLSENnTURqV0lfdV9DazNJRXBpOW1IakU4S1h6UVljbnpvMmEwWEVKemZUdHhrZG1IR2JLbzZMY1EyQU1UTDd3Y1ZKRS1NaXlqZjFPVGxlMV9mSXRMMWxaSzhzaXU4dk5pZlM4LU9IWHU0WHNHRUFVb184bldKUlV4bGVjVHdSekZoUDVQR2h4Nm1pakRv?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T13:19:38+00:00",
+      "title": "Microsoft warns of unpatched SMB signing vulnerability in Windows - SC Media",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM0tjTlFMb1RkUXI5bkdRSzlXWE1JNS1aajVsMGQzX1M2YmRoRnVOSmdFN1k3UUR3N3lOUWltMmd1c3l2UkdSdDFjNVRIR1ZieGZ4bm5OUndEdlU3VkUxaVg1RzNsdVJGWm9MX1B3ODlPLU51S09JMmxlUjVjSGlMcHppYS1LR0xBYUJ0dzY5SnZGSzlVRE1WNWlEcw?oc=5",
+      "source": "SC Media",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T13:18:16+00:00",
+      "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix - The Register",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMzV4Zl9tOHFyQk9sUnZfYURhY2xubjJQOEpwY1RsLU82OENQNng5V1Z5TXFpTXd5VVpHQ3BWaExVc2E2bVF4SVk1ZXE5NXo5Sng5LUlLRzBNUkowc0RYeVBaM1hCZUtHenphSnkzU1hZNk9lbFZUMzVqRXB6QmFpUmtGMVh0eHhvTHMyaVF0VVhjYk1mVGhRNmIwdEVWcEM0STNQd3ZMRFRYOWlndjhzV1ZxX3UteWZUS1QzSmw5N1ExWDJBZ3hka3RodXVMM1I5ZjQtYmhGSQ?oc=5",
+      "source": "The Register",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T10:50:25+00:00",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw - BleepingComputer",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVFxOEh0Vml4V0NnLTRjcVJ2VTY1LVRTMTUwZWh6eUF1enZYbzJ2WlRQRmJSY0VCTXp0VXZQMGZJTzd0dkR5MjNQcURiV0s3dmlUZXI3eVBFZ2pWT1FQbFNLa3FYekUwQmxfQ3JMejBYWVJsR1p1MFNvenVCME1fVXZuVVpqcFFqa2xXcFNZYXFBamhxVkRzV0ZnTk5QN1VRU2lScW42S1l6SVnSAbABQVVfeXFMT0hRWFl2YmZtSEtlLTlVOWJqQ082RVNaZmtCSmxhajFnUDJkNWE1T3NoM09XX2lLVkhVZUZaeG5Sb3poS2Q3TnZtYTFCNkpEY0hCQlhFSTRXWkZBbWFPcWxleFl0aUxvTWV5N1VoN29HMGpJQ28tYmJBd0pULXBxYVFVcW4xZEhpU1F0SzhuR0ttUEhTeVVMZkkySFlxS2NwRHYyOXJXQUQ1bVhvc0Zzd2w?oc=5",
+      "source": "BleepingComputer",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T09:48:58+00:00",
+      "title": "Microsoft Windows SMB Signing Flaw Lets Attackers Forge Signed Traffic: Mitigate Now - Rescana",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWxqNmNMUVhTWXRJakdMUEdleHZBZEt4OHRsbEF5d09rUnBhZUJOWW9VMHhwRGdrYjZhVWVrMHJPZkhhM0Jta1A3dkJKanJJdUQ0QjNVRlZIWGVoRkR1alVtR1d2NVNEWHdrTkFpSnVqMEt0ZlNIWGpWTkR4b2otQ3pZbzY3cjFZOXBXSl8ydzBCZlFkdXlXdFUyZUJXWmFRaVFfVWRGbFctNGdMWnFybm52VQ?oc=5",
+      "source": "Rescana",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T06:32:00+00:00",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR29CTGQ0S3c5VmZEUjF6aXktWmdlR3ptRVlaODFPTzhsM0gzMHg5S2dRWDlTZW1IZXJJQXhpSDhBdDBSSEQ1UEYycmItbzg1eEtLVkJKdWdiV3BDNzZjejY4ZGVZUEViNnBnd1hmelJRTFlDaXE0aHZDRFJvYTNkb2x3?oc=5",
+      "source": "The Hacker News",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T22:22:29+00:00",
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRVZNZVR0NHk3NEo2SHNDZ1BkYWNwWmZpTzhERC10bVduT0xtQTRqdmxQbkEydjB2UVFpM05FbW1tZmN6MUt3c2NKQXk3ZWhRYzd1SzdkTGV5S0pCdnMydFBKUE1SVmwwU1Fub0NncWdLRzNyUG04V1RDVW9aX2NXeFd6VzQ3c19zR1V1amNWQ21XSUFnVjRVaWVCOFRwcUliRmVmem9WcjRPbFF4UHFhYm9Ld3dLRE5wXzRhbG90OEhvQQ?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T20:20:34+00:00",
+      "title": "Federal regulators approve Wisconsin utility’s plan to bill Microsoft for data center grid upgrades - Wisconsin Watch",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM1VxNHAtWWlIVmFrSnRPRFBnLTNFQndhZUl5Z0VGdWgzeDBpc0xVOUpHcWpJSXo2bi1UR1JqWmVTX3dwZG5iTTJQWjJKcVFzbnpLV2x3bkVBZTVJYkxDc0daNV9HY0NPYzN1UWVhX1ViLWdybDlsUGE1RUw4TkdDWmVhc3FibUU4R1RWQ1R4R19nVFktdk8zbTFLMjdtY2FNTkJ6ZTFpRERYZEI2ZjdLMDFCb0lENXVWTTVOVW1SV08xY0dyQ2luby03bmgyODQ?oc=5",
+      "source": "Wisconsin Watch",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T18:30:03+00:00",
+      "title": "Unusual Put Option Activity in Microsoft Ahead of Earnings Next Month - Is MSFT Too Cheap Here? - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUDF2UzNjQ3hGMWZRNTVxYlc1eHdxNWlESklhWld5OGl3MUVlbEl0RDFmeDliY1FZRVpkZWZHTVY5Z2xPMVprLXJEcmwwUHE0enVRZjdjQklvbUFaczdlcm1EWC1haHh2bjZWRUpEN1lESGNLaE04RWZSSWhjeG5MN0dfbzJBQUE5d0g5TDFhMGpOMGZBZUM3SVhxX19aU3NFNTdqejFqUkUzUC1QQkZPRENHVUNUM0FpWU9EZXFEOWpfbVVxdXlXa2RZRXFObjRpQUE?oc=5",
+      "source": "Barchart.com",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T10:00:00+00:00",
+      "title": "I'm the ex-VP of HR at Microsoft. If you decline a buyout offer, here's what to do in the next 30 days. - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlh3TW8tcW1ka0xlcHJtOUQ0c2VSQzRPbVVkZUJIWmkwZEhyQVJSV0ZzNzRXYmV3UXZLU0ZyUXBlMUhLb1cydm9lcEstemRXVElGeGtPRzNiMzJSN2JWSXJuSG1GZkxidFczbURrOTdSdDRaUERoeEw0QUNIMVBKZ2VJNEp1aXlKTnpUVVpzbHA0QVlRRmFLcmwwYWxpbDUw?oc=5",
+      "source": "Business Insider",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T08:06:00+00:00",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0otaFU3enNkQ3owQm9vdUxHQVpNVm9IUVVBcDAyV3pvUkFJMzBTcTNubUZ4SXdHYnItZ3FtTjMzU1NSQWhJM1hoRXZCWHZsVnpLMFV5SzZKdmhNNGFmNTdNbnZpRnZDLTVnWHBJZmdOUDh3em1jck82Sy1Ld00weGtiTQ?oc=5",
+      "source": "The Hacker News",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T03:35:12+00:00",
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY3N1Y0tONFlCZ0w1RGRiR2Q4SVNYSmhjYkNUSzRlOTVjd0lrOU15QXc3RU9OT3M5djVOTlFrOWZzeGVpNllfNzZzdU51RDdvanV3RkQ3SldZeUoybTFCWnd6RWpCaF9nQnhWcWVWS0hEaXVxUHdYODdFb0ZhY3hHajFaYmdIZ0VUMUd0NWtvQjNDV3MwdndiajFjdmhRQVgtU0VpWWdjQTRiT3N3bGg1eFQ0SjhLc1lWZU4yRS11bUZleDI0MzJBMkp3UG9XNUNSVUE5VzFpZTIwelRKVTVtaEdnck1EWUpObktnNV9tRQ?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:44:58+00:00",
+      "title": "When agents write the code: Lessons from rebuilding Microsoft Photos - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUUMzdlZWNFV3cXlDdFhnZUs0OFN5S21NaWljR3hHZWxDWnNNaDlMaWRFamVsa1VDQ2hzS0NuVW01T0dkeFJTbk1SeEpHRFBRd0hNUW1ScEk2c0g2a1FONGd2V0NjeG43NGNGMVd4NkpBcmdiQ3g0VHdnQ1k3ZmE0ZGlyMVc?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:43:08+00:00",
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR1k3Yk9ibGxLSlFUWTJzeU5HLUlQbjNIN1RNTjFObDFwcUlyTURZTlJoYlNFOGZpYUZISkZMQ3I3Z3Rkbi1sdl9FbnFWUjZDa0N6SFNCeEhlWUN4NkFGVVZQT3Z4R2VyeWJ0VWV5Zk9lWVZ5VUg3YWNSUlk0ZHgtb2lzcXl2Tjd6dnRMOVI4eWxSamh6SG9HOC1HMUpFckFJOHlpOG1oQzczbTYyVDM4eUk1QVpqWVpx?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T19:22:00+00:00",
+      "title": "Microsoft Resolves Xbox Outage, Citing Server Issue - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnNXRmtKZHZ3Z0t5SGUteFRSRTJfdEVZQXdHQXlNVWxVTk1PYlNpWFE0QW0wWE5oMXU5RXBGeWdLeTRpbXNEYWRYbXY5WWlHUl9tRnlMcHU0eXRKZGNnanl5ZEo1bm90TDJ0c3hjN1RmMTlTRUo4YnVPS3Q5RUphcEtRd3VZaGVtSUMyOEVybWhua0FkcjZvbzZFb29Wbzlm?oc=5",
+      "source": "WSJ",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T17:31:00+00:00",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUHE1WWE5a0Y1a1FtQzdsUUdHV1NBZ3plbThDZzFVdnJCemtERk11YnpnVXQ4T1Q1NGVKaDNIRWtyTnROdGF4UkNFUGdUMHFUUlp1UHR2ZFNHbm9oZGVHRldDQms1RlEtR1Z0czdpV2tCbkVRbF9WY3JGZHdBQ3dvSXF5VQ?oc=5",
+      "source": "The Hacker News",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T16:10:03+00:00",
+      "title": "In an AI-centric work world, what’s next for Microsoft Office? - GeekWire",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1ZjQXdBX3RHLTh0a0JyajhZWlZMb3JNZms1RVk4a0lEdmVUX0YxVFdIR2I3dGZ4cU9Wc3Z2SFB0VGpNSDVKcDkzLWZwN3BBS2JyQXdqMWgtUWtxSFh2OHdGb29kcmRBT094Um5GQllEb01WNzd5YXViSGJyUk1iYml2d1AyV2JvN2p1SzJyRVlXZWtq?oc=5",
+      "source": "GeekWire",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T11:17:00+00:00",
+      "title": "'An insane gamble': Insiders at Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity’s ability to control it - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZU1CXzBwX0p4ckVlTENBaEIxNS1OUUFzV0JoZWJZTmM3TUl4Zjg1b0c1M0twYXRlUG0zUU4zcmk1LUREeDZRV0l1am9ZNWRkbjlrZGU1bkFPa0Nua21SbmpZdmhwSm5XQmtGWEhoQ2ZKWlNFYkFkdUoyNldSZWFrUHhlUXNOaWNy?oc=5",
+      "source": "Fortune",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T02:28:00+00:00",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa0VtZmZvQWNGMlZ0TDBrMjZQSFJSNXRqbGZwN25EX09LbUxWZzIzQWdqYlpsOHdiQWlqRjd1X3VyTEdqY3lOem04WnJnYzZROG9xOFB5UVlVcGotT0dQZTdOTEl4RXk5bVFvNENlUmxobEs1V0lJbGdqTUhVb3NtUW9sMEY?oc=5",
+      "source": "The Hacker News",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T02:00:00+00:00",
+      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ2x6ejB4cU9oV0dHSTFKOGtrZnM3YkZUVmltMUc0b0RiV3hyZEY4dEt5NDJ4Z0k2c0lDUmtoRzFjbWNWemFHN25ISnpNOHl0a0VfcmpIYlY0cTg4cG0zVTFlQ3lZQVpBNlU0REQ0V3FacDhUUmdISFhRdi1rZENULXFUN2FJZjY1NnM5ZVRsTXdUNTRlZF9YSlhfQWJQcWtpMFZkd1FxckgzdjRkb2RXWnkzN0JZRlg1X2hVcTJmVkFRUHJ4SlR0VVIyMA?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T21:55:48+00:00",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVlhDdzFFZkVlQ05jRGQxMUZVdU55WWh2VXhZYmFzRXpydEI0LXV4a29sRy1HRXQ4V3poQkZGVFk4NTIzdW5MaTdPVUY2aE5ZMnFHVE1oeHdwdWgwbEp5NFJEbTQ3MXJFd1F0ZUtXazFkdlhudFNCSWVNdGxCTVVUT3N0YUJjb2FYWFlrVkE2aXRocXZZemFtMTJ1VXFNXzJkbUIzaFVyTmkzdmxTSHJ2aHZWeXZwZkpnR19ZZXdn?oc=5",
+      "source": "TechCrunch",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T21:45:57+00:00",
+      "title": "Closing out 2026 with gratitude to the Windows Insider community - Windows Blog",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3pzYlY0c3JlWU1SRTJyaWI3SDJjVU95SEVJTy1mb2Ztc2k1VHA2VGZHQXA0UVhBRXhZdHhXbTlLd1dpTUhYOWNXaUZyMzdfQndHQTl6cGxZR1VrRlhUeEV6djVkc01SZlp1SFJvYmJrN3BSLVh0dmVjUnZGR0VYVXFwd19yeENhTDh2cUprelc4UVptblNNMkluaDM3UFF3bHR2OWNucklDX0NNeFdaajlxa0VLemRfRGc?oc=5",
+      "source": "Windows Blog",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T20:46:23+00:00",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90Tl9Eel9oX3N1dkpxNEI5QnpMV09fSzBFQ1ZaUnhCY1QtZE5XOW1uSXZITk8wdHYtZjFsN3gzenNhRkZXNGsxUnFxcnBCM2pDaE1HdUtRS0RrMUU?oc=5",
+      "source": "BBC",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T16:48:41+00:00",
+      "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLUlqUUVsU3NnRnFIQkEzeTJERnB3Tm5VQmJablcwTkhqS3U2Yl81bjhIQk5WZEFlQUxaUFNremJsS05Kbml2VTg5bEl5MW9vOGJfUEpDRkE1clFMSmZ4ZDFuWVZBQkU5ZkRZNG1tMVk0TE9zSlhDZUY4dGpjaGRlaktiSHZqN2xJSkxfbDdOUXRMcnVZQjVFbkxaVWUwZFFETUdRTktBYlFVWVQ3YmJpTFpua1BSZkFzOUVweHVQclhaa2F4cmNGbnFRUDNSeGgzVkJDVUt0bm1wdw?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T15:10:00+00:00",
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wQlhXSEFrYlhPc0ZaNTAySjA4NmxJSjN6dTBQTmwwb3VPOTN3LWtUMm9yOXhBbzZQbkllZ3A3MVV4U1Z6Z3U1MTVhdHlWUng2OFRTenFzVGtYc05sT21US3VfOUNqUEhHenpiWnkwa19HNUF3Zl9nT0dvbUxmZw?oc=5",
+      "source": "The Hacker News",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "title": "GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry - Microsoft Azure",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQek1RT0dkUTlsQy1OajhhSngzWFRZdDNRM2x3dGxJVEcwUnFMdGVDUUxkb0oyemVUMmZGWkdiakhQMTFRdjF3LWVaVmw2Z0ZIMnBldWVpSU9vaVE1anVtMWswdXFwVXVFd25QZWpwVkpKSHRiQmo4Q3p4c0ZCZ3hNeHBfUE05QWl4S19OS0paZjd4dF9Kb1FfSHRPbzdoSFJBRDBNdzdSMWt1RkpNNWJJNEJKZFZJdFZLUW5MdE5TeEZBV2UxWHhKVGY4S2tWNWR2VDBYZGc0cXBHSXA0RTVOQlRtU3VEOWVpS2RvWm5pLXpGeFlGdFBsQ2ltNi00Zw?oc=5",
+      "source": "Microsoft Azure",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T10:55:35+00:00",
+      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOXI3SzNoanBqdXBSem5vR0Rtb0ZJaHdyOWtIcmZxNmFCV21mWVNEUTFnaFItejBQX1hjOHhVTnFlbWlfODNKWW9Zd29DcUJGd0xWWTZGZS01VkN1N0hCalhUWi1memRsZVlQYVdiUFpCZThENmdweDFBYWZMSjkxTWNGZ0xFenNzd3Z30gGQAUFVX3lxTE9ZNFpqc0d0UVI1YmtpZ3c0V0k0TFQxVGpYNE4yQy1MRDE2YVI2OGF6YWFHeWtKeXp1U3hRaVdZM19LMDEzcE5QdWVLS2RQLWRQRnU1a056Z2xxYkN2Q1U0bmZ4SG9UX2lSX28zMzRaYlFzNjZteUdRNjJxY09KdUNDb0FLY01aZFdNVllBejd0eg?oc=5",
+      "source": "CNBC",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "title": "Accelerating the transition to stronger cryptography - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa2dmeTlzOGcyLTJDakkzWlhOVnVZYkRUd1dTQnFySDd4TjNBaDU0eTlEczNVRWJINV9Idlh4X0pIQndXbUhmcTF2eUd6aHlOWi14LTBsUVZnOXpFdmVta0NkVDRzU2ltcTFHNFhGYmRWa24zTzJFZnlVWkxnYndSdDFnQTQ4SUl0Zl8xX19xMVJadE5JR182YS1uS2oyUlUzdzZSRVFvNkJKNHdFMW9Z?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T08:00:00+00:00",
+      "title": "Announcing the Microsoft Store Awards 2026 winners - Windows Blog",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMkRhYWJEWnJyTV9yNzFZV3N0UFVkOENRYlIzcDNzdkhZZnAyc3g4QmtCVUxmZzNrTWxndVJvT1d6VkVaU004RnNpMVlwQ1hSTW56OVUzTFRRdENIUTJuN3prVWJkRVprNjI3QkRBY3FsUUxwV2oxeEZfWWhCSnBCcXVDal9nSlNxazIxWHNFM3VudzdVSFV1Ung3a1E0N0dqUnRMYTg0cmg?oc=5",
+      "source": "Windows Blog",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T08:00:00+00:00",
+      "title": "Edge makes the most of your memory with improved sleeping tabs - Windows Blog",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR21jT3NIak1GUzE1cnJucTd3NWZKT1NLVFZhZ1RDOXktS2d1Zm9YY0pMczBoc3kySGdXQ0ZKV3hFU0RjWThjZTEtdHRSZDRZV2Fub1RzZmRyR1hQRlRud1phLUs3NHFJeW80X1FkYTFMcnVDVmhvRXRQYThreTE1Z0J0Wms5OUJHckEtY0k3OFNjT09CV3V3R2QwWUlNanYyWldud2VKamJuMzBjaDJF?oc=5",
+      "source": "Windows Blog",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV3ZNRFNWOXREdWVQUFl5U2IxRU1jMmZCVENyTnhzN1Baa0lxWk5zc2RYUkU1akh6VkZzcVpfX1BOMG4zbkFGWTd4SkFKUkFTdDA3V2w2NTBGZm10N0hMWHViaGdtSlJGT0l3WEZSc01BLXRrampEb2s5eGwyUDFGd0pWT3UzMEZ6dHcySzJHZjFpQnZwYWZBMjdpYlpJN2l1SmVOc2ZtZmFMendEZ053U1RWMVRteU9PYzhzX2p0enNmLXdHUGNCMTZjajV2elhoRVowcw?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX0xBSVMtN2NfZzh1MWNnTTVlUkxNLW0tb1c4SXYycWt2YVR0NFk4bzRGSWo1MkRfc3JMSEpnOExaVGNQUmJjUXhNUXRwUlB6bTAxX1lBTHFMd3Z4SFVhemV3YWRpN1d4R041MjNPQVVGQ1c4ZGdhcmlTNXNUMVpoUmxMNmpnanA5ZmtyY2tVeUMtVTFhbXZXNy1BQ25LeE5pRkdodTlOUThiM1pPazQxZVVsdi1sREluY3RKalFBTV9pTmp4eDAtUl9TNnhsc3lxTXc?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOXd0cHN2MGFjTlZ6MHEwLTR3V3BadENVdGF5TmFGMGtKSmx5c1R5Ymc3TUhNaEcwcHc2Y1ZiZndDQlRNRnRaWEh4YzRaSDZfWHFzcncyUkpOMENPQ2hVUUkxZ3hQZm5WRTJpYU5La0NqMjI4c3JwRlJLZVRhV0U4ajNEMFkzQ1dfT1dHbVl5eHB0bHFSRkVWbmJyRmU4TjAyU01UZmRTZGRYd0FndVNrWFl3SGpRamt4Qy1BZnRoRXN0LU54M3NUaURKRXNoZzNhU3pQTngtek1WMENwcXVz?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "title": "AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51VXVIVUdEVWw1SWtrRV90aXdqNEE1bGExanBwbDE5R1BPSDlTa3ZaVHg3UmRtb25HNG1NUmNyRnZpTnA3aWJENHhPMnlSdFJBSzFpR0tHWm9Xb0pDNGkzU2pJTU9ONFBwbjcyeFdfeVBtdw?oc=5",
+      "source": "The Official Microsoft Blog",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "title": "Post-quantum certificate changes coming to Microsoft Edge - Windows Blog",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYmV5bEF5LWNHb2hMOG9hQlpyWHc0LUtyc3dWdG85U2t5aWx5YXlDV1NXT1hTay1NMVJVT3NabjBEYVNBOEFNaWtHLVFsUDk1ZlhuLTZ2VzIwQ1cxYUFFRVVFc3M5aTliN0QtNWFlYjF6NnZCOVdSZDhjTXBtX3VCOHBoaWt5STYtbWtjMjlLdnZJWGMzMU1JX1dsTFZuaE9qeGtydTQ5Umk?oc=5",
+      "source": "Windows Blog",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "title": "Threat actors use AI-assisted framework to target Linux systems - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcEFqZjVOMEI3QXNYM2ZWTTFBMzZBZk8xdkxKTEJnRk10cXU5M2pDZHBRak13eTkwbmNMQkItT1IwY1Y3YXNKM19BNi1OT0dKdE9lUXloM0hJUzc2bU5MblFmY1hkQURGZ19Kam1oak11WmFHNXVZMDJsYnBmaHpIazlQb3ZLVXd6c3ZSblFzSWtLM3lTYVc0dllCemhVT253aGNNLVM4all0OUM3Z1ZoYXUzSXlOcEQwdnFUc1EyeUpsN19nbjUzdzlsX0pKZw?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-25",
+      "publishedAt": "2026-11-25T08:00:00+00:00",
+      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVzh4enZzVDh3MXNzbnkzNUxyYWZTUkItNmtxbS0xQlNqNERIYVNvYlU5U2ViSmgza2JIbXJDclBWamczdDVNNnBuc25NMWVhQUNNMUFYbFhNTTFiVy1DcTl4X2M0dnJvbE8xajQ5bld5VjF2UTRqcDZxQUFyWEcyZW9TQmhsSi1naDBlU3doX2l6dEpuSGV1Q0lFSEVucEY2RFlHdVhKcnZsd0NPaWo0S1pBeW5NQk56bFFxWHVGbFU3ZlQ5QWoyLUZjT2I?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-17",
+      "publishedAt": "2026-11-17T08:00:00+00:00",
+      "title": "Ignite 2026: Building the frontier ecosystem - The Official Microsoft Blog",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSVk2R2lNQ2FjWGJTSlNiT0NFaTVVY180di1KUDRJeWozZUI2QWhJRExVTDBsQUVEYWpXZlZ6S3ZaWk8xWEZCNG54aGcydWFoTEhJNGJrRjNtZDIyVDdDZjNkMUZUWm91VlVVT0UwcUNDdTJWQ2F2QVRCWjZuQV9rZmxTeWJtdkk3TDVsYU96c2Q3UQ?oc=5",
+      "source": "The Official Microsoft Blog",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-17",
+      "publishedAt": "2026-11-17T08:00:00+00:00",
+      "title": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQm5ka2JwWW41TURfckR5a2x4U0tSLTdudWZpb1lxc0ZqSk54UWFKckFVMUlXSUJGcE5HYlJyV0s1NFlNSktiOXZlTWJsbVZSNDVmYks2Y3QxUm5vOGstUHlpZDcyMXlVbzBsTHZMMzI2MUFtUWhuT1ZXZ2llV0t3djBGeXpPX1ctNFBxLTlYNTZpWUFpb01KcTRGbUlXM0pPMklic1BGM2RLT2oxdlUxc0F6WWIxWkhQbUFsLWFLLXVNNXJDQzZSbVJ6SXROaW9HTFVFMk4wQTRMUQ?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-17",
+      "publishedAt": "2026-11-17T08:00:00+00:00",
+      "title": "Security for the agentic era, powered by Microsoft Perception - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV2NrLWpyY2FFNDdmSjRCWklNQ2FhcWZ4czZSeXdsaFB5YVBybVJRUjRZWHUwUjhQZEdOSUVBM1R5SXgwUEU0YTFwUnVfUnc2REVTODUyTDdEaS1ZVEFQdVc2SlV0T015a1AzMC11ZTF2UGFsMXp1U21fczk3T3daWnA2QURla1lwX290Vkd3dEU2MXhNdzNmS252TEkyYkdnbGNiVE1mOUZvOU92QXNfTDkxM3RTX0Iyb1E?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-16",
+      "publishedAt": "2026-11-16T23:19:03+00:00",
+      "title": "Microsoft Ignite 2026 | Explore More - Microsoft Source",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wSWtxNmQxNDB1V1lMSUdubGdyM1ZyTjlVYzMzRFNTeEs3RVM0WkZlT1luUVNSSFlQeE0yc3pGNUhCT3l3eXFjc2Zfbk9uNzlYbGpjOFlBTldSUQ?oc=5",
+      "source": "Microsoft Source",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-06",
+      "publishedAt": "2026-11-06T08:00:00+00:00",
+      "title": "ARTEX abuse expands as cybercriminals target financial sector - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHdvajI2Y3h5N1VFVWh1SHhYNXVELWxPTndDbjBoZzFWaFJzSlRyWUtnTEJtUF9nUWFZMTAzMnZVX25kUlQxOWFQQi14Ylk1RDE4XzNDdWtPUDVRaUFJYmtmdGU2RGhITkdBckhTWndsWHVNWTdTOURHOVEwSWJTV2xycDF4WkpCcUxHdzdIQ0NVdUllVEIyRENublNjMi1nTjdhTlhUU3RBWDNkRWZiNEZMZ21hS3ZScTVN?oc=5",
+      "source": "Microsoft",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-05",
+      "publishedAt": "2026-11-05T08:00:00+00:00",
+      "title": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3JXMmhWdWpKOXBXd3IzMFl3akZud1NzUjU4dzZqYVlKaWEtalNWYWdaU3ZpSTh5V09GZGtGQ1FoZXlaQzJCS1d2LTVwUGQzX2hocDNxdElTUTFFUWpFeHRUTUFubjl4M3ZwYWNiUldvZ3RpeHdxNk5jT1d2UGh3MFNyTjRlTGRqa2JvXzc2SThsNkNyYmdkaXpzRGtVc2oyeFVUU2xEalRTMWFheDh1bzBkbWNFcGdxeVQwVGp1c3RlRWhl?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-05",
+      "publishedAt": "2026-11-05T08:00:00+00:00",
+      "title": "Threat actors use agentic AI tooling to find and abuse exposed secrets - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN0N4VkVTajFxbXRpcGRTWWxJNi16TVlheExSbHc3NHdMYkhFLXlZeEdCTGxaaV9MNkp3Wm9nLU0waTA1MUVNQ1piRDZ2ZzQ2X1MzRi12N0Jfal9xM2ZPaTZNU1pReXhRempzZ3BJZ0F2X3c1bDZVRmo3QW9hQTZLQkFsOGR0S0Y5a0RyLXhpSEt5bEVSMi1ma0RITDM0UUdoR0RfcXRFS3Q1ajlUTDdBT3hzYzNBZm1lS0NfRmtWNW5ickp4QjRz?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-10-21",
+      "publishedAt": "2026-10-21T07:00:00+00:00",
+      "title": "AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa3J3OXpucXRXM28xZy1CakJNcjh6X0ZWSU1pOHo3cjMwQVpDMkhqUlQyOGQ4b2dDSENEWllIOTNBT2V6RWlnM1M3OUVyRGNXd3pIOFdlaGlFNTJ5a1pWX3pUWnVLNFRsOHdZNzl3WHV3Y1F4aW8wWGthREhGNDlOVHBBOU45NXdjNkcxOFRtOXFlVzFkN1JwSVBlYTZFc1ZBN2NXN0VjREs0YzRaUW5Pek9PMC1xMlIyZWtma0x2TEhSbWpx?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-10-20",
+      "publishedAt": "2026-10-20T07:00:00+00:00",
+      "title": "Advancing digital sovereignty with greater control and choice - The Official Microsoft Blog",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdzNuNC1KN05TUXlYZi0tanp3OV9Rb3U2YTJZRFFMdFJ0bGl6aUNNZE5fSy1LbWVFVHNScHEtc2d4RG8wU3hPbmVuUmdMMnVPWURnc3kzNTQyQXpnM09TSHZUZmttcG5KLVB2TWdSTlplYUU2QWNxWVROWkRVZkozeXlBZmZ3S0RJMV93QmhqdVlJbFhBdGFFeWx3UGVTYVJsYXlxV1BPYzdDdw?oc=5",
+      "source": "The Official Microsoft Blog",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-10-19",
+      "publishedAt": "2026-10-19T07:00:00+00:00",
+      "title": "Agents are your newest insiders. Security must move at their speed. - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcUVyVTd6a1dGNDJvSnRPTFBvdUFTNTlOUEtETUxTNDhPTGdla3E5VW1iXy1kSGhqREhxMjd3MmRHM2lxcXM0NTE1U0pGVEpJRnVmYlhsNFZHdEc3N3JGWGFGR3d0dDRNOU1pb0dnMk9JQlJxdUpBQ1ZGcVB3SkdyU0lMbTllR2dLSXpSX05pdGh6b0x4NkdmNDduQ2tLeVRGRExmUmNFdWpkQVY4WUFkZGtKaHJQOEYydGU2THNIM2M?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-10-12",
+      "publishedAt": "2026-10-12T07:00:00+00:00",
+      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments - The Official Microsoft Blog",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQWtCRTJBSThLQjBSa09qbEhKc2d2N0xyMDdJYXFXZWg4UGFRcUExcVBBd292eFl2WGwzVXBCVzg2WWtnOFM5eE1ma2gzTGNSMms5SFFpdTZOVjR4TEZEcmlpZmNYbEdUZmxya1FremFRNmVNTTdzYUlRdzZEYmFBV3VwVWNEUmFDMG9NMjNRX25BRW9Gbktyb0RGNWE2a0kxLTV0VEZ1YXozZDRuNm91YkpB?oc=5",
+      "source": "The Official Microsoft Blog",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-10-01",
+      "publishedAt": "2026-10-01T19:53:28+00:00",
+      "title": "2026 Digital Defense Report | Security Insider - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeWlwOF9telRFc2xNV1hRaFUtaTBMSFJucVZFdFh3NmYwWXk2NDdvOVZkbk1MZHEyZUhPMGg4czczWVAxdThWVVFtTDFYbk41TlFPS29iZDZvLWlzTkRFYmh4NGVUYWVGa190MlVHQjl3ZFdZaE5NcXJaX2Jxem9jQzJCeF9GTk1uM0cyYkE5b3JiLUx0SUtDRW83OXNNV1FXcjk2Vg?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-09-25",
+      "publishedAt": "2026-09-25T07:00:00+00:00",
+      "title": "Introducing the new Copilot with Home, Code and Autopilot - The Official Microsoft Blog",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnBldHlfWlM4TjV6Y2NWTlNMUjFzQ0ZUa2M5MTkwX2pkaHNhbXc0TDJJbUs4bmxHZ3RSXzQ3SlFXd3VuemZFaWJFekFneHRNUDBNb2ZyTmgxVWFqR1BySzZRelo1ZjdTWXhuYjlGc1dOQm9JNTJMWHNlSHY0Z2FxS3hhMnp1OGVqWFdMTGlFYXZoZV9mc29ySDhGdUlZOW1RM3Rv?oc=5",
+      "source": "The Official Microsoft Blog",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-09-25",
+      "publishedAt": "2026-09-25T07:00:00+00:00",
+      "title": "Storm-3168: Agentic-driven cloud attacks using compromised service principals - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM092d3lCWFRTMmMxZ09DODM4Z3hxWUNzSV93OVFoYUU3T2tYTUxudnMyc2MzR1R0QU1QSEI2ZzJQRjNfaUNVOUVRUU9LLTNSalE4SkEyM0FWcHN0MDlJb2dwcU8zNUhtbDYySjJLU3VYaVBvb1lLQUI2T2huNTduTkRiQjRYcWJ4WG9HNGpZSFNrbW5iSDVLSVdwUXpmRUdQTWt4RHVfUm5RQ1NJaDBKYWZjMDdNY0RGREpSeWZUeVlsVmd0eVJXZS1PM2xqWkU?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-09-22",
+      "publishedAt": "2026-09-22T07:00:00+00:00",
+      "title": "Disrupting EvilTokens: The AI Chatbot Built for Cybercrime - Microsoft On the Issues - The Official Microsoft Blog",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcEJpVWZMTWd2UW5sekhBbnFvVmxhMTM3RjVMUG5wMHVZMmIxNjhKMENmd3A2Zl9xRzVtbjQ4WkUtSlRWLTIycm5yXzloZnBadi15V3U1WUt4M1JmLVBydzk0Z0hCOU5pR0xIM0w0d3kzNUlzMm1LUlNXUnhJUlNDbS1oWDVrZWlRWXU4eTdKNUVPTTJkWFM1bUdkdmFjZmllTVROMUJSdUhzN0pRM3BHQg?oc=5",
+      "source": "The Official Microsoft Blog",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-09-21",
+      "publishedAt": "2026-09-21T17:59:14+00:00",
+      "title": "Global AI Diffusion Report - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWnFRRlNfWktEZnA1c3FLQnY1dVFGOWxGZWJrSjlxU1FvT3BUOU52M2tpTEtSbnFsTlNjZFhJS0xwTEc0SHRfWE5pWFA3YzdIUXlLYjVSUDU4WVFyaFNSVUlrbnFqT21DSS1iM1VHVHhuUjAtZjBqanlZTEhkelRlTm9DYkJqLWVJOWtzNTlRVXhRdElvdHY1VFhmTmNvMkRKR2gwa21CblV1Z0gyMWVZZ1I0c0xiSEZhVFhzWQ?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-09-09",
+      "publishedAt": "2026-09-09T07:00:00+00:00",
+      "title": "AFT, UFT and Microsoft announce ‘National AI Safety & Privacy Standard’ for schools to protect students, families and educators - Microsoft Source",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRmNKZTltcDZfN0FiMkRwTlBoOHFreWxRQk5zcTROb0JUeURrb0VILUNQSnZXV3JadXZuYU5NQ0NCQXRRcE1Wa29rM1lub2EtUl80bl9aLXJhQjJkY2tOcWJLUFJMR1VSYlNibXpmN0JJQmoySkV1blFqcUFza3o4cDZsak41eTVlV0JuMWV0Sm9KczNUaGk3NEVDd0FLVEYzcUhHZUtiaG9MVWZ1R19rZkh5ZDZtX0MxUTh1eldsQzVzNHhJZkliN19wYmVtM3AtV212WHY2REJOU0FWc1pqZ0NUMU1sRkRNUFdpU1lkLXE0dzRtRmdSLXNadw?oc=5",
+      "source": "Microsoft Source",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-09-09",
+      "publishedAt": "2026-09-09T07:00:00+00:00",
+      "title": "Passkey-themed social engineering leads to identity and cloud compromise - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQVg1NW0yU2FqNEoyYkgwMld2Qmc5cVJzRjFZSWw1d0lySXhMMmVHU1d6MzFZNEVnS0tjWXh3cWZFc3dWMnFoNFR3bllzZDlwT2RlMkVqc3lFNXBibjc0U19rZ0wtOVZ1OW9CbTRuYnZVcGN1MFlfTkZvbVIxdDJkVDB5WWx1WGdBUVkxeGE2clJZd0s5bWk4OUFWOVU1ajY4ck9QblhXazhHb3d1WTBhUVAtakREX1BPWW1ySFRybjk?oc=5",
+      "source": "Microsoft",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-07-21",
+      "publishedAt": "2026-07-21T07:00:00+00:00",
+      "title": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control - Microsoft Source",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYXY2QVMzcXpqZGY5T3NmRl9BX3FQdWkybktodjNVQWxxTTFFSjhfcHFWdUVNRVlRUkNlWFNFT1hUa2pIQks0ek9DNGp5WFJ3VXROeVZDS1BMU3JGd0JNc3U3LTBJcUNIRHBELUM1UFBGcHdRWGNxdkJJbnU2bk5ZUFlLODFaY2xNaDhrMDFxUy02S3dCWFhtb2VxazZVdERlN3lDX1l6ZjdfVkwtUXM2N0JaaWQ4cGRtbkNWRXVqUEJEdS1WbVRBalZVeWZLLUVMZms2am5mdDBDYnJoNThMUTZwbWUyUUdMRUhMM0tPNUIzN3pXc2s2eTNZWWtjeDA?oc=5",
+      "source": "Microsoft Source",
+      "pos": 4,
+      "neg": 0
+    }
+  ],
+  "byDay": [
+    {
+      "date": "2026-07-21",
+      "count": 1,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-09-09",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-09-21",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-09-22",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-09-25",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-10-01",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-10-12",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-10-19",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-10-20",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-10-21",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-05",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-06",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-16",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-17",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-25",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "count": 7,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "count": 6,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "count": 8,
+      "pos": 2,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-24",
+      "count": 10,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "count": 6,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "count": 14,
+      "pos": 2,
+      "neg": 0
+    }
+  ],
+  "byHour": [
+    {
+      "datetime": "2026-07-21T07:00:00+00:00",
+      "count": 1,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-09-09T07:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-09-21T17:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-09-22T07:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-09-25T07:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-10-01T19:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-10-12T07:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-10-19T07:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-10-20T07:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-10-21T07:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-05T08:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-06T08:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-16T23:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-17T08:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-25T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-01T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-04T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-08T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-11T08:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-14T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-16T08:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-21T10:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-21T14:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-21T15:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-21T16:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-21T20:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-21T21:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-22T02:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-22T11:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-22T16:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-22T17:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-22T19:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T02:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T03:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T10:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-23T18:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T20:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T22:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T06:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T09:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T10:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T13:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T15:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T16:00:00+00:00",
+      "count": 2,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T21:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T03:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T09:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T14:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T17:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T19:00:00+00:00",
+      "count": 2,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T05:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T10:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T11:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T12:00:00+00:00",
+      "count": 2,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T13:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T14:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T15:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T16:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    }
+  ]
+}

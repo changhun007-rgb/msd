@@ -1,0 +1,1165 @@
+{
+  "ticker": "086520.KQ",
+  "query": "에코프로 OR Ecopro OR 086520",
+  "lang": "ko",
+  "geo": "KR",
+  "fetchedAt": "2026-12-26T17:59:29.831846+00:00",
+  "items": [
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T06:05:00+00:00",
+      "title": "에코프로비엠, 포항 4732억원 투자계획 유지…시황 관리 속도 조절 - 경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yd2JZY0g3NlQ5MS01dlNmOFNfTl9Vck1qS2tmM0ZHSDM1aFVzenllS1hLM29TZ2stdFVQTFlEMFZSeVZXMDJBRHA1QVUxb2ZOQi1BZ0dvSXFrdw?oc=5",
+      "source": "경북매일",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T04:34:38+00:00",
+      "title": "[단독]에코프로비엠, 헝가리 제재 이력 빼고 8861억 유증…투자설명서엔 '해당사항 없음' - 더트래커",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4TVNwNjE2UXJwdjM4cmdEbzBfTU92ZVNOZUlMc2pNcXlISjlTZmhDUDBsUlBfREotTnU5ZnB1WkFrbi0tWkhYQTBNckNaNy1IcDQwUmY5ZTI?oc=5",
+      "source": "더트래커",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T01:07:00+00:00",
+      "title": "1조 확보 6개월 만에 빚더미, 에코프로 신용도 BBB+ 추락 - 리드경제",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2bTFPX0w3SXVqemJXN29ZWTg1RkVpREc4anRPb29xaTdsWkZrRzlyZDBaT1R1dnRObWpON1VBcGdHalVjMGpfblZ0SGt4Q20zdUhxOGlmSDBIX0dsNFJJd0F4T1lyYXBjbDBEcFU2clk?oc=5",
+      "source": "리드경제",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T00:09:19+00:00",
+      "title": "12월 4주차 에코프로비엠 주가 9만4300원 하락 마감 - 중앙이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WaVhjenBGTGFfMnRIaXU3WmstTGdDVFlMb2ROSjJuYzRUQzg0UWg5S3YwMkppODdueWUzTko5dGVERVc0cTlTUFNxWlNtZDA3M1UwOEZVU05jMmI0a1pnVTB3RHhQN0xBTVZ1azVDTEZOUQ?oc=5",
+      "source": "중앙이코노미뉴스",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T23:12:36+00:00",
+      "title": "12월 4주차 에코프로 주가 6만8100원 마감 하락세 지속 - 중앙이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OeWpESnFSVm5JeVhuNlZaNEducy0yRTFKQjZHYlNPS3pVaVphY2x6SHY5Qmh5N3pyX0hjQTRlQUJUSFlSZDdrYWZpMzR2S1dsTlQwd25DQl8zUC1PWGhIWHdHV0Z1S0FNYUNPeFRqY2paZw?oc=5",
+      "source": "중앙이코노미뉴스",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T23:55:21+00:00",
+      "title": "에코프로비엠, SK온·포드와 캐나다 퀘벡에 양극재 공장 설립 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWdnpMZWtPTGFQaUhrbHlpV2gzVTJ6R2VfM21FRXdMS0pLZkpsUXZXVExkdHNhVk1xMGZwMEl0eDRfdklhOTlJeDBoVHI2MEhkTm9HeVo4eldOVmdNOUE?oc=5",
+      "source": "다나와 자동차",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T10:55:29+00:00",
+      "title": "LFP 공세·현금 압박 속 인니 제련 확대…에코프로의 원가 승부수 - 뉴스퀘스트",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ydWxxWWxYNGJJOHRvTmtLQXlKT2hkZEJYRmF2d1NSQmlPTWNWZDdmdDZKdlk3dVdwQkdPTTM4NUtNMmJhMG9YOE9kcExjdDFOS0lLaG03RFhuYy1KT1hVM0VaZE1CWE5ZQXNFOFh5dw?oc=5",
+      "source": "뉴스퀘스트",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T06:45:57+00:00",
+      "title": "니켈 투자 늘린 에코프로, 자회사 주식 활용해 자금 조달 - 네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR3hLQUpsR0VSamdSZWR2dS1JMlRwREdTelRldUlBY3dLTXhKSWI4WjNMVGNxenFpVVl3aG9ra2hrUFdTVy1LU0JGX3ZKOXRIY2puVGZkcmpFZ1Z1RThUYUtpUW9ENXFMQ2N3YnB3RllOSWdVcmhxUXhtR0pFUjU3ag?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T06:13:54+00:00",
+      "title": "에코프로, 모든 신평사 A급 지위 상실...무림페이퍼도 BBB-급으로 - 금융소비자뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QdFRSMWJEdUs4ZmF3aDBJZmJHRWNCV0Z6elFKdjJZYnk3Z0J6dkxEMDBkNnZyUlEwOVo5SnZyV0JCVWVvdEY1RzYxLW1scE1DaTYzbmMzMTJiWElhM2pCT19FQm9NY0Y2eHc?oc=5",
+      "source": "금융소비자뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T05:55:13+00:00",
+      "title": "에코프로비엠 약보합…3분기 ESS용 소재 매출 전분기보다 173% 늘어 - 잡포스트",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTS0l4aFo1S1FHZWFMYTRwSGdRcHdKRU1yTkxKMHlYTUFHeThwM2NmMUdBa3Z0RGJWYWlwMlcyNFpkUTRHOF9NMlV4NXRjSW5heUxhT0htYWJaZnVGUVJOWUpERW5oLVA4ZnRUbkV30gFyQVVfeXFMUHlwVFdraXVVWU04Q3BiVTJicWRPVDM2cldCaVBXNU9OREFlQzVEczdXZGxGOGtXeXZQcWZvYzZkcmR0TWxVenhvOUNkTUNfc1RqZkN0UjNOX2ZydE1wM2FKcnpxdDhQR1dEVVNpcl9XRXRn?oc=5",
+      "source": "잡포스트",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T04:24:01+00:00",
+      "title": "에코프로 신용등급 'A-'서 'BBB+'로 강등…계열사 지원 부담 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54Zm5hWTZJSUVfVXdGM1MxZ2dHYVdwSE02RS05dTloOXJyYTFEZ3Y4cF9pVXB1NGlsVXVvUG1KMHE5T0t3NWJwNjFNRkI3dkJaOGNlZWR5alNQMVNZY3loMWF5LTNuNVNlRXFZOWp1ZU0?oc=5",
+      "source": "연합인포맥스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T01:59:57+00:00",
+      "title": "248억 쏟았는데 광산 착공도 못해 … LG엔솔·에코프로 캐나다 리튬 투자에 ‘발목’ - 뉴데일리 경제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCRzN2eDJZeDFfLW9YbjZzMk9XV2FKOXRfZUdpdnpfQ3VBVThldkJYMUZPSzFob2l2cl83QXlGdHE3WXpGUy1wWks2WFZpZUN6Sk9kZXBmeUI2bU9yaHRWWWI4S2dzdWREbjdLMXNacGc2LU5TWUt6WktVb9IBgAFBVV95cUxONTR1dV9HQ1ROU1lfU1UxSm44UzZJNWlfZEo2MC1KQlZ0OWRaWk1Yc18wNU51WXNyakpGV3V0T2NnbHRONGMzUEFrcjJhc1UyMzZtYVF1RUJEendIY0cxdkh3Sng0Zk9valFsUmN6MWdlMUUzSjZpakswZ3FUY2NtcA?oc=5",
+      "source": "뉴데일리 경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T01:55:44+00:00",
+      "title": "에코프로에이치엔, 차세대 온실가스 저감 ‘허니컴 촉매’ 마이크론 출하… 본격 양산 돌입 - 기계신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzTmw2UURpOWpCY3FiT0RvMFFOOXBxMS1wV0FkT1l3Z2VscnFub0FVdDltWkQ4cXdLTkRZZXRTUUVuMjZQa1lhYVJJQVNBUGhPUVhITWo4Q1RrcW5XRHRmWjZTTm9UZTQ?oc=5",
+      "source": "기계신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T01:23:26+00:00",
+      "title": "에코프로 'BBB+' 강등의 나비효과…에코프로비엠 돈 마련도, 주가도 '가시밭길' - 논객닷컴",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xTXdYOEJmSjlKVnN4ZGJXNFdnZm52TDFTcnR0b2pqMnBqZ0ZGMUZzWkRRQlF0RVZXSV9TZkJSaTNDbm1UcDAxeUptWi1UQUVxQ0FZdGpRV1BBRktoLWRBem1ILXp0dE5C0gFrQVVfeXFMTzRuV3FSUGRZc0NKSzhtR1RBX0F6SDFUNHlCdGFJdWtBMlN5dl85cHZwcDFrQXkyWjRPM0ppNVNkWGVadHU3bkVTa3JpVDc4MkYyS1U1VGlNY3FIUDRvdU5VZFllQ2o4cDI4em8?oc=5",
+      "source": "논객닷컴",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T01:07:11+00:00",
+      "title": "에코프로, 1조 조달 효과 반년뿐…순차입 전환에 신용도 하락 - Daum",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8weFhMaGJKOHBzc3l6NTluanNPdG5MUWZONzlXYVEtSWFHbWI3VUhNOUVzUmdnRWpMeE1FeVBRX1NoX3d2ZVE?oc=5",
+      "source": "Daum",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T01:00:00+00:00",
+      "title": "[마켓] 에코프로비엠 포항 증설 또 연기…LFP도 경쟁사보다 늦다 - 자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93MmFrVlBrWXlLdVB1YUhPVDFfeWNqbV90TnNnSXpuWlNaWE9SR2xaYXdFT09YdjJlQWFCWjBBYVVRdTdfcHo4ZXpWRVR0NlA3ODdpcWQzc0lGT20xQTNuV2YzYW9VOUQ5?oc=5",
+      "source": "자본시장뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T14:28:50+00:00",
+      "title": "에코프로비엠, 4732억원 규모 시설투자 기간 2년 연장…2028년 말까지 - CBC뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0WlIzaWhJSmRjSHQ0bWdEb1lkRF9NbVNLNDBEWklSZ2F1Tnp1Y3I4UjFTdWtQamdST0lDYW1VSHltMzhBUi03VmFDdkZxUWdmRm5XODFRX3ExYjdDLVpyWXJzU25ZRml6?oc=5",
+      "source": "CBC뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T09:01:44+00:00",
+      "title": "나신평, 에코프로 신용등급 ‘BBB+’로 하향 - 중부매일",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4ZnZ0U2NSNklPX3BSMHcxMkhOM1o1UmxRbXAtUXFBdkZmYURaekp4cmR4WjBFX2RieXNIcjFGRDlvUldxeENrbGxqWF9OblBLS1JxdnZIa1FrTVRJMm05Zm04TnJ5bWZNcWfSAW5BVV95cUxNc0haTGxiLXhENnBmLWhlTkstdHl6NjE5WTdVX0dqblBHUkx0TXFwQkdsRHlnS0Z6TEwtaXJwZ3FOd01JQ3VuTHgxYUJxaXBna1FBdEdVcXZEcGd4SzdDWHpaZEtpYmFWSjgzUHZzdw?oc=5",
+      "source": "중부매일",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T07:59:38+00:00",
+      "title": "[시장추적] ESS·LFP 대세와 PFE규제 대응에 모두 한발씩 늦는 에코프로비엠....원인은? - https://www.moneystorm.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SZTJwN2QxZHhBWGlQbjF5NkEwTjRabkg4WnN0RkNwRnVLVmRmck5mMXJEOFRxaGhZRXFjcGVaZlBCVERSTHY5bVN6dGpqamFrLUsxNUx0MEUwLVVWMlpUSEc5bnlFLXV1SlE?oc=5",
+      "source": "https://www.moneystorm.kr/",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T07:40:06+00:00",
+      "title": "에코프로비엠, 양극재 공장 증설 또 2년 연기…왜 자꾸 미뤄지나 - Daum",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51SXNTVmI3YXhaY3BPS0Z3NHkyMTRSWkVaWDBEVVJ2cGRWVmFmbFNraDZ1WndtNkMwdEk3WnpadHpzUzVjamVWTU5Ddw?oc=5",
+      "source": "Daum",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T07:36:00+00:00",
+      "title": "나신평, 에코프로 신용등급 'A-'서 'BBB+'로 하향 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94VnVEcGpROEVLRkY4V0IzODB6UFExYzFQMVlwc0w1bkJoVlF6VE5RU0RvUDFNM0k3a181VGVvSS04U1N6MlRUejV0SU1FRmNUMlRqMU5HYWlBOVJw?oc=5",
+      "source": "뉴스핌",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T07:34:53+00:00",
+      "title": "경쟁사와 다른 길 걷는 에코프로비엠···내년 성장 전략 시험대 - 시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ncmZ3TXpMMnJQOC1oNWJCdjl1bVJ3cGFqRVhlNlhJZ3JQVC1rZWJSWkM2VHZDNVZyWlZyanFndWJfNmlFcXZrNGxLRFZBTWp6dWVLUm9Pcmp3c3IzSjZrRkh0a2JzVTB0WE1YWjNnc1F0QdIBdkFVX3lxTE1NdEZVUEhDVXA0Rk91UHozZElVN0wtYzZQTjFmcDk3SUV2MFdocklDck9kSGFGN1NaMDFQRGt4RXA2eFk2NHNybWR5Z1k2dEROVVJHdm5iUXAxSnF6RF81MG5Lb19CeGdFUEhIZzZLakhYVGRBbWc?oc=5",
+      "source": "시사저널e",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T07:23:41+00:00",
+      "title": "나신평, 에코프로 신용등급 'BBB+'로 강등…\"재무부담 지속\" - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XUlNETEQwYzRXNlVFN0tCeEZ6dVlyYURPMktYaTYxamRLajhycmQ1UnVaYWVZc2NIZHJUMnpBTXpUdGk2QVpWZlRQdDl2ZFpieHJZa0d0VmVQaXRKbm5ocdIBeEFVX3lxTE9XakROMjNhYlBYMXIxOW43T2hUUzM1RWxDM3RKLU02U05Ld1BvQVRCMzVTbHYtbklLdWNvallES1BGZld0R3J5Y0haamYzNXpkWUdBaDdXLTF0QmZoWUlmazdIRzMtQWRSUVVaRndnLWowVDZFVEdXeA?oc=5",
+      "source": "뉴시스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T07:04:53+00:00",
+      "title": "에코프로에이치엔, 마이크론에 허니컴 촉매 첫 공급 - 디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yLVgwcnozVXpGLWxic19wX1l0OFRyM19Bbk9xX2JSQlNnZVM4M3ltNkRudHIwcl9nQTlNNXo4U283RXlzenN3cTRaWHIyX2JwWFhzYkt4N3k1LVk3VlBtT3lqc1BNZw?oc=5",
+      "source": "디일렉",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T06:55:43+00:00",
+      "title": "에코프로비엠, 4732억 국내 증설 2년 연기…해외 핵심사업 투자 집중 - 아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UVnVvVXBSTEg0NUkzS1F6QVZKUXJvUzdpbnRVQndTOFFycE9EcW5tNHpzTUxkRU1pNklTMzAwQk1hM09UcGVQLUdQbF9BdmFvVVN3WnJzTlViOVdUWmJwdXdDQVJTUHdRTVBLb0pB?oc=5",
+      "source": "아시아투데이",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T06:49:00+00:00",
+      "title": "에코프로 신용등급 BBB+ 강등…자회사 뒷바라지에 1조원 소진 - 한국신용신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiQ1BCRGREVGRmQU9iUEI4N2hZVG5CNFFCUk91cnN3V3BzUExEb2tIclZsRk5fWWNEZW5LTUFBUTFHNm9OTUNfN1BRX3h5MHVFdjU5U2hKT3pyazZFU3NaQjdCaVFlRVZHcXpR?oc=5",
+      "source": "한국신용신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T06:35:00+00:00",
+      "title": "나이스신평, 에코프로 신용등급 A-서 BBB+로 하향…계열사 지원 부담 - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMUW5uNmxiRVhOR0Z5LUJsQ1hvU1FXdHU2aXJSMXItMU5QY2lyVDZWN25ncUV4d2UxNU01cDRnMFNZaS1PbFE2d0s3NnBQcGNKYm1pTw?oc=5",
+      "source": "이투데이",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T06:34:13+00:00",
+      "title": "에코프로 신용등급, 'BBB+'로 강등...\"계열사 지원에 현금 소진\" [fn마켓워치] - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WcE93d002V1B2VDM5Q1ROZE1TYTh3Mk1JUlR6WUNLcWdMY2RVLVVLYlFCSXl0TlZ1WVlEcEo4Nm9jSHBHNWMya1JXdllqYmNzek1RUUFhSkxjdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T06:15:42+00:00",
+      "title": "A등급마저 내준 에코프로…4개월 만에 현실화된 신용등급 하락 - 녹색경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52T0tGQmNVUjdGWk8wcUJnMWhnRnVaRVZDWmpHUlh0Nml0MG1kdjQ0SGsxS0I3TFZ1XzFWX0JSTXZ3RXVudzRsRUUxT1k4akdhbTFKYXZSWlNGV2luY0pJS05KaXlQZU91?oc=5",
+      "source": "녹색경제신문",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T06:12:02+00:00",
+      "title": "[마켓인]나신평, 에코프로 신용등급 'BBB+'로 하향…차입금 부담 확대 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGJGaUN6YjR6TGFVdmxGS3Z4eGNxdnRUcDlOUXpmdWNzYnlLQUItNGZ3Y2lyQjBhUW1HSEdDbjJ4NEVHZHE3TmsySllQREJxaF9jSVdGbE9OVjhfdVg4T3hVc3E3OEg2b2hLcTBqcGljT3dXOXhDQzM0dEJfOFRyTQ?oc=5",
+      "source": "이데일리",
+      "pos": 1,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T06:05:10+00:00",
+      "title": "나신평, 에코프로 장기신용등급 'BBB+' 하향 - 아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGaHU3UFpfRUxtLTNqaUtNdHhiaDl6ak1zY0VQSG51S1lJLXM0M2VRbVFwTkF0SGE1eGdScUJHWFJuQU1LbE5BbmNTZC1wNVhwbzg3clJUb2otS25mTEZhbA?oc=5",
+      "source": "아시아경제",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T05:54:17+00:00",
+      "title": "에코프로에이치엔, 마이크론에 허니컴 촉매 첫 출하…“양산 본격화” - 전기신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12YkRPZXNiRFFrOUx2bTBqMXJjRzlGZU9JVklHd19VRGJfTEwwLThLWm9lbTJJZE13V3JycG9PUTVER0xtUGhVaWpQMVVSMjlldkVJVHM2eklHUV9uMW9GNllRZkVhNnJpM1daedIBcEFVX3lxTE9XTVFVTVFiaHJtWmw3TkxJZl9GNllZcUZmS01JdEJOMlNibk5FS2VWYWFhNmRHVFlNWDNieTl4dGk0OHYzZlhXTjZxLURNUlpyWEdONTZ1UFJ4RjdvLUl4OGJNSFJjN0pwSy11Vnhva3U?oc=5",
+      "source": "전기신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:46:02+00:00",
+      "title": "에코프로에이치엔, 미국 마이크론에 온실가스 저감용 촉매 첫 공급 - 비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xdkM4d0tPNzFwbHJtSXNtcnFWbDdnZnVvdEVfSE9XdTFaZzA1WjB6V2tFTTFsRWtCZmp1aTFrc3dTNlhWdzd1ZnRQWGl1SEJWTjI2YUlLRHBTYnctRDBXdHVYOXF6N09Fa0hFTTRPbHF2eWc?oc=5",
+      "source": "비즈니스포스트",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T01:35:22+00:00",
+      "title": "에코프로에이치엔, '온실가스 처리효율 99%' 허니컴 촉매 첫 출하 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rRFN3bEV6QzRITTkycXBvMGM2MGNwaU1YRW9jOEI0N2ZNWTVJSzg5cW5lMzM1OHhCMzNEM2NoWDhFTHJqV05iN2N0TEt2b2thak1UeDZUYlZvd1lsbGtpdnF4QndwclRjeXdlNtIBckFVX3lxTE9IWGplb2dLVl9RT0lxRXd6YnpVWUNVbGNVaXFkdFp4cjNZc3BsY2xkTkY3QXZfTkJhWWFBQ1E0Zms3bW50dXhpMkt4cElsd1JiZUFWVGxQZTBjNlFXdURMQ3F5by05RlpyUzFza1Q2ZFV6UQ?oc=5",
+      "source": "머니투데이",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T01:29:02+00:00",
+      "title": "에코프로에이치엔, 마이크론에 허니컴 촉매 출하 개시 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KNGh6VTQ1d3RPcWdfMHBoeldDaE1uYkFGcmhMNzdCSVE3WklQd1FMcU5mRUNrem1HZUVzQ1N2bmZfRlpQZC1MbEJqcUFfeWRraU52TUZR?oc=5",
+      "source": "지디넷코리아",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T00:54:59+00:00",
+      "title": "에코프로HN, 마이크론에 온실가스 저감용 '허니컴' 촉매 첫 출하 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aYWYwVWh6MVV3Sk9jUWtCanNLNTJId01wWHRnT3BMaW5fb3BMZy1ubkhSUFQ1eThXckxKVFFRczhUa3BwSmZEWlhjR3ZGUnBIQTNIakFqRWNsWjDSAWBBVV95cUxPcWh6YXJ0Nm9ya0RMUmd5LXJOMENLYXc1ci01V2hXN01Kc2xVUUluYU1qbjdHOHotd0ZNc1VCbHhiZXNmUTZHSEcyQzMzT205ejZPUW1nVjBXZDBTY1ZJVXM?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T00:32:17+00:00",
+      "title": "에코프로에이치엔, 마이크론에 차세대 온실가스 저감 촉매 공급 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NZ2EteGdOTElydjhMSWttVWRaeFVOMkNoR3hyR3lKZHRVdmVUZE1kNFBSa0t6aUlhQVQzR3JtSjRPLTJEWWRoNHdTbW94dw?oc=5",
+      "source": "전자신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T00:30:14+00:00",
+      "title": "에코프로 주가 상승 중 - 아시아뉴스통신",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ORzV5LUpvVEM4OEQtRHJCbU1GSFMxZjc5dzVnOC1MTFRtNnNPNHEtMnRTSVlsSkstNk9wa0VTU1I2eS1mSlZNUGNpRmdpY29Cb0ZhR3pydzJzLTJMVlNsM1E0Q2ZaRkhvZ3EzQU51YVhZR0tX?oc=5",
+      "source": "아시아뉴스통신",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T10:00:34+00:00",
+      "title": "에코프로비엠, 포항 양극재 공장 증설 2년 더 연기 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLMC1qMmZWOFdOSkdZTGJxLU5YSVZkbUJ4blJqU1JPTG1ETkI1RkNSM0dRcEV6Sk1hcmZrZThfNy11OHUzcVNKMEsyZ1U0NjBVVmFzUGV3?oc=5",
+      "source": "지디넷코리아",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T00:02:21+00:00",
+      "title": "경북도, 에코프로와 손잡고 이차전지 투자에 속도 - 안동MBC",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VcE5ObTFoZlRXbUVSVDdRUkpldDk3cmZLZ1V4aE1OMlZLQ0prdllPanhGcGZyWmVqbkxHdHYxRU9FVlJ1Z2ZNWDdtVENOQWhMbEVWNHFhSmhZaHZsQWpwOG0xSWptbExHN29RNXF3NFhmdw?oc=5",
+      "source": "안동MBC",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T02:57:00+00:00",
+      "title": "에코프로, 이차전지 넘어 반도체로...성장축 넓힌다 - 경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5feHNiSXJEYXhteVg4YjVQcGtTNnl5bGg0SFJINUV1dXVHdGdFQnhaUFMxVVdUV2x0WXo1QWpkUjRaLWtUVFNYQmtqeXdHbHJZVzF4YndjTEFDZw?oc=5",
+      "source": "경북매일",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T02:51:00+00:00",
+      "title": "에코프로, 5대 핵심기술 사업화로 미래 시장 넓힌다 - 경북신문",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BZElZRUQ1ZTJEUXRoRGRCUWtacHB1OTdGa0pjUE5ITkpLUmlkNFZLOUFfZXl0bG5WaE9ZUHN1Y1BpbjdyZDNVMnE2WnBHZ0ttNFJKbml2WTE?oc=5",
+      "source": "경북신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T08:00:00+00:00",
+      "title": "에코프로, 차세대 양극재·전고체 등 5대 기술 사업화 추진 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8taC1rWlFnSndEb3ZtMjV5OXl1RkUzWTQ4eko4MFhYNlNGSWp1N3JiM0l3REQ2QVloQkxJbUZiR1BaUDA4RkR4R3A4LWtRdw?oc=5",
+      "source": "전자신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T08:00:00+00:00",
+      "title": "에코프로, 내년 사업화 5대 중점기술 선정 - 디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tUmpNdDZ3WEloeE5YYlotT3dieHBRV21kMmtSRlg5dkpOTGhZVVZDcGl3TlNOUDlXSm9KX1FYU1daZ1JSLUh1ajloQTVvRmo1OGhWek9WMjdNT3RvamttalN0N0FFdw?oc=5",
+      "source": "디일렉",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T08:00:00+00:00",
+      "title": "에코프로, 임직원 급여 1% 모아 성금 마련…1억4600만원 기탁 - 전기신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwbmhiTlF5RGFhWFFGYjF3QVNlN1AwVjZ3ZlYxN29VdXlnMDBlc3g5M1U1aXFfTXVTdFZKVkxzRVMzYTYyUm1kNHVWWGx5Vk5KSUFvNkJlNHlJRFk2QzhvaEYyZUFBa21WaDZXetIBcEFVX3lxTFBJQWlOZVlfTkdUM2lyaGtPVm91SXJpX3JsWXQtay04eTg5a0dxYWh6cm13Um81aHM0YWhPYlltZ0tnZHM2cVdIdURYanRXVnlPMHVVS0JVZV9wUUNUVG81S3BpamNoMy04QXZ4cW5HbXY?oc=5",
+      "source": "전기신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T07:48:00+00:00",
+      "title": "에코프로, 5대 중점기술 선정…내년 사업화 속도 - 경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyYWdYWlBKV2ZYRW5LdnhITkJGWjZUY0tCTl9Ibm04ZnR5MXBuc0ltV3BSVlFPcVJhajQtN2dpS2cwQkpuWmdGa1h1b0R1dk85d2dFZE8zTTM3Zw?oc=5",
+      "source": "경북매일",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T00:48:59+00:00",
+      "title": "에코프로 5대 중점기술 선정, 차세대 배터리·반도체 소재 사업화 속도 - 비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yT011YjJkVERNR0NMd3RXUTRZS0l4Ymg5OEtvbHhMeVp5R19SNlFqNjhuVnB5dWQxYzFZbmtjT19QNzZMSFkzUzd2T2x5Q3dBZlNBQlktYjl1dTJNOXh0ZW41R3ltaWMzSmI4YUY2WldlNWM?oc=5",
+      "source": "비즈니스포스트",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T08:00:00+00:00",
+      "title": "EU, 한국산 배터리 우대 제외 … 헝가리 선제 투자 에코프로비엠 ‘안도’, 포스코퓨처엠 ‘한숨’ - 뉴데일리 경제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10Vk9jM3VyR1BzQzZMTGxqSkhIWW1GeTlOZUljSFUzXzUzSnpDS0phb0FxZFo1RFVrbXhfNlNmb2xqUHJYZDZZdGRFZjc5ZmFrWWVsWmJSZWVtV1VfaDhOeC1BLUVUOVMwdGQ1SmFvSkVNSE5FQ0ZSZHhHQdIBgAFBVV95cUxPbVhjcWhEek0wbXdLcFBXck5mYkhWbFRzUFpmS0pDdDg0TzJvcUlrR1gtTng2NnZyeURuQlRMall3THZXSEhnbE9USlBDS2l6OHhiaFN5NldoLVltbm55dnJnNzlLcm5vYThaODVHOE9kNDNuU05qbVNIRmxpZTA0cQ?oc=5",
+      "source": "뉴데일리 경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "title": "[포항소식] 에코프로, 임직원 성금 사회복지공동모금회 기부 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WWUNSNFNqV25XVkVCV3BVeV9ndjVnTm1Wbnhsc2hqSlJEaTdMeFBLbm82UFV4cnRKX09PRWs0N0xSWmIyMXMtSzB2bmZ6RnZQbzY2eWdVM3hqVTDSAWBBVV95cUxNME5RMVV5cDhiTFh2SVVvNXhrYTVhVFV5QXdwUDhOMWVZOEJzZ2hmX2JaUHpOd0pqYlBHaWJhaVZiQ2ZZR2k1Y3J1R1Bha1BFRUlWMVpPVlJIV0ZfdndzaWY?oc=5",
+      "source": "연합뉴스",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "title": "[청주소식] 에코프로, 임직원 성금 8천100만원 공동모금회 기탁 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jeTBHSGI2Qm9OM2xjWDMxRVRSRTJFLUxYTmtyNkNHUlhMdHhJcFlCeEFsVk5HcFFDaXh5UUEzZ0xJRmdockc0ZnB4TC05MEpFUkRzYlh6Z1kwRnPSAWBBVV95cUxQVmw5Y3dvQ0lHM2paWFlWMVZFZGQ4Zlp2YmJGZjRuR0l5UWZjd2IxN0lZcHltTE9OT2dGX25zN1RKbE5CMUU4ZTdIRTM4N0dHUUprUnRKcDlKTWR0V3EzYUs?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
+      "title": "\"150억 흑자\" vs \"116억 적자\"…에코프로비엠 전망 엇갈린 이유 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NMlIzbmZCUXVMZUhuRjN0ajNTc0Vjc3BxNURmM1R3ZGVnQjJqYXF0OFgxZnJOak1KQ1NDbk8xc0VqWlNSMjRHdnFGdUE4ai1jQzc1Slg0dmh2dw?oc=5",
+      "source": "한국경제",
+      "pos": 1,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
+      "title": "에코프로, 제4회 '젊은 과학자상' 수상자 선정 - 디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBSGhkS0NWcEsxMWlHSGIwcmRYOXZNZjNQbkozWmo5TTVFc0tqWHhUNkVLcXBWajFmR3hJR3phSjdjWnBuX250UDgtNnF4THBzdDNvVjNaeU5oX2FQVVpFekZRcGRsQQ?oc=5",
+      "source": "디일렉",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
+      "title": "[게시판] 에코프로 제4회 젊은 과학자상에 조창신·고동연 교수 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VbTJiUTlCVXl1QThhYWRJallrVzF0YkY0Z2ZQd3NWa0FoNXFfSVlhdW5VaE4tUEpHcUlIN0l6c21RNUpPUlRDM2lNdUtPdm5fT2ZfZUdPVzVqME3SAWBBVV95cUxOUWc4NFJxbndWbDdFdjA2akFET01mRTlTS3NOTnUzQjBZck5ORUZmbVJ6clk3ODFMNWJjN0V5ZEttQUs3TUZiUWUtM0RSMWVRSmlOVnFXaTdLeG1XME1EN0Q?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "title": "에코프로비엠, 캐나다 양극재 공장 공사 중단 1년 반…에코프로 측 \"퀘벡 입지 유지\" - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDBKNEEwX1FtZWhqcDNUQjJUWlZuZjVhVXEwTGdSY05ZeVRrREE4WGd4N3BkWjNhR3N3WXNNeGdMMXlkMXZ5b1B2RDhtemh1Qkl4SnBlZXF6ekZORGNsTnozeHFHNTBwWWktMGhpaDFCLUtKeGNuMlNfczNGLVhwa1ZR?oc=5",
+      "source": "글로벌이코노믹",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "title": "에코프로비엠, 헝가리 공장 통합환경허가 변경 승인…NCA·NCM 투트랙 가동 - 더구루",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LcUhNUVpuSUQ0V1dxU0N6ZFNWZnV1dkFVMjVmZllqSDZHdTZIbGRzWUxEckZtbUY5d0I4T0ZsS01RenFNWEtleHJtOWdDNUExMy1nVklhMFlSWXZESlRIZkVTTQ?oc=5",
+      "source": "더구루",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T02:20:00+00:00",
+      "title": "[장중시황] 코스피 상승 전환해 5260선⋯에코프로비엠·에코프로 급등 - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83QlVHMlB2UFdUVjhNNDF5MVpLdFVxRVh3S09ycTBEQnNFanpyVTZXbmR2djlYTGRBWGFhelIteFZzMnNvX1dsWDlPRXhPMk9CV203dWp1SQ?oc=5",
+      "source": "브릿지경제",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "title": "에코프로비엠, 2028년 펀더멘털 풀 체인지…니켈 제련이 이익 절반-NH - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXZ5bEh4dWVxcTZmYVEzMER3blFTY2toVm5KMU5DRnBVakVjdk9tWFo2UXd3aUlqUHdRb1phVzFVLVpUWmR2VC1MeTFjeVFYako5SzlJQzJoY01hdG8wSUZ6cXhESTNVSXYyZWRGR0lGQUF5aU8zdkJPSzBvN090TA?oc=5",
+      "source": "이데일리",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "title": "에코프로비엠, 삼원계 양극재 수요 불확실성·지분 희석 반영…목표가↓-NH - 인포스탁데일리",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XNnh0aHRQRmVHT3BhU05NcEgtczB3QUg1OU5RUGtsWHMycC1Kd0VBYTFYZ3VuZi1MSEZRemZNLXpIWVV0VHpuNDJMOExfbkw4bVl4S0pYa3hNbE9UWlhnUWxUT1ppdTBZTWZHbmdDaGV2aU0yOFE?oc=5",
+      "source": "인포스탁데일리",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "title": "NH투자證 \"에코프로비엠, 유증 지분 희석…목표가 12만5000원↓\" - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rYkJteTlmMkZQczZIVHV3OFVrMFAxR1pURnNBRHk2OWpRWGdwSHhma3UzeDFuU1h0c2tneW91bmJHenlSWGszOXhIT3NNcW5RdGZiTw?oc=5",
+      "source": "이투데이",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T08:00:00+00:00",
+      "title": "에코프로비엠·현대로템…증권사 평가 최대폭 하락 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hZ0Z5Q1VkcmN4UGZtN3VTYXRHaC1UeFNnOEtxNDRudjJjdVJSMTVGUUp6MWR4UUV1SFowN3dyTWQtM1NKR01WWTZqRFJfVGZ0bGpWa2RsaXo0dw?oc=5",
+      "source": "한국경제",
+      "pos": 1,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "title": "에코프로 2세 이승환, 6222억 해외투자 전면에 나섰다…싱가포르에 투자법인 신설, 재무통 김상운과 ‘시너지’ - CEO스코어데일리",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vdUxySGhDOEx3dEZ2eFoxZ0Vzc3FheXBBVEhQbnFhUXVYajI1aDN3Mml0eE8xTXhyZUJhZ2tBelBWT0t4V0NkRDdmbE82R09uNXNDWFBTd1FfYkhIMkpOTXc2eFhjTmE3?oc=5",
+      "source": "CEO스코어데일리",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "title": "이동채 에코프로 창업주 \"어떤 환경서도 이익 내는 기업 돼야\" - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QUzI5V19ub0twcTUtLU1fVUdQZzBHcWFUYVV4RFQ5NlI5dGxVZTVPY3ZDRzFsd2s1Ync5SW9lT2kxcVZfcGVBbFo2LWhWX1pjdWdKTmVoLXlLQQ?oc=5",
+      "source": "한국경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "title": "에코프로, 2027년 경영 최우선 과제는 흑자 유지 - 디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Z1lkUE9ndklXelpsT0t2d0hLbTdrVGhtWEJ3UGZtZWlENml5aFZTNUdhTGw5aU5rMl9obWdId2ttUmJDUExsclZFYXpSZEJWNDB1SkhkQkd1b3hLb2J6cEhxUklfZw?oc=5",
+      "source": "디일렉",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "title": "에코프로, 내년 흑자 경영 최우선 과제...사업계획 보고서 개최 - 전기신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KM0hvc01kbWpYc1kxRTc2YmZ2andiSWlDbE1MWEhaYnhrbVFDRlBoemdMSzQxOGZGQTU4VGw5d1l3bGxIQWQ2WFNoelhZQTg1VW5RTHloN2otbURWZV9tOVRqNVQyaHB2eFFpSdIBcEFVX3lxTE9Md3VpaXpyTXNkNzI5WFF6MUljSUV2TlBuTEpLR0U4cXlIaGt5VTg3a2l2c2xaN2doMWdZbUVVNGtIU0Y1d1RKeUFVWVJ6Yk5OUFVlczR4amR4ekxTZkFoZnU5N1Yyc0gzZWNpSUtWcEg?oc=5",
+      "source": "전기신문",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "title": "미소정보기술·에코프로비엠, 배터리 AI 자율제조 기술 공개 - 헬로티",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RRWprUzBPblE3NERET3QtX3VOWlJrWGVfQ0hxcFpIREE2eDJyY01RUXh0eWhjZ29pem5mWnlCcldVUXV5QzcyQmQ5X1Q5TmhYX3lpZ0FDS0VBM2QzOG9v?oc=5",
+      "source": "헬로티",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "title": "에코프로 \"내년 최우선 과제는 흑자 유지…생산라인 효율화\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tZTlZVlFBVnRzWWZabGYzdVN6bWZBTWxFRkw0VllGWHFDNVJNNm9DUF8wbzNaTEkzS0trT3NpeHhzam5aWW5FaW42NnFweXZLdEtXbWc2Nko1MlHSAWBBVV95cUxPQlRNczlfTkJhdEhfT19HdmdQUkFoWGZkS09RMW13X0M2S1UtQzVDT1lDMGhMMUN3aEVNTzdZQXhYN00yd2JqRmJNeThFUm9aMnlDd2l5WEVjV2NLaHVoa3E?oc=5",
+      "source": "연합뉴스",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "title": "에코프로 \"업황 회복 기다리지 않는다\"…흑자 유지, 최우선 과제로 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZnprenBfLVk3NlRMTXJsenBmVG9ISHBsUU9YRTJpTF9RcUhhcmpLekhhdVFDRHdUMXhWMElTS2JEVkQ3TldjVzFmUFAtcFpUWTd4dFRnb25Ca0JRaUphS09fRkczdGtJZllsMzB1TFB5aU9ucFN6TmRoV1E2UU1FMQ?oc=5",
+      "source": "이데일리",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "title": "에코프로, 멈춘 캐나다 양극재 공장 활용 논의 추진 - 리드경제",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvalRvWHBHSV9BeElxYWhjYW5aaW5yY1NuQ1d5aEpnb0lYM2JYTmxaZ0llR3VXRnptNjVUcXE0bjZWb1cteDJXNXpKdG03elV6WlNSZHJ0cDJfd0tBZ0Nod1JyTEcwX2h0RzN2OEtuSzk?oc=5",
+      "source": "리드경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-25",
+      "publishedAt": "2026-11-25T08:00:00+00:00",
+      "title": "'4명 사상' 폭발 사고 에코프로비엠 전 대표 징역형 집행유예 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MTWlaOVo0dWlJSEJrUnpJM3lFc0lZRHk5YzNkNVlUTUJhN3psa2xmSTFkbXdFVlA2YlVvYXhXcVliZmhiQXJZNTlaWDBTcVJjckcyR2FVa0JoaDTSAWBBVV95cUxQZFg3TjNGUWF6b1gwSE1MQTV1TWRvZ0c0MmZMaXZLMzhSLVJkZFhiMkxzMzVldGMycmNQdXQwdEN3LUFhWVRzbVpWUFhMVkxlT0p1cmVQTE8tUHN0dmtlVUU?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-24",
+      "publishedAt": "2026-11-24T08:00:00+00:00",
+      "title": "에코프로비엠 \"종속회사 에코프로글로벌 주식 6천222억원에 추가취득\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeWdpSHhmclROVDczYzlZS0lzcGpQQVJXeTQ2NUNQRmFjZGRtNnRQUXpreTFlTVJXTklHVzhOWkUwNDhHYmhHV1lEbkpZcnV0Y3B3ZVVpc1VzdUHSAWBBVV95cUxOLVZvdWZkeUVOdGtVZWlIOHpTcHMzSFRkc0NtSjlpMU5KZko1VzhLWUN3dGhja1BqdHhZRDM4WWMwMjZqT3FZUzVFN25xUFViSGRkU0U5QUdrNWxnVEFqMnA?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-24",
+      "publishedAt": "2026-11-24T08:00:00+00:00",
+      "title": "에코프로비엠 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rbFozdGFpZHpTR3dXN2dFcWZOOE9CTW9uTXJ3ak82QkppeGI3azlIS0c1TVJGWUlMaHN0Qm51NEw1SVR2am1Kang4SG51dFdwcFE?oc=5",
+      "source": "매일경제 마켓",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-23",
+      "publishedAt": "2026-11-23T08:00:00+00:00",
+      "title": "주가 반토막에 풋옵션 부담… 에코프로비엠, 기존 FI와 CB 재발행 추진 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3RkM29YbE5idlNmaEc4eGVRbGdrQTVHS0RlY0NUN19mT1pCTFphdlh3UThCUFlPMlVMZHRuUEF6WEh4M1dZVlpCcGZvaU0wWDZBMmduSFVmRXBWYUxaenFBWlNMajJud1laQ1RNMzlpcngxVWNtTkhOWDdVelNCR3dtMklteVHSAZsBQVVfeXFMTUtqTzllYUxCX0I2X2pkVkJJYTFiN19qRWNvbjdISWxmZjNIUnlpQWNJQjhNclBOUks5dFNub3lLVWQ0STlscThDNHIyY3FVbkdxbWNzRkxuWGdtalZJTjE1bXhET0k2bEU4OFNNa1Vscjhzb2FldzNKNGsza2hpN0JlZV81X0NMT3dYWlBOOEVSeTJKRjRoZTRvaUU?oc=5",
+      "source": "Chosunbiz",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-10",
+      "publishedAt": "2026-11-10T08:00:00+00:00",
+      "title": "하나증권, 에코프로비엠 목표가↓…\"유럽 내 배터리 출하 감소\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sSzkxRHRKdmZTUjJFTHJkdWlPVjFLZE1BVlhrOUp2bXFxWXFMMFNaTzExd3NzcUh4dUFUWjFZUGF5WTcxNURNUlJGUHF4MzNrdzZVM2ZBbTd3WGvSAWBBVV95cUxPdktoNTBFUnltTVZlZUhVTlFSMjFiRko3dWJ5UXNYeWFsbHg4NkdGLTM0Sy04a1RHRHJ4YWZGNVhiTnQwVmQ4SnlRM1Z0YU5BUnBveUloRzktUVp6cXZKWWU?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-11-10",
+      "publishedAt": "2026-11-10T08:00:00+00:00",
+      "title": "에코프로비엠 \"종속회사 PT 주식 6천271억원에 추가취득\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zdUdLempFQnJ0OUlmR2Y1cDR6M3lsUXlKYWxBeTBlVGZWeTQzNGFXeVphcDN6NmY0MWR4ZGNwNEtoUW52ajFvaHI2Y2RNcElaUTIxenVIZWRPZDDSAWBBVV95cUxNMk5NM1J0RG1kRmFpNVVpcTZFa3ZJNXREVS12cHlZNkx6dXQ1dDNha1FNMGRFTzBxWDh1MUotU2MzUzYxbzB3ZWlKYjJHU1pIbFo3dFlwUGhTUWF3WkZfaTg?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-09",
+      "publishedAt": "2026-11-09T08:00:00+00:00",
+      "title": "[에코프로비엠] 에코프로비엠, 헝가리 공장 정상화와 신규 수주 임박...이제 남은 건 출하 회복 (2026년_3Q) - 네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbFoxNWRQc1M2RkxTWGZULXV2czFKTFJwa3g3R1V2cnJKNkJSMVgxaWRRMW5VaXJTWFN1Q1NLbFg0Z2xtRk16ZzJnN0prTEJGamNhaTY3ZXdDUE9lOTg1M1RxYmw2VnpfV2JlaGluSUQ0UU85dGtkN0N4c3hiSzRGNW14RUhKMnJQ?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-06",
+      "publishedAt": "2026-11-06T08:00:00+00:00",
+      "title": "에코프로, 3분기 매출 8107억원, 영업이익 112억원 기록 - 전기신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42QjJldC0xYnhFSDN0aWh6dXkzTHYxRmNCMFZ3VU9mR1Rkbmd1TGdDeFd5c0Fqay01ZlJ6d0djMW9JY1RSV3psdTNvNWpULUw5RldFcmJRampxMHFuUnJQWFhkTGhMUmVsNHgxMdIBcEFVX3lxTE5ock5PVUM2SGZRN2paWTJYQVRIYmk4ZlBjUzYtX2kxbmllaGtBeTFFQ2hvam1HdG8tMURFNHBqSUpjTXgyV1NsVm5WQVJSbWlRUU4tbHdRUFFaQkdSYWRLT0ZhOHFGajNKUmJQOS1zcUQ?oc=5",
+      "source": "전기신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-06",
+      "publishedAt": "2026-11-06T08:00:00+00:00",
+      "title": "IBK증권, 에코프로비엠 목표가↓…\"EV 물량 감소에 수익성 둔화\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRdTNVaVhld0RZUFNra1FFaERPZVJJSDlPV1BxRjQxNnVnWVBCc3FlT2NrWFVyUy1qYVRJVEFtZ0xNZThLd0V5dDRWT3ppX3kxMXFZcXRBcFZPM3PSAWBBVV95cUxOaEN3OGlVUEkyQ2RZcUp6a0FRdTZzbDVZRk5uZEhKRzlDcGhQYWdlUmVoMzlRbVFoNVY3RzdnaEFuZG1RbG4yaWZVSUVnLXZhLXJON1N4ZEpFT0hnT3FfZmo?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-11-05",
+      "publishedAt": "2026-11-05T08:00:00+00:00",
+      "title": "에코프로비엠, 3분기 영업익 120억원…작년보다 76% 감소(종합) - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zUE9naHZnbUF2dnh6cklxblA2cGZhd2Qyb0lyWUhabjlCQUlVbm1KOWlYUWlmVkdsclNOdC0xcWJNOUZ2RzJ2VGlSdGZSczlWZWVrUGZNa0owOVXSAWBBVV95cUxNeGI5amRwNzQ1eWRLRWlYNkgtODhUY0FIZWwyMTZyOXhtTDRyZHpXNlZtdTlTRjBXT0xVXzJiRjQzZDZFTk9GbFM2dGVQRVFiVUFtNTBfUFhDWHVTUF9RM3Y?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-11-05",
+      "publishedAt": "2026-11-05T08:00:00+00:00",
+      "title": "에코프로 3분기 영업익 93% 감소…\"북미서 수주 확대 계획\"(종합) - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VX3QtT19ndl9BYnFfbHpCN3Fxd1VEZmtWcWdySWdGd3RIdE1NTXZGNkhpZ09qRV8yZkFadU9jSk5yTmE0eHg4dGp5X080Yk5LS2FxNHJFUHNIZ1HSAWBBVV95cUxNY09INnQtZFUycmluODlCWkJTMkY1OWlGRVZWc2UyODlVV1RBMjVWQko3aGhrOFhRUlZYUngwSm55VTJ1TS05cFR0c0RFdkRkSmVmRUstV1duN0Nkci03SmM?oc=5",
+      "source": "연합뉴스",
+      "pos": 2,
+      "neg": 1
+    },
+    {
+      "date": "2026-10-19",
+      "publishedAt": "2026-10-19T07:00:00+00:00",
+      "title": "에코프로비엠, 유상증자 청약률 103.3%…내달 5일 신주 상장 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80SVZLOWJDNzRZU0VILWRHNGZtM1hxSGY3N2FWNjNSSUpRSlc2MUFxMEZPU1NLcEdLNVlhODBFdjJEbll3R0RwUG01T0ZmdC0yV0lSMmh4RGFNTG_SAWBBVV95cUxPeFpJLVJ1RXNuMEVEbzlvSkhSdWRyTWtRUDdOa3dxUjFnbmtnbTRoRkh0YjRkTElIUHRqc19WbDQ4aFlJeVhOZWhhNkg3NnVKLTY0WDJkV1R5Y1dDdVh4MXc?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 0
+    }
+  ],
+  "byDay": [
+    {
+      "date": "2026-10-19",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-05",
+      "count": 2,
+      "pos": 2,
+      "neg": 2
+    },
+    {
+      "date": "2026-11-06",
+      "count": 2,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-11-09",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-10",
+      "count": 2,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-11-23",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-24",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-25",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-30",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-03",
+      "count": 5,
+      "pos": 5,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "count": 1,
+      "pos": 1,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-07",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 2,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "count": 3,
+      "pos": 1,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-15",
+      "count": 2,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "count": 5,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "count": 1,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-20",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "count": 22,
+      "pos": 3,
+      "neg": 6
+    },
+    {
+      "date": "2026-12-24",
+      "count": 11,
+      "pos": 1,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-25",
+      "count": 1,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-26",
+      "count": 4,
+      "pos": 0,
+      "neg": 3
+    }
+  ],
+  "byHour": [
+    {
+      "datetime": "2026-10-19T07:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-05T08:00:00+00:00",
+      "count": 2,
+      "pos": 2,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-11-06T08:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-11-09T08:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-10T08:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-11-23T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-24T08:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-25T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-30T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-03T08:00:00+00:00",
+      "count": 5,
+      "pos": 5,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-04T08:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-06T08:00:00+00:00",
+      "count": 1,
+      "pos": 1,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-07T08:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-08T02:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-08T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-09T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-11T08:00:00+00:00",
+      "count": 3,
+      "pos": 1,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-15T08:00:00+00:00",
+      "count": 2,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-16T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T00:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T07:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T08:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T02:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T02:00:00+00:00",
+      "count": 1,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-20T00:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-22T10:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T00:00:00+00:00",
+      "count": 3,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T01:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T02:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T05:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T06:00:00+00:00",
+      "count": 7,
+      "pos": 1,
+      "neg": 4
+    },
+    {
+      "datetime": "2026-12-23T07:00:00+00:00",
+      "count": 6,
+      "pos": 1,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-23T09:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-23T14:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T01:00:00+00:00",
+      "count": 5,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-24T04:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T05:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T06:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T10:00:00+00:00",
+      "count": 1,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T23:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T23:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-26T00:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-26T01:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-26T04:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-26T06:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    }
+  ]
+}

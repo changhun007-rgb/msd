@@ -1,0 +1,1231 @@
+{
+  "ticker": "AAPL",
+  "query": "\"Apple stock\" OR AAPL OR \"애플 주식\"",
+  "lang": "en-US",
+  "geo": "US",
+  "fetchedAt": "2026-12-26T17:59:24.901243+00:00",
+  "items": [
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T13:09:59+00:00",
+      "title": "Apple (AAPL) Could Be 36% Above Fair Value After AI And iPhone Leasing News - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZjd4c3hldXIzQjNsTzVndzRjOFJuX2EwekFhZURuejZmVzloTHFGT1JkUmpwckVOMTVuWlJsWm42Y0lIanhyT3QtZXVJS2RCQnFXZG1GbDMyRW5OcFNiZldBNWFGUnZaU0lxc25rNlFaTDVBVkhoS0tia1QyWkVGNllfcmxKYjBERll6YU85YzJjV29lM0ZHVUwxdkd1TDFCdGFkb0l5alJPdEtWaXA2YldnQ19VZlhlcmZj0gHAAUFVX3lxTFBBd1FocjRiVnZnWlNyVFJFbGhDYi1laTRBZTRFc0RzSGlLWFlXQzQ4MVJNckJzX1hOM1VKSGtwVHFENVhPV0VvUF9CdU5SdDZqWFJUREFBUWlkb0RNeTRkdUlhaVpaM01VUXp0LU5jY1RRMGdheFRoTFZkekhZcjJLMnp1OVcyOEFGYWU0UnhnNFpqTmZ4RXZpTVA1bWpOUTA3ZzhMSzBOVG1wdGJaeTkzY0NEbk4xd2hjWTR0S1FNTg?oc=5",
+      "source": "Simply Wall St",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T12:38:53+00:00",
+      "title": "Apple Stock: 2027 Will Be a Product-Heavy Year - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSThXSlBKaENGdHNCek5xMlNESlJzTnZRVVQ1dFVDdU9scHkydHNlYmJBMzBOa1hFUFU5UlV6T0ZBZlF6cjBtNTRKc185OHZ6VkNCUjFmZEJvT1pCeE5Xd3hoM1hjNmZlS0RtMVctTTFRX3VlR0k0c0kzeHp6TllTZW04dw?oc=5",
+      "source": "Barron's",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T11:47:00+00:00",
+      "title": "Should You Sell Apple Stock Like Warren Buffett Did? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONWNMSWN2MnFPeXNGVEJsZmZXX190N0RYSktUWEl4ZFhscWs2V3RLdjZNSV8wUy1pWnlNeWZ2QmhnekR1Qzc3OU1za3R5cEpXYjNuTXZSbzZkbk41eGliSm5jQzlxSFViemk0Qm1sSDBBX1duNmFJRFFseElGaWtKRHoxT0w?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T08:30:00+00:00",
+      "title": "Y2K-Era Warning Looms Over Tech Concentration As Apple (NASDAQ: AAPL) Valuation Risk Towers Over Nvidia (NASDAQ: NVDA) - Foreign Policy Journal",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcmJMbVJSYnNQaEJyMFphUUZlQVJkN3ZiNjNoSk5wLW55aDVGTUhJNUV3NE1HZ2Jfc2k2dHZZdjR2QWFuQTduQVZEZ3p6a1FHdGw2NTEyRHR4WHhnZEtWRERSaGNUdXNUV00zSGtORnB5ZGlZYmJkRUNRSnYxNXlidTZPMlpUUVFlVnZWMExQYS1NbHFkcXlzV01EMWlMa2VncVVqRXdoZ3MyeGFaYVVKaEdxV21xLUEyOHU4WVFOV01zdll5LUxTQ1I3U3BiOUJHN21BUmlLSTE2UjlwYlo3enV6cWI3Rm9oMkYzaUJyTW14aXc?oc=5",
+      "source": "Foreign Policy Journal",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T04:39:42+00:00",
+      "title": "Elon Musk Urges Users to Treat Grok Bot as a 'Super Smart' Digital Employee - Apple (NASDAQ:AAPL), JPMorg - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdWt5cElGT2VJRll3Y2haMkxOaXBOS0VYbHVEX21yUU5yM3NtSHIxLWtZQlZvZ3RMSzhLcWJYa2tSY2Z1QllManM5RENFRTFMV1A0UzdOeEhTSWdhMlEwcjF2dk5DS3dBb1B2Um9IVmdiSmltSDhBZFVRdXAtTmVTZ1lqUklDZDYtc0hKelg5aFJkcUcwcFkzb2VBVWZ4S2VWTmNsMmF0b2Nnd3hpeVpEVGNveEFldGtiR2NwQU1sUGtUdVBaUkFmNjROTW5iM2ZVN01mazJSSHhBVFRUVHdXVm9CM3BPNmttRkpIOERJWmZJMGszY1VrYUUzVTV3MFV3QlpBQ0tOZw?oc=5",
+      "source": "Benzinga",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T21:48:00+00:00",
+      "title": "Billionaire George Soros' Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26% - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaEpyYU1fOHc4cFhIZFpYNmFUMTM1bEdBOGFIQkJja1RMYmVJWEc1TXF4RVkxR1FHWTBXaDZ1ZEp0RWxWekY1OUxrTzFVcUgxT1h3anBvOXo1TXlsRWM3NFByWTA3QUVTY00tMnRvOGZudGt4RXhzOG44TnFpbVhCUUVmc2djS1BSVFJxaUFFQXNrTVlybk1YbWt1QjAzMk44TVVtMXBYcWxlcHRNTGkzazhMQTRaa3E1N3plMFJNNUhuYjFMVktvbEM4UGZnV2hWbEtVQWdzODVqZVkxei1EX3gyNk5Dc19QVjhJSVl4blU?oc=5",
+      "source": "24/7 Wall St.",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T15:29:58+00:00",
+      "title": "How big is a normal day for Apple stock for NASDAQ:AAPL by chanceuponatrade - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTVmaFRBbWJkYUNOZ2tjdk9wOVhMcXNGN1hPbi1maWhOREpoQi11NEtNQVNOYnRqX0NreW5iN0hfdUMwQ1BHLUxXTmxPSTFFb3FZZmNqbWJlcTlMbndFVlFRSDI5MEVRci15QW1ZNHRQdWdubWlLcHJuNkNweFd2Z21FdUdDUk9mc3M5T2g5NHMtZw?oc=5",
+      "source": "TradingView",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T13:23:07+00:00",
+      "title": "Apple stock is up 27% in 2026, beating its Big Tech rivals. How did it do it? - Oninvest",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnJYT2k5bUxhVjlsdjhnQlJEcDZNWFFuVFhCa1VzQk9NQTN6U3FUT2kxUnhxdDFWRUVUQ1B6Tkp5RzhBbFFUZFAwTmRVc0tzX0pTNDN4SzI1aWM1T1pOejlWMzJEeEZxMEU2TWZwS1ZmLXJOTmgtcDZmVUFfTEVfWjJYZ1Z5VTBTUmk4NHktdXlMeEVwUDlad2dIZG03eEcwVVIxeER6TFk?oc=5",
+      "source": "Oninvest",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T10:29:17+00:00",
+      "title": "How far does Apple stock fall in a normal year for NASDAQ:AAPL by chanceuponatrade - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTU9nZ1pFNDZFVUVvNzJsY0tOaDFqcUhranF2VlREem42M1pzQzluY29GbFh4RW9mR1ZoVU1RWXRTZTZoVjIwczVZaG9sTm9LaHBwdFZvbUFOV216cFNBQTNnLU90ZEtYZGxNcmRIRnByZmFJR0l5YWdYbXNaTUU0Sko2V2VmMmw1cDVROXdONkNWYXZUOWczemZlMA?oc=5",
+      "source": "TradingView",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T07:25:55+00:00",
+      "title": "(AAPL) Apple's Lean Model Outpaces Big Tech Rivals - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVHFRb05uOW1Kd0NWdm5nYkVhTWxjek1NeWxLWi10LXRzRWZzY3RueXlwdTd6NHFLOXBzMEpxX04zOEI4MVVRend6SXJ5ZUp0d3F2NlJkbmNnV0pfSDU3bHliaFVPa05iODJqMjREZ1pzQXB0OUJPdnMxLXZEU0RKZFE1TlczUmd3N05KZjFrMA?oc=5",
+      "source": "GuruFocus",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T21:00:01+00:00",
+      "title": "Apple Inc. (AAPL) Stock Price and Data - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5INHR3cW1odm1qQ05LYWh2NUU4Wmd1Y1RLWktsVTlNTnFLR1BsVF9JY3hSekh4VWROa1o5M3pVdEFFRDhCSnp6NEl0bUpQdWlQaUVBYTdHODZYUUpGYzhJdGNxWmkzenRR?oc=5",
+      "source": "Business Insider",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T20:04:46+00:00",
+      "title": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVy12VWg3aXgxWEFyNExIdDZNdlZLbF9VV201eWQ0Qmw4dTNQT3hxZUNIZVhYaWlqd1NtbzNBTkJLeEpiUlBMT1Z3SlVra2RRd2RfWlZ3blpYNWRQbGZVVDI3ZkQzWU1yRV9DTGJmOG82THlLZEMyMklpZHNOLXkzc2V0cTRPT3NROWFKbU52dlZoSEJaaHloY08yNzRyZw?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T17:28:07+00:00",
+      "title": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVlId19mZkw3ZkZuSnpOVFJ5Y3JQSFd5UEI0cmh5YUdhUmJNY2tJMmI4bDhub1BVNUY3ZHFxeXRuQ3AwbTFSc3o3d2haU0k4eE1jSkNPV1U4OGE3cmtqMkliOE93NFlLN2tnZlhQUW1OQndUMFYza3JxSE5EVV82OWRHMW4zM1FabHpJOS1Tdlk5WnZOcFU0VzZOWU4zUV85MHVXTFNJVFNYS1RhcHZnTnIyYWtoNFlNY0x0a09CeXRIVFk?oc=5",
+      "source": "TradingView",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T15:47:02+00:00",
+      "title": "AAPL Retakes Top Market Cap as Investors Favor Stability - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3B6c3VrZ2RkamJKU19RVzIxOGktUmQ0eVhjRzB1SFFVUzB4WXBEdTNiT0xVNnVpd1pRUU83NWdSVXFYVWRfRU5fclVrNFQwQ2JCX2xqcXlKZEg5OGhoSU5zN2JPa0s5Ym5ScjNOQjVKWG5Ga0pxQXJMVWZ4bW1NRDRhNmdiNGNsRTJpMWw3M2xVaGNpRDU5Ukl1Zw?oc=5",
+      "source": "GuruFocus",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T14:45:00+00:00",
+      "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNE02YjJCejd4ZjBNSV9qTGJERjc3Zi02eXFQNlNmSlp3QUpka1R6RV93eC1JWFViS3R4QzMwWThYaFJLR2lPVG1hd3RmSXNCcFN1YnFQalU0aGUwMzZsMFk2WHpVbEs2STNrdjhnTnU2bEpxVWdYOHduRnkweXc3cmpydGtIaGhRUF9KX2wydjFHMHZzWFE1bnlnemE3N2MxMDNFQ0MxR0hjODRXazAxbnhnbl9wUEFtVlhGeEZUdENXbF9pYUowcm1UQmtwbHZHS0Z0bVVpN2N6VFFqS3lv?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T12:35:05+00:00",
+      "title": "What's Going On With Apple Stock Thursday? - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWh5S1V6dUFjWTNjejdraC1VLTFpbEJiaUFLU2ttaWJ5VTdibW93TGRHcl9pZy1VR0hBYzBja2hjSHRrTzM0SlV2d2t2LVJVQVdCRnh2UklKeGVyNzl0dGVhRVl2VXN6TWdmbW1HeEZPLXEyam9HVm1fYzJLdDl6RzBmNmM4T2tVS3FhVFRjYUZrRW1TUXhuOE5XWE50emY3WTY2eXJR?oc=5",
+      "source": "Benzinga",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T12:18:24+00:00",
+      "title": "AAPL Outperforms Big Tech as AI Gadgets Struggle - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdktia3lxT2NZZmtNTUg5dUEwT3VIdEQ5RHpaSE9OX3VtUExLNEJWM2h5MnRBNUYwYkNycHZJNGNCN3JiMWFoLUFRaHBCd21LenNVbTg3b05DUkF1LVYyMW1feVZQRGZvbkYwUXlEbVZWX3A4SDNJeHlnMG9VYWo5OHdRWTk4OUxRajEyZDgtYjI?oc=5",
+      "source": "GuruFocus",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T12:03:34+00:00",
+      "title": "(AAPL) Apple Shares Lead Big Tech Despite AI Device Race - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZU82QWk1aV9PS05fNHV2M1dsc203ZFIzb2k4SXRNSDZYTTRMMGFzZk5vckR0ZDNMYWd0cmsxcTZXM2JIMzVLRmMzSTF5c1F3WXJRVzNoZGxlSndwVGNpbTVPSkN5MS11UlZkNVU0bzEtajhGOHd1Q1lWWWxjc3dpVnVSOWRTUDVPZjJsVXcxdzNnYUlCRGpITQ?oc=5",
+      "source": "GuruFocus",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T05:22:00+00:00",
+      "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNNzYySnNJTlNxUTM1U09EOUlxdHJrVFVYd1h5U2ZQdjgzc0pUb2pJd3hvZ1h6cy1EcFdEc0pXcXFNUFBOQlMwQXZRb0RGTHpMU0JsMEJYZlJ0N0NsdUYyZVlMVzI2UldCNFV2djNVN3pkRXJoWG1mUll5T204UGZiZUE3cWNMcWZqcU4yQUdMUTE3MExnNGdaQ3A5cFJRdU5HWXctTnViVzVvdEVIQURxM1h4WWNhSnNGUXR1VDVJMDIwcEZDLXRsZm5nNDFfSE5SamItaUZKM3hOX1R5Q0hoVHVGSjdsTm10LURKaFJTenVCdGU2TmIzdV9GNl9nbC1oRmk3RkRjcw?oc=5",
+      "source": "TradingView",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T01:38:30+00:00",
+      "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZjdZTjdhQVJlQTlqR3ZqQXRabTF2TFZMeFV0TWE2cm4wVmpCZGNVWjlsU1JCNk1BSjg4V2xEazI1N3ZIRmFLQWxNRWotZDhCRVI3ZW5hZnAyVkV0V01DZlZIZ1M5aHZqVG51d3lkazkydTlmMGJFWVUxZ1RpQW5pUlluaDIyZnZkMkRGWWVQaHdKRjczRTZ4bmxZSDB4UTE3dDMzcWQ5b0dQSnV3cDN1NnJ2Y3pFd2stX0dXLWk5dmk4ZEZLT0I3MUtyd3hDR1BJ?oc=5",
+      "source": "Stocktwits",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T01:01:38+00:00",
+      "title": "Apple (AAPL) Jumps 0.3%, GF Score 93/100 - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxTFgzMmtXclVGeTNZRkd3TnU1ZXJaOFMyelNEZUwzcHlMYUluaC1VTlBvaU9fZG5aVzFtZlZSX2RQSEplMUsxeVBrVTdUS2lRcnQ0WjJUNmJieWtVVzBDU1BoQXB4eW5fVWh6eFViZWdRb0JTN2R2ek9NTWNpdw?oc=5",
+      "source": "GuruFocus",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T01:01:00+00:00",
+      "title": "What Apple’s Stock Ascendancy Signals for AI Devices - The Information",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbWVCbWRoN1lIOVFtaVV3RVF5b290bU9EUXlCbXlPY1pZUEZjY2l4MUpfQXpzT0l1c05GbnF6S2xnTm9Pd1J2SlNkX2NibXpuUUxvQXRETWExRnA2TllDUXYtTG94NlFTZGtldkltdkRraDRSX1gyQ3dUa0dtU0dqRm1US3hIaUZDbnJtZ1loS3MzNkZicnVValF2ajJxS3M?oc=5",
+      "source": "The Information",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T00:48:42+00:00",
+      "title": "AAPL: Apple Spends Nearly $10 on Buybacks per $1 of Capex - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmFKeGw2TG5nV2RRZVJyc0JpWDdVWHRHbWxDb1ZsNVdmOVZ6SlhyMS1nQmpuZDMwSFRVVnB0bXduR2RyRERtY2ZxWDRRbTlrNXIwLTZWU0xlRkMwSTdWcmxWT0xmaE1sTlc3VzRYUlo4Q1h5U1B2OUhIWUg2UnBUSkcxQ1A5ZlRyc3FkWnd3dnJRVlhZQi1QWA?oc=5",
+      "source": "GuruFocus",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T21:36:00+00:00",
+      "title": "Apple Eyes AI Advancements, Smart Glasses In 2027 - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXU3TGtkMDlyUVRMT2NPZlR3UTZubmpFVy1IbDlrVk1Ld3ZKVjdoNko3blRXT0lHUE41Tm4zR09BTmhoWGItcXdjWll1RlI4N0hGTGlDc1NuZTZUMUxOemNaNEREbEZScjJZSVF3VlJTWDBIeWZGTG1vM1puSExtVUhib0FPZzNPV3VscFhhRGpIMlVFRm1jbEcwLVZHZlR1VV81Zg?oc=5",
+      "source": "Investor's Business Daily",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "title": "Apple(AAPL) Stock Price Today | Quotes & News - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOUVlGN2ZEWEZnZlFuajZpZDVGVGFVWEtEUHVQRzlWdjl1Uk9mM2UtT3FNeTR6RGNSXzV4UEstZ0hlRWNnZ1NXaWRuLUpGcWNEXzZEdVpUcFREV2hkZEQxcEVNM3U5SHBRbGtObjBDS1JOOVlndjk4Uno3MkZUMFhpZ2pGdkpRdXZlNU5iVzVJMC1GWElGanZfYzdPR1UyWEFRdWh2NHZIR1VfOFM4NWFvY0x1UkNIR2tfWk52UW96WnQ5SmdaNU5ZU01tQzNHQWY3WTltUTFVQVJDZUY1bDdkSDhSWDFmWnpLRzRlRWhOMWlyQklYSzVyQktjQUhtOHQ5SW5qQjQtOFRfMVdON19QaHJ0Nm5sdjBlbGJFcEpENHNZVy13a2lmSVNoMFVoUEoyMl9PVWxLQnFiZ3VrSHRLQWtjanAzWnJVNmsxcnpiOVlNRktIS1oyT284RkZiS2NDa2tPVXhlZnlQVmdNcGt2a3l4RjlvS01yaHRpd3JBcw?oc=5",
+      "source": "Moomoo",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T20:55:15+00:00",
+      "title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0sySXRqMk51eXRmOTZKT2MyTzRNMWhFdElkNTZNVEI4R2JDb25udWxSVGlES2NjQkZrSjBONjktakRtTmRBNjlLemlLU01FQkM0enp1WG05ZElubENxZWF3UDNDc19vak9JSzc2cEphTkxSeklzS2VtX2VHVUUzQTBMXzkwUmhQeWlFYk9YNklHNnkzMFU0SktKcHZPQWptR3JjYmllcnlTWWN4N0RaUzJTdVdCTFZUTG1fZWoyZ1BrcTA?oc=5",
+      "source": "TradingView",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T19:03:51+00:00",
+      "title": "Apple stock: Why Yorkville Ives backs stock to hit $400 - Invezz",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcHllM2hVWGE0LWkwWVYwdlhqYVhjWGJfM0ZXT095bEtWS1Y5VjA0S3dmS1FPekFUc2xXdmI0UDRja21FeXRIYXM1NTE2eVNiVTU1dmEtSHZhdHo2VkdZSXcxY2dmZzZoTVRmd18zU25YZlFhVDhVaFJ0Y25KR1h5ZDVHQ0RiWjBVMzlXZDdPSF9WbTg?oc=5",
+      "source": "Invezz",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T17:22:12+00:00",
+      "title": "Dan Ives Sees a $75-Per-Share AI Opportunity in Apple. Here's Why - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZEpiMEhNM3VGRmh2Q2F0V3NEUjhkTTFCejZ6Vl9NWU5OTHpLM2N1dDNfazBOOTlhTjg1RldHbGhRSXoyZjIwVDB3ZFhCbGRvcUhaSlZaZ1hVZDVxeTB0RmxRZjdDMjFQRERLeExJUURZQlVWdFNIaUowczlXVFhfblh5anJ1Ymxta3MyVTY4ZE1NNUticmdNemdB?oc=5",
+      "source": "Benzinga",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T17:15:36+00:00",
+      "title": "Apple Stock Leads the Magnificent Seven With a 26% Gain. Memory Costs Are Next - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWS1iM21OTmZFLUQ0eTJkLUxFLXBWdTY5Wk9MNUh3d2dMdlpNX2doalFLTzJRbFJjNUtlZ0I5MUlyb3RBazlFQ0l4YW1YdUpMTmpvVFU0MFZzQzFnXzZmd2Q1WU16NzI1eGxhUFZIQjlVQ0FYU1pXWHVnWHNjQVFicXV6cFZKUVZmZlAtTHFBb1JwRmp4clZobUZLVHVSMFpzcUJoRWQ1dHZtSkxwQVB4MkJCeEZ1QzkyNUlVTno2LWlPRllGajY4T3luYWp5a1pPUEE?oc=5",
+      "source": "TradingView",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T16:30:32+00:00",
+      "title": "Inside the 10-year math: Can Apple stock really reach $725 by 2036? - MacDailyNews",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDI3NjNLN3Z4WU8zbC16OF80RDA1UVlldk1JdTlEY0piVWhZWk9IWmktbGdCQXNTR0Fxd3ZxMC1fa2Z5cWc1RXFPM3hiMTFNbVhKdXRXaXBZcXFIWjV6OC1JQU9HRDRsR0M3UUljYm8teHNaVGMwek1OaVREenhONzZ0YzZZU0l0WE8zMDNCYmJMSTFhN0tZLThGa3BTRUV1VlZj0gGoAUFVX3lxTFBOaUhVcERkVG90c1d2WWVuT0lEVWNtQnZrZXZVUHJQX016M3JoRk5sM2VILVozb05naWhBbHA0VS1oSWc5Uk9TdkV1SGR6XzhtVzJjeFpMVTZSZzUxMmVjSXZENGJMRU81NVJ4aDVkWEpGNFhuZEx2S0xvWkdsN3ZhTnU1XzRkQTlzd2NQVlVvMTUyZDJ5cG9McHFpa3FudE1haXc3YVZ2LQ?oc=5",
+      "source": "MacDailyNews",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T14:58:39+00:00",
+      "title": "AAPL OLED MacBook Pro Sales Lag Behind Mini-LED Models - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQndDTlFYaF9CMGZWSWFXQ2NvR01LbDNybk5wdGp2aGNTcHRCZUtDNUFfOFpLMzRqZ3lwbXFGQk5XWXlSUVYtMldUUFpjZlRHaTFWWDEzT0JZRjdGNjJweEtTZC1ybko5UE1SbWJRZ3dfaEM5QmZ6UHpXM3E1c0dwRzBGY0dBNWRUTDVIX0RUZGFmeE9Rbm44?oc=5",
+      "source": "GuruFocus",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T14:04:30+00:00",
+      "title": "AAPL: Yorkville Ives Reiterates Outperform, $400 Target - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMF9BNTVVZTUzb2VOUXAxdjRwQkNRa1hzSS1PdHJ0c3NQWERuYXkxZkVmckxrWHdHZHpSR2VlV2U2bTlLQlVnZWhUQ0tXZWMyOVB0LUljRnI2bDhfbHRnYm9oUWxrRVE5T2JHT1ZUS2FlVmVwc0N3d0pSdU8tdm1EX1hMem5xM3NSTWFleXNHZl92RFE0d0E?oc=5",
+      "source": "GuruFocus",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T13:30:00+00:00",
+      "title": "Apple’s iPhone sales and AI prospects keep Yorkville at $400 - Proactive financial news",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM3lIOEhuV0xHb0xCWms4bmJtbzZxeFJwakkyUTdfQVhnbDNDX1BMbXc0RG5hUk5VVk5CMzJTSkNqUnVRNVRhUnY2QTJlOHkyd1hRdS1WY1YwTDVORjBjNTVHaV8zSS0xR2dNcXFqQ29Zb2pVSzQ4MU95NVplUGFac3ZoejZQaUlteko5RWhhcWs3LW1DMTFmMjltX2duWDRIWEhrNFdpOGhRU09kemYyQW9kNFU1bnNRaDNaX0NVQU1JUHFOOWdHQ1pR?oc=5",
+      "source": "Proactive financial news",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T13:26:08+00:00",
+      "title": "How to Play Apple Stock Before the iPhone Turns 20 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2VZNlhmSUM0ZnFka1dDdkdfU2JhVm5leHZiMDROZGMzTTJmeEVrREhRanBRcmZ0ZENLUFlMUzdPOWJtbGVnTjhON2Iyc3JaaDcwY2pWM0VtUzB4WkpYQnZKRmJGc00zYlJwa1kzZEFKZmlFS2Y4dUlONTFCRXozUUpJVlcxVmxmd0dQRFppM3pDVTN2ZE1XTE5R?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T12:34:04+00:00",
+      "title": "Apple in focus as Yorkville Ives reiterates Outperform rating on product cycle, Siri AI (AAPL) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnFGUkdRQndsekx0NldZVWx5eVRlRjUydTN4OTZzREJfeHBBaUZwSE1fai1VaFBMa0hoYnN5UVBMNzUwSWFfRHdfU2JCMW1OLXBldGdyZU5YcU1yMmpUZGYwazNka0pieUM0d29CZnl3enRUcUxxQUtmSGJVeXJLLWJyckZoSUdaZmxPdDBxd01SQXhKMDRCMFNjTGxXb3NiVEYyRWR1WV9HQmFlZzFZdURwOWpBUENhRnRHQ3E3NmxCZw?oc=5",
+      "source": "Seeking Alpha",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T11:08:54+00:00",
+      "title": "What Could Send Apple Stock Higher? - Trefis",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFRSOGJveElJYmxGMUpNdU1SNzlOOHFlTG9jeWRtZFJZQUJIYWxuaEZxWDlfWmlQVXZSTEZCZ09ZTmdJZUE1djl3WVVNdGczcnBuLXZNX1VIOHNtUzgtSDRnVFc4ZkpBTVE3LVRQUzRrT3lUT2hFTnFIbHIwdkZVQ3VaZFlZV0phY3pYTnV2eVFLUUlsYUFIem5lbw?oc=5",
+      "source": "Trefis",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T11:02:06+00:00",
+      "title": "Apple: Great Products, Terrible Price (NASDAQ:AAPL) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWM3dXBPOHdPM0Z6Z3hlUFFQbzFIbGpmZUlwWV85UjRWNVlBZ1FRaUJZNW5MOS01aHNBc0FoR2VfUVJOYmRwaUFNa09wOWV4UVBMa1Q3WGtkVGdoS3pKUGFvX09zWTkycXktbWxmbVJjckpNUjlkd3podVFyQlBXell3?oc=5",
+      "source": "Seeking Alpha",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T10:09:00+00:00",
+      "title": "California Voters Made Its 12.3% Top Rate Permanent. A 64-Year-Old Moving to Reno With $2 Million of Apple Stock Sells the Week After the Move, Not the Week Before - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOYnUxZ3ktSWZhbU0tVkFOdjMzaFhpV193VGRyMU10azczRXVEanRQYWZ5dkNnTTg2UHpRRGtVRVVIWmN4cERxNjJQTWZpSG9UbTVYeFJZTkU3ajhwdGZOMElkWEFoclJBYW4wQmIwUXdFVDhCNk9MRVh6QVo1eVVKWF9rYjZ3cmo4RVVxOFNNdjZscDBENXRyWXc5b0luXzdXT0tCSU1lYjJNTG5TejByRTZMMGM4c2k4WDNyNnh4RlFTMkZ0aXlaSzZkWGJIb0tKRktIZWhEQlFjTHR6RUpOZ0NjTURHVHpuTktKZk5Td094Q0VZeGw1eUJUY1BTTVBaT09USGhxR0VGdWhhSEpDLU5YMF96b25nVVEybXNZMlpfZlowc0R0RHNhRk44TGhITkJZSg?oc=5",
+      "source": "24/7 Wall St.",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T08:00:00+00:00",
+      "title": "ETFs Bought $321.9M of Apple (AAPL) on Dec. 23 - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdkhDclZOOGRyT2VvTmhBMzdyQXA4c3d4cTExSHgwSlBsalF3NzNRT2NOZ3lEQnF0NTlmaDJXVGpnYlFDWXdDS2dKNGxONnc4VlNhSnRVU2lUZm5OSHBNb1FPYTQ2aFBJckN4MjNRTUd2VV8zYWE0SUl2a2wyRUlfejFsaDVHVVk?oc=5",
+      "source": "GuruFocus",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T06:25:00+00:00",
+      "title": "Apple: The Memory Crisis Is Handing It The Smartphone Market (NASDAQ:AAPL) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGFDdFo3czRUYTFyMDJ1YnpvWXZXdU44cUFINDFMNW96MmxPcXVpNnNiTnlyYnNSa2pzcFRfUGpXcTNmVWNfMVo0Y2xKUzZMSlV6MG92aXpzZFZ2RFZtQ1BYdWkybW5HMTY0aE5zSmtUblNCVXlNZjZiQmtkYXhHYUx2c3Nod0pORHk2d2hmdWN4TDZ6MExDcjJXV2Y0ODc4Y3c?oc=5",
+      "source": "Seeking Alpha",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T00:16:00+00:00",
+      "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVmhIcW5YTjRXcmRRMkZTbnFqa3l1elF2cWlWQzNIVllnTk1YTDlBRjJIeC13SGs2VnFTZTZ3Q3RmcXFabDN5LXg5dERJQVRHanV2VHZaclNIbHd2WFlvbTZ2T2k4bnRmYjhLLUN1SVN0Ti1EVG1UOWp4VVJqMDRRd0NRelpNNUdHU3dueDZQamxGNm9xa1BvNmhqYzBZRHFuNnBFVE1jbnIxd3RvMnpGUU1YRGM3d2Q1TmJiUUZwRUVmalgzRGliQkdBMXZMSXdTNG5wbHUySFJCYW5SU3psV0YzYzJocml6NEtjZHljdUdmWG8?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T00:13:00+00:00",
+      "title": "Is Apple (AAPL) Fully Valued As AI Devices And Services Lift Sentiment? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeDBLOUtWcHdLR3BoNW1hU1A5dGhDNGtFTGtLSng0djJlVWZkdkxHY1czLXZoc3FqU1FfWnY4aUZRSzZOaGp4T0RMa0FKUEFoaGVVWnZGcE13b1MySUFzN2JNTmVTT3g0T041Y3Y3YVFDU3lVdHo4RGRuc3JrWVQxTjZtc05rd0R6SnBELXpzM1IwZV9FTGc?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T19:10:04+00:00",
+      "title": "Apple Stock At $337.76: Own More Than You Think? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSlZGd2lsLU94SmgwQlRaanpTeFVIVV9tQ0E0dklnNG90V1JqOXBmV0t2THdsNHFZd0hOZWdzNWlJQUhOaTB1TF9Oc184Zm9UX2dOTm8xejZYeXRxdGp5Nlc1WHVRVmxxZWpLZzNQWWR6cmhaUmJLTU9SZng4M1BWT1NGSE1iTkY0T0xnbm9ITkE?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T13:10:10+00:00",
+      "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next - Trefis",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFJzNklwSm1DRjlRWjlNd0Y2eEZ4ZVZ1QWxmRk15aUczcjJxVjgxdVdEUGdxVzQ3NHJHVTU4SlNRWElIVDZ6bUdrdkxyOWY3RHNzSWw2bldlc1hvSkJreTl4WXZNNkMzdlEwWmcxcFBhc25DNy13b2tjNEtOOWk0STJzUmRYXzg5REJWaDVnNExvanR5cnJrTFo2eWpTNkU3LXp2V1VBeVJxSHBIM3U3Y2RjODdoWjc5OTFQQ2QwSQ?oc=5",
+      "source": "Trefis",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T13:00:04+00:00",
+      "title": "Apple Inc. (AAPL) is Attracting Investor Attention: Here is What You Should Know - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkZ6WnNSdWt0aHpNOTNMZ1ZPRVBTYmNaMTg2TkdSMTdkSXVGUk1feEtjUlFQMHVJcWtVREw1MHR6Q0JKa0xZUWdnMzgzQzV3b004eDUxdXBIeWJpdUVZbUNYZkRhLVdxR21Vc0JPWXpnWlkwTzlFOUJmTHFoeXd4TUpPbGFDenlzXy1PaDRNeTZEQ0dlWi1yaXpZclVrdl9T?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T12:21:32+00:00",
+      "title": "What's Going On With Apple Stock Tuesday? - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcnBZZW51ZFNscUljUFF1Y0JpbFN2RDdvbzBMa25ENUZISU5pdVRSUjRWM1hWSmdWOGgzNTVHN2VxS1V5YlhIY1BLMkN6TWcwX0ZiSllLemZkdmNucXNYcnJPNmM2RW9oWU8yVlFQZEJId0duVDVkLXdGTjViOVhvVUdXOEJFTGFQV3dtWjhvOVhZZkJfd0NvSHFxU2hYcXJFMEZFVg?oc=5",
+      "source": "Benzinga",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T20:30:02+00:00",
+      "title": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM0U5eldpZko5RnZ5U1lxTjdqTWF5ZHFFTDZjbEFXamtNRXppZEpfRTFaU19xUkQxMW5YanFFb2tON0djaUVxREk0VW13eXNsMUhRcVVHajVnODY2WXlGblREM25qY0FjbWt3UzdGUm50cEFlVXdPXzJOM3l3MnAweXFpWi1takVtb1l2QnFFa1dXcXBIcV93YnlSeDhCdG5pY0JrZmtDeHJtVFhEWVRmbFd5dzBnMUF4LUM0?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T20:06:27+00:00",
+      "title": "What Could Apple (AAPL) Opening iPhone Replies to Rival Watches Mean in Japan? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObzhfTHJ0bW92QnNLWTdDNUFJVV90TXdFVVlxcHAtXzd3dkxLZFRFdTlNV3A3ZTREZGxubUtIa2NkWVBQTHJGMTZBSG9xeWxwcm52MXMwQndURG1WMHJjelI1S2J5VVdYSGlBQW5LMXM1TnhZOGJ4VTZuVjVWUmR5VDZQeHpNWHdJNHRYaDJuaTg4XzFfMEFF?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T09:01:00+00:00",
+      "title": "Apple Stock in 10 Years: Here's the Price I Think It Reaches - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc3FoQWdOU0o2T1FnSDg3eERrcmpObUNGVUdKeDBBWlpXOGNMcmFsMm9SRVFlNDhVV0x0YkZnMmRDS2JXSXlfbV8ydFJBOXBEaTlQMFA0cU1BZW9GRVR5Tlg3RXRuVEpINGxIcmJ5RklFUXJiVjQzYWp0UThpLWE5TFZSdXZ6ajY2VGJF?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T08:20:00+00:00",
+      "title": "Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in 2031 - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRktNMlpUajBzZExUbTNtSm1QZUZaNE1EbFJSUTJ4WkpYU2lJUl9xYmRUZ2NnV0RCdU5FVXVIWlNIMzhHQWprWFl0VEEyQWlNazg4SURES3NiZXZfSjY2clZzZUczZUxmNmZsMVBlaGt2MG9pRlBsWnNmbV9vVjF5VEJTaWxLcGxhUW9RSmFNSzktRk9ELTFsWm9IUW95ekZM?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "title": "Underweight Position in Apple (AAPL) Detracts as Stock Rallies on Strong Demand - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORERiS3hMVXBUdVBXWlE3aXcxenhGRWJ3V3ozODJITER5UmQxdUxzMlVhZDNfQjhqcks2aDgxTXVLc25pS0pWQ0lJamw5NURYaVJ0UXYtVmNxVmRfR2tMVkpKWmljd1RWRTNjUWhsN0h3aGFEN2xmMGpQTHY3aTFRbzgzUVF4R1BtR2ZWWmlyZ1VGYlE5N205Rm1zVkFuR1NITjY5NF82ZnM?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T13:15:00+00:00",
+      "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTkhaVGRzcEF4NnV4a0hKenI2RDNPUVdJZmNxMHRIWjJTSlBzUlIxS1RpYUV5bnJOQmI2TWcyZ2V1T0padi1mZGFpM3ZjUEpEbnRNUmpIVjdobDhzYWlmOFNRSS1SVkFiWmVXeGlPdVRfNlNJMHBDcjlpNVJlamNUd1l3dHlkQ3l5b1lUSQ?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T11:57:26+00:00",
+      "title": "Apple stock could be in serious trouble in 2027 as these risks loom - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXRoV0d4QTV3OXdtRXJxdUV6RHhqSk5qUDd1UU04ZkhiXy1YUHNpTng3S0VEeFotRm5Zdnp3ZW56WWJNaU1Yb3B6b1VPVlNTMGkyOTM2YUwyalgzNkphQ1cwQWVMdXhzU2UyTnZNUGVHTll2Nk9aTzZ6aDFRUzh5aEVSYmJkUS16dVBlY0NiR3gtMnFDWlktM1ZBcUxFREdjRVN1YjdwRkU3ak5YZnhZM3lzVHdTajhpSXBQb0tRU013dw?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T09:01:00+00:00",
+      "title": "Here's What I Think of Apple Stock for 2027 - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9naFE3LXBiTmhYS201WEREdnVZd1A1ZUh1bURPckZmUWtJX25CbkRyQV9Gb1IzX2RTUGw0MnlJTkRfT19LcVlpdFdiWS15V1dkTndmWEcxalpuRi12UGt4WHZVUHRELWNyUGhqVmxMTVUzenQxclE?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T08:00:00+00:00",
+      "title": "Final Trade: DIS, SKYD, AAPL, TSLA - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wWFBCSGttUTItUWlCUGZwOG1yQ2dHN1VwSmtEMFdZTGt0NzIxWGZ6d1JNdmFxa2ZFNkZtd3lmamZNSkNGdnRlRVFETEt0UndjV21oOVJIT2RrUXZrV0NKYWNjZXVaSGV6a2YtQTdOLS1QUUtSRC1ieWNkblhFUQ?oc=5",
+      "source": "CNBC",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T08:00:00+00:00",
+      "title": "Here's What I Think of Apple Stock for 2027 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVRyVGZ4YnJKaHp4TXFvT0tOdl9mMjgtZUxiVjluaG1iUWlyejQ3b0xTb01mQTQyQlRCQUZTMEV1ZUlULUhMeFBkYWhuajZQTDZxUHdoQXZUenFnaU5MbW5wZGFhbHR4ak1LYnhiNzJoaFQ1ZFdKX2NTbmN6cF92ZDR0NW5kZGJaY3phNm16dw?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T08:00:00+00:00",
+      "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXVLdEF6NmhRXzk1bEh3YXNOYVBLMjhFUktOcHBXUWtxeFB2Yk9ZUWlwVnRyTEJ3WkJGSzJCYkVicWVSaHh1LU81ekRJSFVjcERFbnJwc1N6WXl0UWlZWE1PMmM4N0Z2Y19mdDc4SHlOTEI4cFZxOHYxdWxrcmp3aDE0czRHMTE0cTh3U3RVcFVMUVdrbzVodGRpaVpSYjZwWTlXVjgxNkdWOVdn?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T01:14:07+00:00",
+      "title": "Apple Stock Falls Despite Micron Memory Deal - Webull",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12ZEV3alZwUGRmeXRod0NBZ2xKWnoxSEMtQnhMQ3c1OG9MWkFBWUtEY0ZGekZfRmNmeVZrNW90cFI5V3QxRFhaUVI2Qzk5Y3NMcFNRVl9Va1M?oc=5",
+      "source": "Webull",
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "title": "Apple stock is not cheap. Why it's still worth it in a market looking for value - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa2NBWllza1BUZ0RqTXB6UnZHVUlTbEhrRGNIY2lPWTNBQVJhM2gteU9GODZIQmZoRHBfTlBUU01Dei1iV3hlbmpFSG92a2cyYnJTOXhmbnY3MENRaUhSWWtKUFEya2ZrbWhiVExFMWpJODlSaWxkZmJSajU1bFdiRHJfckgzMkpVa2lkR1J2a2hpS0gxdEFwdFUzSlRQd3B3d3pnLWI0NjdJUWxYcDZxd05HTjBEbFBycl95dnBVU3BmT1A5WmNN?oc=5",
+      "source": "CNBC",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "title": "Is Now a Good Time to Buy Apple (AAPL) Stock? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82VjJLdjR2MmVkXzc2UG5sYTRyZ1YwUTJ4S09rcHZ5NjYyYnhJWjJYNlAtVVF5SC1aVHEwMFpLNHFDdmw1SDR3eDdMaTl5V0RIRDZxWWUxeHlXNzU1SUVvR0RHMDBvelVVaE9DZTlCRXdPQVc0?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "title": "Apple Rises 25% in a Year: Buy, Sell or Hold the AAPL Stock? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSldNTm9BY0cyd1NZU1FXVkw1ZlN2ZTVJMDJHUndRZ3ZZbVAyUXFISWk5eWNaU1hIenE1SWRDWTgyOF8tR0pRU2g2QlhOM3pwbDVpa01yOEJsa2NkajgzeHNxNzFCQng5b0FfMW9PN3lVQnV4dXYtOGFYRWJfbnNDYlo3RVNGeUUxSGJFcWFXeVFmUQ?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "title": "Is Now a Good Time to Buy Apple (AAPL) Stock? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMV9oR1RKMjc1UFNIZFJHMnBxbFdfM21BbDFMTlh3TGFtRUFZcUxXODJtXzZidWZraXZWbUdJOTc2WmxmRHhUU1NhaFYyWjZwT3VkM0d6STl1TG53Z210ZXJ1VHFJUzJaTm9xVVYwRDJNNlFGWWhUTGE2X1VYMGFwZGFGUWVodEVTcnBkOWZ3?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T07:59:38+00:00",
+      "title": "Is Apple Stock High On Profit Or Fewer Shares? - Trefis",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0FwTzhXTEkyV2xjNi1oSjk3WU1XQWYzYTMwTnhmUW5UbGszWHV3R3dJOWJmMHpfRTlkYzFfZGFfNi1SOVotS1dhWlpvdGk2VXlPX0xMRV9BclFweklibG5fNFVBb1lCdWh0Q2JhVWZUVWZGa1dGcVpRVUJDZzQtOTM0Q3VKb3JjYzYtT0wwcGhPaG11RkRyeVBiYld5dGo0cXEzZVFXeU1Ddw?oc=5",
+      "source": "Trefis",
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T08:00:00+00:00",
+      "title": "This Will Be Apple's Stock Price by the End of 2027, According to Wall Street (Hint: It May Shock You) - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdEpIWXUxQ0NRQ2toNlVIZnl1QVo0ZlFrd09mcF9mR3pkR0ptVWpOTjMtLWRhU0JDT0Z6dm42Z2N6aElLOGlDM1R0ZWxEYmhOVWtmV2VUSmVNamhNbUxXWGVTWE9sYkZnd0I3QWRMdjhESEJzREJDN1NzMDZlWXJVSTcyOVcyYlY0OUVqMEhVcDcwSlRmengzTXcwRVhnVXYxQ2pBT2k2Yi1DOVFCemY1cg?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T20:41:44+00:00",
+      "title": "Should You Buy Apple (AAPL) Stock? - US News Money",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbkY4S2dVYkpvWVdKcUlmS0NTYWhJQ1U5dzhwNFgzNldHYTBnMjVyYUhOOENBTFBLUEMtUHBtU2ptYUFJOEN2VjFVaFMyRFYwQmhoaHRGS0VKblZpM1IwTDQzTmF6TGNuNkZqd1dIZXZWUENNc3pCaE5VbkFhcXJiUk81MHl2WnZyUm9RaA?oc=5",
+      "source": "US News Money",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
+      "title": "What's Going On With Apple Stock Friday? - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONnZNUGNpNnJ6Z0FuU2tBMzFOamloYklNaEhBZm5SNE5xQUN3RVdJbWR5ZXIzNEgyMzZEaEpDc2NIa29LaldZbWFfc25yRm1rYmNwLTVNdWdhTmdmMHp4NkY4QlBSOEZDV3J6dC0tX2tpTjhZUFFvZ0dfMmEwUlpHVEtaUjQ1WVVmRFJXT2FpZjA2aUpYU09UejNyNjIzb20yOU5z?oc=5",
+      "source": "Benzinga",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
+      "title": "Apple Inc. (AAPL) Is a Trending Stock: Facts to Know Before Betting on It - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0pzS0VocTV5UlJhUWVORDM1TGxkdmw0c2xldUMxSUx3SnpONTZkSFI5VHBObktURmRUSjFnXzNiclRJUTNUaW5HRmVhTm9Sd1BLSjV6Wjl0MG83Tng5OXFva3p2OE4xQ0Ita0pvM0dvQ3ZPWXpqLTh2UVdfeGZQb3B0N0FEd2RUQ2pwcFBPWTduNWY4SjJCcEZB?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "title": "$10,000 in Apple Stock vs. $10,000 in Alphabet: Which Could Be Worth More by 2030? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHhFUHIzWFR4dnlUbzRzeGQtU2dRUndzV1FCa1FoT0dKcmZ6SkRORmZyc0tRdDRFb0lIUEV1amhPTWJZOGZuRkRvZ0Y2SXdDdC11R0JWUmZEbUhWSHhPTUlzbVpid3Z4OTRRNHpzUEpjclI0SmE0bWdBbDBlWGgxX1JUeEw2c1hVRkRhQ0RDNXg2Y3A3c1BtWEhqWHVETEhfTEZISUJPUG9rNWtDRXRsUERZVzVSRHA0bTJr?oc=5",
+      "source": "24/7 Wall St.",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaG1QN0lldTZTQkJEbUdKS1JQemdLdERHMzFRXzg1QXlZZnMyRklzSVNVYmpDVnVvcElzSGZjYVUyNFEtcjFQYzFIX3ZTa3o5NlNKV3N2VC1sbVVPYjNaOWZuZ0pIRTBkSUx3WVdfbUxpRktXcUxxOEhzckdWMGJIdmQwOGQtb09lNzM2ekg4R0Jmb2hBNjhjbUJ6cnltMTNhUThwVFVNMk00c3REcFFzLU1uWjA1c1RxRGdlZ0lB?oc=5",
+      "source": "The Motley Fool",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "title": "Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeVFBYlJLdnRQcnRFV3VsemdHZmRleF82eWM1dlV3M0RUMGdVb2RMekhXZE9jTXNiSmpNZXMyaVdZb3ZUVUhpcVFOMW1ORExxWExjVnNadkF1X3IwSnpRNk5wSTdvVHZLa3NiWjRlNG9oYVJzNXJGRl8xTDR5LTk0ZEFETkUxaXlCa1hWbHJvN1FfbDh2YlQwQVJmSW1zUG5DbUE?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "title": "Do Options Traders Know Something About Apple Stock We Don't? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFduVFNCUWljc1B0OEhYLTJGRkdFU2pBNlp6TUZMZmY2UWJXRmlranhteGFOM0JiNDhPa3NoZkY0UVdqMDc1X1BvODJIUk1aWWdiQWdnWlhwUEt2ajVnaWRsTVh5cmthbnNPdWUzTV9RTUpuNU00RFhvQTdJR004YTAwZHNtQnYzN09HY0FfbHhMOVBxcnc?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "title": "Apple Stock Is Expensive. Don’t Sell It. - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rVDl2NkpGNXZSQXZubWk0S1p3SnB2VzN6T0NEYXFTSEhuR0R6WEZCRV85YUxadTJhVzdUWmItRW8wZE10LTc5N1ZQdmx1V0xVOV9wc0JTUmJSZ2hndFpTNlhNTEhlY3NLdl9QM05aS0QzUXVob2ExNHRBT1lPdw?oc=5",
+      "source": "Barron's",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T08:00:00+00:00",
+      "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNmtFcDl6UUpKM2liaDFKdnpJUElkUkV5cnFSUjBDc25QVDFOckR4NEgxRVJFLXM0LWxIVTg3c1FyZldfNEVrWFpXSlpCcmg1bktmQUhzelc1X3YwWHJnZXcyblJ3MHg2U0NvalIyTlVrY21McjZpd3prcGJ3aG8xNGUwRVJyOC1pTkE?oc=5",
+      "source": "Nasdaq",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "title": "Own Apple Stock? What Should You Be Watching Now? - Trefis",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFZOc2h6S3ItUFdhOGJJWFVvWUlRM01JMGlqRVo5TEd6QmpXc080cl9DWlFDdVpaZE95TVdfdFJnblFhUGF4aFNHZERZS2gzS0ZFYlV1VjNydnBWeU9kWUF4cEdjNjY2cnVERU5hVmo2VnNnVXpEQzFxYWxLNWVWVE94Z2FiU2w2R3ZIVWhzQXlIcmhtWkxoX2dCQUtZWUNtWV9Zam80Sm53cEtW?oc=5",
+      "source": "Trefis",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-24",
+      "publishedAt": "2026-11-24T08:00:00+00:00",
+      "title": "Apple Stock Has 3 Things Going for It in 2027. Here’s My Price Target - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUhjckIzQThzNXJUVXhqNzRLVUp1eEhsY1p2VDVNTGhOblRmOFJxXzRKV09wZkFhbmF1U3JIaEsxclB4Y0Fwc0RiajhCMGJDanpSbEVZdGg1SlhaNy1VNGxaTWJKU1RnUmdPSFMxdkxSYkFXb2F3azV3TGdlVVhDT1pmQldxVklzTXJiR3E2bVppNkQzeVE?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-11",
+      "publishedAt": "2026-11-11T08:00:00+00:00",
+      "title": "Apple Shares (AAPL) Look Expensive Heading into 2027 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM2lsenhVYnFXTUNRUHVQUkVxVEVMUDNwSzdFcDNnNWNRU3F2dDVGTHh2Zkh1N2laS1FtZHdzb2hQN3B6bHhrcUUxa2VFOWxzY1NlZTVwRFB5YkE4MGxjUHBueG1WQjRjUExnanJaZGZFSTQzX1Y0YTU3bmJ6UGNZYjNyaVdPenFDZHVhU0JlMUZySFBONHVDU2wxNnNIUQ?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-11",
+      "publishedAt": "2026-11-11T08:00:00+00:00",
+      "title": "Why Apple Stock Fell Despite a Record Quarter - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS1BOLVV1UEc5ZXI2UUtCUWFYb2E1R0tpU09tQkQwdnp1Y0xmVUpWYmYwWTMyMVAzRlk2akV3aE1SOWM4SkY1T0s3RGptVFBXZFJiRXN4eGpIckpib0tfUE9GcURjbm1nQ29vMURSamo1OUcwbVphalIzYXBiNjZXZGlDQUpJQUQ5NkdLVGpGdGtUdw?oc=5",
+      "source": "The Motley Fool",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-09",
+      "publishedAt": "2026-11-09T08:00:00+00:00",
+      "title": "Where Will Apple Stock Be in 5 Years? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObEJWcVExS0JUOTB4RW8zdzRSNDh5dThnbDM2X2JfTlpBTENiRmJQdjhfczUwUEVVbWp4elAtQkJzTmo4Rnd3UmNxT0FmZjF3QUkwRkNfZldWY3h2cm5fMjBqMVpua3JJbkhNem0yU21DNnd4cGRmSzE0SnVZRURqZEM2VDgxN1otcEh6am5DVnk2djRy?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-03",
+      "publishedAt": "2026-11-03T08:00:00+00:00",
+      "title": "Apple (AAPL) Stock Faces Q4 Earnings Margin Squeeze - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDdteU5mbzM5MUZVUnZKLWJkdUNXX3JKVlhQVXMtRFdhWExJb2s1Q1Y4VDNrMVRZQ1JnYTVfaHpCeEhrZFpWbVQySDZUM3k1V3RtdXJuNmRuVHpxRDFIdWU3VWY5VURSeDZackdpRFZaRHFYb3FnalBHaWRLWUxXcFNMYmRfU3M0bWRGTi1YUG1Pdkxt?oc=5",
+      "source": "Yahoo Finance",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-09-23",
+      "publishedAt": "2026-09-23T07:00:00+00:00",
+      "title": "Apple Stock Is Trading Near Record Highs. Can It Climb Further? - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFdBRzhyb2pKMmJNOE9OdE9BcHotSWZHYjN5ZWg4cUFWNnhnTTE5ZGJScUlGd2pweDNJMTMweEJTUmcyZkRkc09xdU5FcjlyNVh5bldwVE1RRHZyR1Ywclg5SUFJREppOXgwWEdQcmd3VXhPa2luZm5XWEh5dnZ0VlJsT3hVa1k0aWNxM080Q1d4YWY1WnhKWmZmTG45ZmgxenFLb0gxNXE?oc=5",
+      "source": "Morningstar",
+      "pos": 4,
+      "neg": 0
+    }
+  ],
+  "byDay": [
+    {
+      "date": "2026-09-23",
+      "count": 1,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-03",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-09",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-11",
+      "count": 2,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-11-24",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-04",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-05",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-07",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-10",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-11",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-13",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 5,
+      "pos": 6,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-17",
+      "count": 7,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-18",
+      "count": 1,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-19",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "count": 4,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "count": 19,
+      "pos": 6,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "count": 13,
+      "pos": 8,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "count": 5,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "date": "2026-12-26",
+      "count": 5,
+      "pos": 0,
+      "neg": 2
+    }
+  ],
+  "byHour": [
+    {
+      "datetime": "2026-09-23T07:00:00+00:00",
+      "count": 1,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-03T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-09T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-11T08:00:00+00:00",
+      "count": 2,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-11-24T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-04T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-05T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-07T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-08T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-09T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-10T08:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-11T08:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-11T20:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-13T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-14T07:00:00+00:00",
+      "count": 1,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-14T08:00:00+00:00",
+      "count": 4,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T01:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-17T08:00:00+00:00",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T09:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T11:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-17T13:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-18T08:00:00+00:00",
+      "count": 1,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-19T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-21T09:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-21T20:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-22T12:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-22T13:00:00+00:00",
+      "count": 2,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-22T19:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T00:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T06:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T10:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T11:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T12:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T13:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T14:00:00+00:00",
+      "count": 2,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T16:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T17:00:00+00:00",
+      "count": 2,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T19:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T20:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T21:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T00:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T01:00:00+00:00",
+      "count": 3,
+      "pos": 4,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T05:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T12:00:00+00:00",
+      "count": 3,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T14:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T15:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T17:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T20:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T21:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T07:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T10:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-25T13:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T15:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T21:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T04:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 2
+    },
+    {
+      "datetime": "2026-12-26T11:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T12:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T13:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    }
+  ]
+}

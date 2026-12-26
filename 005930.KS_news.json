@@ -1,0 +1,1075 @@
+{
+  "ticker": "005930.KS",
+  "query": "삼성전자 OR \"Samsung Electronics\" OR 005930",
+  "lang": "ko",
+  "geo": "KR",
+  "fetchedAt": "2026-12-26T17:59:27.389948+00:00",
+  "items": [
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T16:15:00+00:00",
+      "title": "[증시 PICK] 삼성전자·SK하이닉스, 16년간 없었던 저평가 신호…2027년 반전 올까 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1weGg0dWEzcTZIcnYzVGdRYzVzMXNUbUxNRXhZRV9BWFphUDBNdVQ0QjNyTHZQdG9EZHN2bmZ5dG5wRGp6Mmd6V2FHd1ljRERzelJIbzJ1bHN0T0tuTlAtdDZYS3o1Y0lBLTBVRDdB?oc=5",
+      "source": "데일리25",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T15:20:37+00:00",
+      "title": "삼성전자, 우면동 AI 인력 일부 수원으로 옮긴다 : 네이버 블로그 - Naver Blog",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZFdKNUFGSlRiNC1ramhuVmxzUV9tWW5leTFpdFdWT1RtZ21STWQ2UGxCaGJrTU51YlZCamVGQmNUZUpxYVRBLWdKWlBVdmFjNXdUZ2Mxb2sxNG1xNEtCcno5X18yT2MyYVVJTEVVbUEtTld6UDliVnI3R2U4YzI5SDRyM3RCazJHYld0TmlRZw?oc=5",
+      "source": "Naver Blog",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T15:00:00+00:00",
+      "title": "\"삼성전자, 지금 안 살 이유 없다\"…내년 1월 주주환원책 주목 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GR1p2YnQzZjFpTnpzZVNIMlR4ZFBsWFRkV2Q3SWZfZ3JtY05JekFibERxU09jdkZoRk1YVXU0cEZJVi1BV0tCNTBwMi1lNm92VGdDRE5pU3czNU0wT1NPUNIBeEFVX3lxTFBCaFVxblNoUE5ZWHJwcF9wcTVmVTZPeEdNbE1nNTRNUEJBZkpHLTFxWmVubW9sZW5BYVdScDhwX2EtT2tSbTZfNjFMZlY4N1hJM2Q0N1AyMHROZU1SM0JMNVhYM1NjX1ZiWEVrdjBhaERuRFBCRlR4MQ?oc=5",
+      "source": "뉴시스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T12:16:25+00:00",
+      "title": "[야간 브리핑] 삼성전자·SK하이닉스, 중국 ‘보복’ 경고 28일 첫 시험 - 코인리더스",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xeHdiQzUwbXFkU0wtdjRGYWg5M3pEV29VQS1VM3hMbXZNY0dpODE0dWFqWWYtWlEzbHZ1b0xybkRQZUY4bV9XR3pR?oc=5",
+      "source": "코인리더스",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T12:10:14+00:00",
+      "title": "삼성전자, 엑시노스 2700 양산…퀄컴 의존 낮출 승부수 - OBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJalFsSG5kX0V1c3JqMXVELXMybHFJS3lSTzBSMjVfb2dvZnRFQzZFOEhjLWlSSG5WY1diakFDTEhndnNBWkVVd0NzYThkUzlMU0M3TDFJY2hreTFERlNmZ1dRdWxvc1I0Vnc?oc=5",
+      "source": "OBC 뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T11:56:55+00:00",
+      "title": "28일, 삼성전자 배당 마지막 기회…살까말까 - 스트레이트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zRDRuNHFCb3dPV2FLWkd0SGhIYjJxZWdMOTNERlhvSTN1cDVpc3NxOFZva3JPSzZNX2FEdEZWOXhleEhqcTk5STlFV25ZZ1d0LWhkVVVHSjFkUEJCLWtCM1NQTG00Ung1UzVEd2xXUFZuLTjSAXdBVV95cUxOYmZXU0VycU1rZEZGWENfTDlpeUFEYmxidFh6dkhzSjVqNjEyWV9kb2tmeFYzNjJUNXpndG9pdEk1Wk1VWk1vR0NJZURXdlRaLTV3VGdYTm1fRjE2VG5fdUQ2VHFBd0tmUHBtdmJBcVpDTDBVa1NJaw?oc=5",
+      "source": "스트레이트뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T11:51:00+00:00",
+      "title": "Samsung Electronics investment reshapes Asan's local economy - 광역행정신문",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9jZ2FMdXhaRi1IUy1CTlhHbjZzTFNkZkt2emM1VGxDMVlPRHh5X3NUbzh3N2RDTW5ZeW5Gbzlxd2JiWHpo?oc=5",
+      "source": "광역행정신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T10:05:00+00:00",
+      "title": "삼성전자 주주들 내년 1월에 쏠린 눈…최대 75조원 어떻게 돌려줄까 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UMFVKQmZUOXk0ekw2OXJycjdwTVJ0ZndKYWhjZUUxUkMxM3dManR0b2tCb2hjYmlPQklFUVp0cjY1YWY0S18tSDJLeGVhWGRpclVHNDh2c0tJb1ZXZlZ0VUx3MWFidlNJXzJQXzdn?oc=5",
+      "source": "데일리25",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T10:01:38+00:00",
+      "title": "인도 관세당국, 삼성전자 고위 임원 소환…OLED TV 관세 탈루 의혹 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RRWhQdF9WcUpjX005VkNaTXR2Znp1NjE5TUUtOE5OeG01Vk9ZYmF5Q3lURmZ5RWh1Y0tETExJWi05T1k0b1gwN2RxWHR4RmhPRU1TeDhySS1rQQ?oc=5",
+      "source": "한국경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T09:04:07+00:00",
+      "title": "삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈 - 전남일보|진일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tendMVjNST0RMTmxmYVR1WWxfZjI5eGF1dkg0UENsOHc4N0YyMUF0Q3dRaXoxbThWVGNWdVNBZXBhZExCTDRrZ2JTWjM2QkJhejhlV3hvVjhiLTU5VGxoazZ4bmU5Tl9ITGhhclRENA?oc=5",
+      "source": "전남일보|진일보",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T08:10:21+00:00",
+      "title": "[증시 PICK] SK하이닉스 100주에 배당금 200만원…삼성전자처럼 28일에 사면 받을까 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BRVNVTDJCLU5uSUhmUTFWTFhnNGw3RmJqRTc5VzIwTEdkcEhiT2dhSHZnUWtQYi1jQW5QRTU0U3VWUXBXRGZoLW83X0xBOWE3cmZQNmU0ajFhRWJNeXFldEtQZGhDTHQ1c0FLSTZB?oc=5",
+      "source": "데일리25",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T07:08:44+00:00",
+      "title": "삼전닉스 털어낸 외국인…코스피 비중 8개월 만에 최저 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV3JPMHliRk40X1otajFKNXFuUTZrMEIyNGlyUUlzMGpmbkloV01rMXJuRmloWmxnbWR6UnNzWVRXZ2FCWkNSa215NnFfbjNJT0xOWld5US1Xel9pdFRISzJQbXhJLXBtRHdtaEM4MXNFYVB6dkFxYzBadTJEemUxUA?oc=5",
+      "source": "이데일리",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T06:08:28+00:00",
+      "title": "삼성전자 주주들, 내년엔 웃을까…트럼프 반도체 압박 속 미국 공장에 쏠린 눈 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zck1KX1NQQkNEM0pJT1VSdExKT2w3UFVYRkl4RS0zMlU2b0RkTmdEend3a2hqOExBNGZYSG1fOFBMSzNzY3BUV1NySEc4QW1Mc0hsX2Yzci1tYXg3TWcxazdoZXd0cUY5NGdLUG5n?oc=5",
+      "source": "데일리25",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T05:46:56+00:00",
+      "title": "[주말 오후 레이더] 삼성전자 중국 라이선스 31일 만료…中 ‘단호 대응’ 선언 - 코인리더스",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8waHBDSHNpWjctb0tZWVB3NXZDNXRMMHpXVWxsaHV1azA3R0NTZEY4N1lyY1R4UzB6TWZCMHJ1Yl9ZekF4U29Qd2NB?oc=5",
+      "source": "코인리더스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T05:40:50+00:00",
+      "title": "삼성전자, 2027년 HBM 왕좌 탈환 전망…엔비디아 루빈 타고 SK하이닉스 추월하나 - 제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04V2kzbW16cmJjcEdVLU9ZSkg2TjlLMWUzcjh0Y2hWbFNISnFJLUJFVEZOd2NGNnB6NTRKZ2J1UkF0WWJwanlWd1ctanpydDdrbHZZeFhuZ3hKQzdBWXdocDd3WWl3SlE?oc=5",
+      "source": "제민일보",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T05:30:56+00:00",
+      "title": "삼성전자, AI 연구개발 조직 잇단 재편…선행 연구부터 사업화까지 다시 짠다 - 뉴스필드",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOcDhXWGktMFo5ZUlUNkd6NFlMdXFPV3pfR1dwTzd3eE92a1g0LVlsaWdCc1VmX1hXNHNiMWotcjM3cFlaNlVDcnMtMWRwYW5WMmc4U3B2MWpPRlBXaWx2LXNVX280NFdZYzlBbHo1cDVsTlVidWJqTkx2aUpISzFhMVhYY2lXdEdSeW1qd3AwMlotTXRNcmRqNHAwdjVYVGNnRDZwS0hDU2VlR3UzQXpvMGJuOHladFBoZ0ZmTENFQmRLV0YtUGlfQXRNcFZlekgwTGgzV2tIZEV6LVhZSXNtbURoLW1ZR0xZSDFLenlkRmRneFlyaDlyOEx0UjNpN0xrLVBOLTVTNEdqay1xaVVTcHBIMFBFcHRlSFVlX0poa2FzRkVFelhfWDNuZ2pNOFY4aXlIaDhR?oc=5",
+      "source": "뉴스필드",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T05:26:59+00:00",
+      "title": "모델 김자연, '25살 연상 남편' 손영권 삼성전자 고문과 첫 성탄절 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjYyYkcxbFBHYi1kYjVlVHU4S0tyMkNsYjRydDVnaExxbV9lX2FLS1ktd2x0Wml2LWczQWY0U3d1TzdxUkRKZVN0OEpDWFhPWVpzaVdwTl83MHV0dGVXbnNPSE5NZ3lmT3R5dnptb1V1WnNsSFpDbzgtYWJMQVFTXw?oc=5",
+      "source": "이데일리",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T05:12:00+00:00",
+      "title": "[이태희의 JOB채(114)] 삼성전자의 새 경쟁자 오픈AI, 인간이 AI를 외면하는 이유를 찾는다 - 뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BbjJhd1FpWDQtQ1pmR3ViNFctVC14UEc1cGNTZEUtLVdPbkNrbERMSEstX04yUEtGRkZZV0k1MWx1bUhNN3cyY0plcms1TEJyZ0lxbWpnZlZQRmxLV2c?oc=5",
+      "source": "뉴스투데이",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T04:59:03+00:00",
+      "title": "삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크론 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vLXdNYV9xRkphQzd2bTlFN25DdjV1RDRWM1doSXNrd1oyYjFWeE53ajZrV1RmTzljN2lyYW5KQ0toQTdKUGNRSEdfaHNPUEMzN2c?oc=5",
+      "source": "매일경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T04:03:56+00:00",
+      "title": "외국인 코스피서 11조 5,000억 원 팔았다…삼성전자 외국인 지분율 17년래 최저 - 제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EaDlTZXdZR2xiMHdmcnlYMDUyc0RfQVQtM2tUWFlzcmVyMWhfOHJ0SExLT1M1VkIwMHp3WHBUN0w0OXdGTFBkVEJ3Q3lJMXdIM21HRnVLSk8tWHM5Q0ltX3FkekdEX0k?oc=5",
+      "source": "제민일보",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T03:39:50+00:00",
+      "title": "외국인, 이달 코스피서 11조5000억원 팔았다⋯삼성전자 지분율 17년 만에 최저 - 포커스온경제",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2R3BhZ3I1RlJPV2pMZTJVOUlyX2lUMXZJWGh4ci01NVh0NmhZV3FUQUg1Sm13cXYwRnhUMnpiTko2NTVkS2xpdE9tNDBxaXpRWGF5ckFFV1IzVHYtODNr?oc=5",
+      "source": "포커스온경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T03:28:51+00:00",
+      "title": "“삼성전자, 갤럭시 스토어에 AI 앱 요약 기능 도입 추진” - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TMnkyZ1MweXV1MHoyNDBHRnRCYXFmVE95dGJ0SVF3R1hSaWVNdkVrY2N3RjRMRms3VHJFTjljSmtVY0RtWEZ6UWZvS3ZUQQ?oc=5",
+      "source": "전자신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T02:44:40+00:00",
+      "title": "삼성전자, HBM 반격 본격화…내년 매출 1위 전망 - 뉴스토마토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WR0JnZ3BWdGd3dWpPUDVBY2tVbmVtbFEwOTBGVTZnRmE1QVg0TWlYOFZxekV4dFBxXzVQRnNSM3NETjVQc0dJbDRFVzZWd1JIX1pqOFA3MG45MXMxWEdJTA?oc=5",
+      "source": "뉴스토마토",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T02:43:12+00:00",
+      "title": "미·중 반도체 갈등 속 ‘배당 막차’…삼성전자는 28일, SK하이닉스는? - 녹색경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbktUUDZSVFFmeEJDa2Yyc05fd3BFZGdBTE92MWpxb2djaWlUZHpSNTBaT2xRRjVDdThQSUZYbnF2aktiNGR3MnROaWlrRjlzT3RqRzZMeFlxdGsyYnhwbzRvbHZ6d29x?oc=5",
+      "source": "녹색경제신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T02:42:09+00:00",
+      "title": "삼성전자 '더퍼스트룩'서 휴머노이드 로봇 2종 시연…K팝 댄스·전구 교체·손가락춤 선보인다 - 뉴스웍스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OYlk3anh5WG1YVko5d01ZMnVDOVFsdjJJc0pQV2ZMbmZUZ2xxSUxZV1lSZFBQOHcxNzdkNVdIUUExbFpvQnJoZ0JZa0tzVFJrTVhybExxdXl6aHJHQ00taWlJZVp1bTBKLVY4Rl9kNNIBc0FVX3lxTFBsY0hLazJwQWdab2Z1U2tVT1dNczVDTzl6ZkxsLW9oLWxER2tTWEVGT1d5Y1NPcHl0RlZ1dUcyZlh5N2RVcTlxUkxrcC1IQ01hZE9ZR2pGQk8zbW96ellyNmswMWVxdVVDQUE2RHFZb3cwaDQ?oc=5",
+      "source": "뉴스웍스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T02:33:54+00:00",
+      "title": "삼성전자 주주들 기다리는 1월…75조 '돈 보따리' 풀리나 [분석+] - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFWllJa3pwRVJvd2xKMTF3N2pocFhrLXNKRjJSbVFQWElCcGdmeS1BSXFVcXRlOWdTWXhFc3VVRjg2VDZwX1l3d0I0T1F5MEFXV2hjZ3RSZjNvUQ?oc=5",
+      "source": "한국경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T02:19:58+00:00",
+      "title": "\"똑같은 반도체인데 여기는 60% 올랐다\"…삼성전자 개미들 속 터지는 이유 [머니 시그널] - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hRFVBTE1jOGgwRy1sZWV0eVQ3WlllQm1mVUllWlBQUGVIZ3hEdmw5ZHdqOGVZNGVxUjFQb2RXMXpoa3NtUWc5LVZiOGVoN3huVC1uUjNTc0h4UQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T02:00:00+00:00",
+      "title": "\"챗GPT야, 거실 불 꺼줘\"…삼성전자, 스마트홈 접점 넓힌다 - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PT2VjaU9ENjVqbEtiQ2VYOWhpRzZBRVIxejJ6aFEwbDE1YVdfZ2RwRU5YelRSRHhjN256S0gtRFJZTlJ3VU5oWUw5Ty1Xand3ZEt0Y2lFZFdCZkRmR2JIOENDUlo?oc=5",
+      "source": "디지털데일리",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T02:00:00+00:00",
+      "title": "AI 냉장고 띄우는 삼성전자…시험용 SW에 멈춰선 냉각 기능 - 지피코리아",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBySzlUakxmWHdSdlpqb0pONEdzeG95cmQyME9iZWdNMS0xT3k4RXVNMTB0YzFsY1FLLUdrQjBtNlA5b1V6OHRRNUdsUDUzOXNtNWxHM0ZvelQtc3F2c1FzY1F3SEswa2VKcGfSAW5BVV95cUxQQ0VCa01oVDNWVWFYSlJFTkV3LWloWlJZUFE3LU5qclI1VGNBQ0FaOHBydWptanhCZjdNZi1CNElKYXlUS1lwclJTeU4tMnVTNDd2a0c5ak5RY0pZSnpBWU83TGJLSG9kRnhsakhrQQ?oc=5",
+      "source": "지피코리아",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T02:00:00+00:00",
+      "title": "내년 반도체 성과급 60조 전망…동탄 집값 먼저 뛰었다 - 자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PWnR4VE1Qa3AwbjlsOXBjSi05RUhuU3FGbnJmenpENDROY1Y0NUpQNWVCdnRnZjdVdVlnZXU2NWUwQndYVUNoLTdwUm9na29tcFdjWXh3VmRTSFA5MWljT1Z0d1g4YkYw?oc=5",
+      "source": "자본시장뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T01:50:00+00:00",
+      "title": "[기획] 28일 삼성전자 배당 막차 놓치면 끝?…배당락 이후 주목할 종목 - 오늘경제",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MekUxMWRZLUhkM2FHRHNQZFZ1bTBTekJvV3dGUVJ5MkZBWXozcTdqM2pwTlZCdk13WFRUM0FlYm9LaGFtOU5VTEdqSXdxYmE5LXFJcFFMYWh5TEh3dmxpbVZ0QVJVRU44amEtcXFkYXBBZ28?oc=5",
+      "source": "오늘경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T01:44:21+00:00",
+      "title": "외국인 떠나는 코스피...삼성전자 외국인 보유 비중 45.53% - M이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9POFBQYW9OV0NVdFQ4NnlsbGNQMngzUngwc0tKRVlGa2gyQ3dpcnpHemhYakJUb3hYNVB1cDNlUmRDSjBmRzJlNnU1bmt5TzB3M3F3UjNsQ0Y3TXZaSTZiNGtXcVY2eEk?oc=5",
+      "source": "M이코노미뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T00:24:44+00:00",
+      "title": "김자연, 25세 연상 삼성전자 고문 남편과 첫 성탄절…“더없이 감사” - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tX0tQR3JxRWwtdzlCUVdHQ0pGZGlzclk0RkZsQU14eHVDajdxTXdRSHQ2cWhhYzVDWlM0dTh0SVQ4aGRjdUt4VWhkU25WOVNyLWZoYlNWUlM?oc=5",
+      "source": "매일경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T00:03:35+00:00",
+      "title": "코스피 외국인 비중 8개월 만에 최저…삼성전자 17년 만에 최저치 - 서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iUXhkV3hDeTd2di1Za0txbndLTkJSMHNvY2FWUk5xcDlzRDdqckhSbFB3SVI4MUJMNzUtMzZuclFNZFkwZkpqc3gxQl9xWW5MYzREZHVDSDJlcno1UVkwUDA3WW8?oc=5",
+      "source": "서울경제TV",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T00:00:03+00:00",
+      "title": "트럼프 '칩 통제법' 서명에 삼성전자 배당락까지[다음주 주요변수 미리보기] - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wQk1aRERQMjBiV2dDYVdMN0ZNdTFPRVFNTE02VzE1dVpIc2Y2bC1CVldMaXg5RG0yYWEwSkNrOTZjVlZtOThfVTJtOHNLWWZYSDM3Q19IQ3NOdw?oc=5",
+      "source": "한국경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T00:00:00+00:00",
+      "title": "HBM4가 바꾼 판도…내년 1위 탈환 노리는 삼성전자 - 아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83cDNpSnNmSWxCbWQwSmk3Q3pCdm9IOVZMNUY1ZnBEdldzQVNkaVVZMTdLTjF2ZVFNbEpJZU4wa3FuM0VscDlOelljOFhWR19mNmNodE1ocTFRVVJ6bDk4cg?oc=5",
+      "source": "아시아경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T23:00:00+00:00",
+      "title": "코스피 떠나는 외국인…삼성전자 외국인 비중 17년來 최저 - 경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qVU81UTdtVTB1RmlUbmZXMzZuYkN0bVRmVXFiOTdYNUpXMVhmQUtBVy1xZmJoRWllenF5ZTVfdUt6Y3MyUTAzeTE5a051V2R3MEc5NXBtcFBydw?oc=5",
+      "source": "경북매일",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T22:43:50+00:00",
+      "title": "외국인, 삼성전자 지분 17년 만에 최저…코스피 12월에만 11.5조 팔아치워 - 베타뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5ZFNzemlUQnl4R3NSbTlCeHVYQ2NrU3dVaFpieENFNy1fZTNzLUtIVDZFa2pVaGpsWmlNRG5jRkVPOXBSVVg2eHdPYUZQT2xkejBubjBVSGpJZXFVWTFvdndjTlA?oc=5",
+      "source": "베타뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T22:05:03+00:00",
+      "title": "코스피 외국인 비중 8개월만에 최저…새해 다시 돌아올까 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kcVVnR1QxQ29DZTc2OFBWRGY3b1ExR1Z3aFl6R0M3czRiUnZiUUJiVUxUNEFwbGlnam5uU3FEek1DVGdBcVQ3RE03cG1ESXl4TVhSajZvbFVPSknSAWBBVV95cUxQbGp3c0o4LUpjcW5KbVNhcmdoRjNCMW8wanRjRzdhdWd2czRGNllrQmZoNTI3a3dvUnBaN3NuWk1EYUlJSGk1djExakxBMU5XOHNoZUFWVVhDNDR0cW02QXQ?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T21:51:30+00:00",
+      "title": "삼성전자·SK하이닉스, 중국 빅테크의 구매 축소 압박…메모리 장기계약 시험대 - 제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00anRCVnRBNmRKTV9wQnQ1cFRUeUdDUXFDNlZCNFhPemR3UHhRd0s4SGt1dV9mc212UHVnaGxsaGxpd1VTYjFtVms0NVFBWTluTG1ObGZnUjMzV2gwVnhhLU9OSC1fOE0?oc=5",
+      "source": "제민일보",
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T15:05:00+00:00",
+      "title": "[증시 PICK] 삼성전자 고점에 산 주주들 어쩌나…본전 찾으려면 2029년까지 걸릴 수도 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54ZXlKQzFYM3hYdHV2dWQyaWltbVUwWS1uRG13ZldUM0RLYVNpVkFEUndpNDFELWZRRTJJZk9jYzF6ZTE0TlVOWDMzaDMwa1pBaW5sQUppTHdiZ0lzR2dsanhHdzNXU3JKVmdXVFFR?oc=5",
+      "source": "데일리25",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T15:00:00+00:00",
+      "title": "[김대호 진단] 공짜 점심의 경제학 \"삼성전자 12월28일\" - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGxjajVFeGN5OFo4cVZiNW1RMlVFaWhJejBXLUF6aFdtcFB0QWJZLTFzeVdoMWVWTU1jZk1iSEZ0U21KQzIxbGdteXRIMUhSbEktZFVDWnI3MTBNbXNJM2NGOTI5VzNBMy00UXAxSzJFZ2RGTHAwck1mSi1BdDU0X0h5MFE?oc=5",
+      "source": "글로벌이코노믹",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T12:24:00+00:00",
+      "title": "삼성전자에 쏠린 뭉칫돈…29일 이후 어떤 종목이 뜰까 - 경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50LXlwa3N4dFp2d3RkY1MxeU1BNkJ2Wk9Ha2ZOQUt4YnRBd3d5XzhHNGw0Y1lIb1YtMmduOUJfM2hyMWlJYy1kTUVvYlQ5a3kzSkthNWhwY2U2UQ?oc=5",
+      "source": "경북매일",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T09:15:03+00:00",
+      "title": "\"삼성전자, 새해 HBM 매출 1위\" - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TZ0lPQTlKazVUazRWTEtiY1BGcENBTWliRldVM2FTV2lNclRQekE0ODN6Z2R0akZZUUNneU83NVk0UmlUOF9mZDc0aFZLUVZjbU55TWZ3?oc=5",
+      "source": "지디넷코리아",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T07:30:02+00:00",
+      "title": "개미들 '삼성전자' 살 때, 외국인은 '이 종목' 샀다 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93eGZ0bzBneVIzX3RuVkk2blBfbGt0U3p3UEpNY1FJR1FGR0RCcGJrMlo3LTBoQ2RCXzB1dUh2czdTRTBrMDRCT3dyVGhCMUUzUnF0R2djVk9Bdw?oc=5",
+      "source": "한국경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T06:00:00+00:00",
+      "title": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85cFAwVGdQXzVZTTlWNW9nbzhGV0RHWklTN3JkLXVsdE95ck5URFRBSFU1emk2RkNHY3VIbnB1VXk2cTgxSmdSc2lyM1VaUQ?oc=5",
+      "source": "전자신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T02:34:10+00:00",
+      "title": "오산시의회·삼성전자, 하수처리수 재이용 점검…오산천 수질·수온 영향 집중 논의 - 경기신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YV0lJbjdNblY3OGtjWDBhTTl3SFo2NmNDNlNiVk90TGpaTUY0WXJEaGdKLWdrbV95dWxPdkhQbzR2SU5SN1NHTGNCSkhPR0RSX3puWDhQV2Qwa1E3SEVCTnVn?oc=5",
+      "source": "경기신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T01:19:19+00:00",
+      "title": "비에이치, 2027년 로봇 사업 본격화…삼성전자·북미 휴머노이드 고객 확보 기대 - 로봇신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHY1dTVFVSbTh2ZE16Q3Boa1hESXdtUTBoZ19Qa1k0aUplUGpRRDBqV0tkU2VTU0hJc3M4d2hkeE45VldJWnpiblRIeHpvMUZ1RjIyU3VtTzd2Y09JRWM2ZkRNNmNxZm9FUURzRA?oc=5",
+      "source": "로봇신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T00:04:02+00:00",
+      "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVBsdno2dXhHVzRGeFFHSDcwaW8zNlBZMFNhekU2eVZZN0R4WU5TSXBwSmZmTUNlRXBQVmtQTUZEcENYc1NsY0Q4TF9MYzVxcDZ2QXBVdlE3UQ?oc=5",
+      "source": "한국경제",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T00:00:00+00:00",
+      "title": "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스 - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmOUhKQzhMakdxTXZHNTBJVGM5NGYxRjBNUlctVjRkZFhIQzRUQjA3QkRNNVFCOXJZQzZvNlZhbzZZNm1vbjVISHhmd2lRSy0yVXFnX0VYOXVmOFBtQTVVUzVB?oc=5",
+      "source": "디지털데일리",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T22:39:51+00:00",
+      "title": "삼성전자, 베트남서 596L 냉장고 공개… 설날 대목 공략 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTTVCVDhfemdCS1VwdEJtTHZfT3F2NjV1ODZTSUVRWTNRSXFNTU4zNV8wYThHQ2RXSm5VWlhLeHE4SU9aeF9ka21hbGprLU5naWpMbnRVUGg0WWZpN0RfUURUMEVlSXRUd2NNQzRORW53LXFBT2tHc2tDanFSblR2UExR?oc=5",
+      "source": "글로벌이코노믹",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T10:08:00+00:00",
+      "title": "삼성전자 배당 100주 있으면 58만~63만원…이재용 회장은 최대 7200억원 - 경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nM2xSX2M5cF9fazBmam8ycTlERWMwRTgxY1VOMHhJSzdEMlltbl92TXBfV29HZGY2S2ZMTHl0cU5hY2YwZWFOa1F4ZXhYMzVfaW1RT0oweThKUQ?oc=5",
+      "source": "경북매일",
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T09:48:00+00:00",
+      "title": "삼성전자·SK하이닉스 ‘50조 배당’…다음주 증시 돈의 흐름 바뀌나 - 경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FT1JzdUZUZ25aNEJ1NTdpTG9aN0MxREVtNkEzMGp2OHotdTJuclZMYjlZNEFnaWdJTG83WXB5dXNUdlYwdzFOQVZxa1gyZk1QY2NNYTBONk1vZw?oc=5",
+      "source": "경북매일",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T07:03:00+00:00",
+      "title": "오산시의회·삼성전자, 반도체 하수처리수 재이용·오산천 환경 영향 점검 - 기호일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wYk1fbUlKamFnT2JxYlBJUzJnTUR0ZHFLLTUxbUNRZjJBMm5Ndy04WlRVZ0wwQUtES1NLWWFIU05hNWRjRlpKcExvUUswZ1hkNmUydXlZY2dvaE10enhzZFRWSW1WemI4VE9qWmlFWQ?oc=5",
+      "source": "기호일보",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T07:00:03+00:00",
+      "title": "'벚꽃 배당' 늘지만 올해는 '연말 배당'...삼성전자가 변수 - 비즈워치",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WbVdBRTRuTUE4TEt6bE44S2xFVloydkl4ZDhiN0JOSmdEMm1yRy1ZNTRYT2E1SWxfYWpFUHRtcFJ0NHhnM19pUXJzeFR6M1MwS25WWk53OGlxeTlmRFF2azN3MTNsd3ROa3c?oc=5",
+      "source": "비즈워치",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T06:52:00+00:00",
+      "title": "레인보우로보틱스 | 삼성전자와의 협력 강화, 개발 용역에서 로봇 양산으로 전환 - 네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQanE2dFRsSXVkelo5Q3ZQa3ZNOVkxOHgtcnBMSUJOdkdEUUYzZTBucGQ1Y053RVdZQ2I2ZkdfN3lEUDB1X2stbFA2QnlIUl8tM1paR0RhcUhhczVZcm45QnNnam43MG01WnhOWHUxU3NtZ1lSelJfSVBCMEFtQVN6RjdXNGt2S2Q0?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T06:36:48+00:00",
+      "title": "삼성전자, HBM 출하량 이어 매출도 '1위' 전망⋯2년만에 '대변신' - 아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13cnVDNTJ3cVRXMU93Mm9tbmY3TE1uc1ZRQjBTekZNdy1nYmNxTVlzc2s0MnhQMjFhajRfYzQ4NWtZWFhBVTVOMXhHOA?oc=5",
+      "source": "아이뉴스24",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T05:44:25+00:00",
+      "title": "삼성전자, 스마트스코어 ‘플래티넘’ 국내 최초 획득...서울 R&D 캠퍼스 C동 - 코리아리포트",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CR3hIX1ItcGVxS0RCRHBwcnJaMGg1RGZxV1ZEbzZnZDBBbWpER2V1T2RCaS12NnAwa2o3SXZhU2hIbTM3bzVXRjVmMl9kMUtpX1hHSWUyZ0t6VDhRRGVIZ1NiRHJ6MlNMdzh6c1RDMFI?oc=5",
+      "source": "코리아리포트",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T05:12:26+00:00",
+      "title": "[증시 PICK] 삼성전자 주식 팔고 배당금도 받고 싶은데…언제 팔아야 받을 수 있을까 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ITmVPWnVVRnB1R0xIQXZPOXQ5VGs0bm0xNWl6OExxcEttSzV5b3FuWjJyN1FKQzgwS3pIV0traVFGZXdzUUhZLTZYemlTYVpfMkxCX1BFSE02aHNyYWdGbEkyemlGUUZLT1pETjdn?oc=5",
+      "source": "데일리25",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T04:49:39+00:00",
+      "title": "실적 호황에 배당까지…삼성전자·SK하이닉스의 연말 선물 - 뉴스토마토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2blBHNzU0c2FZeEpLdFJVSl9fb3EtTGVQblRkUjRDdnEzQjNWZUxzNjMzQlM2OGlBamhOZVlNdHJFLWRHQUljaWl2M3RNcUdZdDNrWTlwMGQ1SThYeGd1VA?oc=5",
+      "source": "뉴스토마토",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T01:02:56+00:00",
+      "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 반등에 '강세' - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPazE5UC05aGFkTnJXMkNmMnZXQlFKZFhlSndFcE9PMXFRYmJTcHBORHVmRlJteE5CUXNKclJKcVM5QXpHcXc4WG51aHJ0TERyUm5oUnk5cEU5ckN4VmQ4b2o3ZnJIYWtwd1k0LTk2dG96eEdBY0MzRzZjVUp5a055bnI0TQ?oc=5",
+      "source": "글로벌이코노믹",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T23:42:00+00:00",
+      "title": "유안타證 “23조원 자사주 매입·소각도 부족”…삼성전자 주주환원에 쓴소리 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanJncDRFa2J0RExLR2pxX1Z3SXMydEV4UTZVMkt3Yml5UnRwN3U5cFM1MjlmSVZEOXRVXzJGbGo5bWx3aWttUm5KRUdBVlRHbTZ2WmFpeXBGRXBPODBVdno5cVlrZHh5czdRNkNIUDI3bGlQM1FlU3ljWjZqRjV6b0tFdDFhR0pH0gGcAUFVX3lxTE42RFM3dTBISDhhYVdJRFZVcGFLbERXTWhsMG1PZHd2TFFPZlgtemNYaWNOQ1pFcGV2a3p1Q2VtYTdxQVBVb3hLNGR5WkxjODlyWHlaQWpHR183WjFJODNyeWFBNE84Y3MzNjF3LVRxN1pWMlViT3hkUFBpYmwxQjgzbzc0eTJRV1M5dnpzSTlGX09CdGtZc3AyR1hEeQ?oc=5",
+      "source": "Chosunbiz",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T23:00:00+00:00",
+      "title": "[연말기획/반도체 성과급②] 삼성전자 불황 때 성과급 위태 - 자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6UG12ZVZEWkU3cTRCbzJqeWxUaC00b2RqamllajlWWk0tUmpSUHpndU0waE1Oci14Z2p3Um02cnhZV2laNUdVRnZfbDNWZEpBaktyUDl3ZzNZQ2RNTGp1Um5kZWlvVHFB?oc=5",
+      "source": "자본시장뉴스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T22:00:01+00:00",
+      "title": "삼성전자, 내년부터 TV·가전·스마트폰에 ‘에이전틱 AI’ 적용 - 주간동아",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yeC1JdkY3VHdvX2ZuazBEV0h1RFBKa1ZOTVI2cEdXc2Y2MVh6TjdJaV94a1FZajlfWlNlb2xzMnVvR21jM1puZWU5d0pXaWFCRkp4VmpMZFNZem9rSUxNTDJBclhlX0VM?oc=5",
+      "source": "주간동아",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T21:00:00+00:00",
+      "title": "\"24억 챙겼다\" 삼성전자 임원 비서가 보안문서 빼돌려 투자한 로봇기업의 정체 - 땅집고",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Oa1BXWmowdER3QjFaZVlfNi14VlI0SWxpaFVRNHczdnh6ckNLYzVnZzBYbnBrYm9aWnhiaWs3LTNmazhqaV84NkdWdmdETVhmcjEyMjZWRXowX1hObGNpdjA3SElyaUptdjg3Q1NhUVZ6T29Fei1KLXJRYzdiWmPSAXNBVV95cUxOXy1UNHl3OHhhN1Y3QS1NTU0wSGdlVE1WVTNpVE9EY2kxYTUxS0R1Nzc5MzZuZnJtMnZpY05oYVFXa0NNMDlrRUxSVzA4eW14LTFUa1RoTTVnR0VEOFdMTU1CZmZ0bjVyQ25nQUtLMU1oNVp3?oc=5",
+      "source": "땅집고",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T11:22:00+00:00",
+      "title": "삼성전자 ‘AI 스마트빌딩’ 최고 등급 인증 - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhYVBSYkJVVE02aWplM1RJMFQwNzJ5Mm1hNW9pTVdvSjg3ODJYNDJlMzZLSk1OTEliTmJoektPYmRrYWpGRFoxd3hHdWNCY096SGJYdy1lcTRfQdIBX0FVX3lxTE8wQ3ZPVjFGSkdhRlI1ekJ6MkZLdlBsbnpfMmNFdm9mblB1akR6dFNmbFBlMVhjVWFxQlAwaTE5MHpGTGJlUW9pMTg1aEJfRmR1cXB4bk50NnlPV0ZBNmpB?oc=5",
+      "source": "경향신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T10:14:44+00:00",
+      "title": "삼성전자, 스마트빌딩 설계·인증 묶어 B2B 공략 - 매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTeTRQTEQ1eUYwN2RDNE1aazllQ0hvN0drMnpEdUJlQXJkTk1KYm1YNVhiR1duV0JYM0ZOajVuNWlDeEt4QktYV0dLbVMya0VBTVNHZnNmZWNoWlNxazUwaE1VN2M?oc=5",
+      "source": "매일일보",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T09:36:12+00:00",
+      "title": "삼성전자, 메모리 초호황 지렛대로⋯시스템LSI 수익성 제고 도모 - 아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sb2tfZVEzakwwU0FTc1NmR256RkpJMll5aUVpT0daNlNxVnRHQTU0Z0dZVWdJQUZQWWgxUUdmVlowYng5TGxCdWx5UQ?oc=5",
+      "source": "아이뉴스24",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T07:30:00+00:00",
+      "title": "[뉴스줌인]삼성전자, 새해 영업이익 목표 580조 배경은...'메모리 장기 공급으로 안정적 수익' - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xcXlfYVkzdGlERmlxNVVub2U2WEtpNjU0VGFBaEdDYWhXWVN6am9KU3FyMGtFNjlWX3VOcnYxaF9sRENUcloxa0VfTDlZUQ?oc=5",
+      "source": "전자신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T07:00:00+00:00",
+      "title": "EU 사이버보안 규제 대응 발등에 불…삼성전자 전담 TF 꾸렸다 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DQmVBVGMtY1pvQl9rUjlJYnVWU2NqWmhIZ2J6eFFUMGozelNfLXZscXgtZjRwWUpEYlNvdW91OUR3NFVPQTJydzlJeTVuZw?oc=5",
+      "source": "전자신문",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T06:36:51+00:00",
+      "title": "삼성전자는 28일ㆍSK하이닉스는 내년…‘선배당 후기준일’ 변경에 달라진 배당 공식 - 매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZQ05Pb3lGVld4dmZ2aFBFS2pOUGtHa0lYSTY0XzRPMXRoRTFEX1M2N0VySzF6Z1VHazFtVDY4T3M1eVEtaFdCbmNsYVlVYmM2UzB0RzFaMElLTGRmaTlrUTJEQno?oc=5",
+      "source": "매일일보",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:15:07+00:00",
+      "title": "삼성전자·SK하이닉스, HBM 경쟁 새 국면···평택·용인 신규 팹 '속도전' - 시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tbm1MaURsbGRpaUZGWXF3VUtzQ2xjSkcyenFERFN5bmF6UkJMZlFsSkQyS19rWEd5WUZPU2Z6QUcxQ2RZNGVJZmZMTUdXd3B1X2dVSTZCNUhjcU1RdFBTOXY2NlYzS19tY0tuRHlLT2pRQdIBdkFVX3lxTE8tTWg5aWctc1J3RzZuRGRDOUhOX0VGM29pcUgySFNxLTdkY2l3UUhqc0ZmUEJTMVNVd0R6ZUt4d2JScUNiOERwTFdEUHpiZ1ZoUzVYMG9WdDByYmlFMUhDQ2F6cnBWeFFQSWxyYzBBbnU2ZlNTUFE?oc=5",
+      "source": "시사저널e",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:06:24+00:00",
+      "title": "삼성전자 하반기 성과급, 메모리 100%...모바일은 25% - YTN 사이언스",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSG5XUmFNdnQ4QUpWMWs3QVZoWGgtX1ZEdXk0QVFHSkJQaWdjdnNOdzhiYXJFRXBVN0ZVRzI5Mk1SV3BkOV9BUEJVemRUYlF5a0VuSlZUYjI2U1R5MVFUR2ZPeHlhU25XeDF3eFZINHVZUFQ3SzJZSDE2T2tZYzE5WWhHVk9lRzNJOEFLTA?oc=5",
+      "source": "YTN 사이언스",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T23:55:06+00:00",
+      "title": "감동을 나누고 마음을 잇는 시간, 삼성전자·소통협의회 공감&소통 콘서트 - samsung.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLVBFbzFHNDJJek5WU0ZYSTkwNzI2NUNjc0U1SzVXZTZKeHdRc1RNa0JrVHhJeGRZRUl1Tml1M2hQc01QSk84OV8xcnZ3SEZuMWFaSWhNWGtRODZBdGN3LTRpTmhqSGpaNkRYYk1mMFNhb0x5SlgtMTJ3c1VMVFlNb1BwRm1wVjFYSFpkVm42OE01aU1QLVI1MlVudEZtbnQ1TXMzRXhwS0g?oc=5",
+      "source": "samsung.com",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T23:54:00+00:00",
+      "title": "서버용 DDR5 DIMM을 위한 삼성전자의 전력·통신·열 칩 솔루션: PMIC·SPD·TS - samsung.com",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbzNaOWQybWhla0kzcExhTFpJZTMyTkxsZG1Gemo5eHVxQkRlZ1gyYV9rdDk1UldoTnVPMk1LNTR3OWNnVTdyeUROcF9BdXJ2MkEzbG92cFRtalBiOUFNenF3LU9BYVRxVnlyNjUzckdRazVjMVlVWHZUSExFRXVDanc0VnlrTUtoVGdtZUFlVllrOGxmbnZidmlpTzZVc0htQjZIOC02Mmc3SU9sSzdaUU1CU3RYTW0tQnB4S0ZzWWw1NFZDSE8tSGFNNm5jUWFZamhRbVNLd3N0QnhoaExWcDdn?oc=5",
+      "source": "samsung.com",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T00:38:00+00:00",
+      "title": "삼성전자 \"CES서 3단 입체음향 사운드바 신제품 공개\" - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IcU5MOUE0aDRaeEtHa0F6c1dSSF9VVHF1cjJNWG1YYmNIbUdvYkx0ZG12YUREdl9VSEVrM0tPRWtrLVYwdXA1dmZLcnhRd1U3R1BKZjBJTnVsN0NhNlp5OEM1SHVJY2M?oc=5",
+      "source": "연합뉴스TV",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T23:00:44+00:00",
+      "title": "삼성전자·용인소통협의회, 희망별숲에서 함께 돌아본 소통과 상생의 한 해 - samsung.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVS1SalE1M2lNVDVZYm1IdDFabTZwUUg4YTZiQWRmVGE2Z184NTdoeHRtSmdEQ0tpdEZxVlZ2R3NpcGRMd2pxTXBSOUU3R1V1UG51TUtHWUxqT01acmY3WmNRNXNpWjlWSEFFZkVuaktzMV9wVGkwUnVNZ3ZEc2pzaXJYak42M3dhVlUzeklQcFF4MkI2R0hfWmRVcldUN2tDcGE3U0ExVWo?oc=5",
+      "source": "samsung.com",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T07:02:16+00:00",
+      "title": "삼성전자, 내년 HBM 출하량 '1위' 전망에 4% 급등‥코스피 2%대 상승 마감 - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3MVhCQnpZd05KZHRpcWM4SzZ0Y2prSEhzN1hKRmxFOC14VkVSMVpGV1pOQlNwd2FvRm4td3JoM0RwOEpzY2l3b0dfNjRkaXUySFVvM2V2X0pEYzJZeG5mTk9ZVlNoVTU4UzlYcGJuallRV1NKRUHSAXZBVV95cUxQZFFuTHVCdUd4bnVCeGhYUmd3b01nQkVpUUV5Y1VhWUdIRFlfWWhoTUxyZ1VVN1g4U2NjLXNiWVBsSDRwemdPUU9RcHl6WnNobHRCblY2Rm9CakpzbldwSktyRmFHWWdyRE04SWNVVEt1QUR1STJR?oc=5",
+      "source": "MBC 뉴스",
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "title": "[단독] 삼성전자, 차세대 HBM ‘4단+4단’으로 쌓는다···수율 확보 포석 - 시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qSjV3dVlQaFJXekhsSmQ1bkNWSkxMU2dCalBCZDk5U28zalp6YW82QXRqZHN1SlRwRjNVamZ6dzR3VGU0cDlFQ1ZqbFRub1RYZVdLYmROYUJjT3A3YUZ4QVJnR2Y0OUt1UmprWk8waGljUdIBdkFVX3lxTE9FQnNDVDhHRzFuRU1kbGxEeDNiemJOSUFQMkR6dldSZUZDLXl4VVE3QjA4a1o3M3A2T0JWYU9VRExXQmI5X2JVUFpERkJIR1EybmdvUk45MGswTFRTTW5vaEFGaHZKU3paSHBYU0F6b0NuQUVwR0E?oc=5",
+      "source": "시사저널e",
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T08:00:00+00:00",
+      "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrM2N6bnFfeEhFZ3FvOW5nLWEwdmE2RmJSeTgwRDBWaEpMaEYxSGd0ZmZyZ2RsVnFiNDFFeHQtU3FnRkl1OWhWUnpHdXpXSjdWNzlYNkpfQjRiWTTSAWBBVV95cUxOUkxHR0FXaXhDWl96bGVTWGNFWERjdjdNcy1MMXdwbHVVbHNLMVJjX21wS2p4OGJKUHhWZEhhaHUzU0MtRzQwc2I5Q2RRZkttNXYyTG8wUzdsRHg1bFJnUEc?oc=5",
+      "source": "연합뉴스",
+      "pos": 0,
+      "neg": 0
+    }
+  ],
+  "byDay": [
+    {
+      "date": "2026-12-06",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-09",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-21",
+      "count": 2,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-22",
+      "count": 3,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-23",
+      "count": 12,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-24",
+      "count": 11,
+      "pos": 3,
+      "neg": 0
+    },
+    {
+      "date": "2026-12-25",
+      "count": 14,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "date": "2026-12-26",
+      "count": 36,
+      "pos": 2,
+      "neg": 1
+    }
+  ],
+  "byHour": [
+    {
+      "datetime": "2026-12-06T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-09T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-21T07:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-21T23:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-22T00:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-22T23:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T02:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T06:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T07:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T09:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T10:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T11:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T21:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T22:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-23T23:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T01:00:00+00:00",
+      "count": 1,
+      "pos": 2,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T04:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T05:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T06:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T07:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T09:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T10:00:00+00:00",
+      "count": 1,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-24T22:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T00:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T01:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T02:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T06:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T07:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T09:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T12:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T15:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T21:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-25T22:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-25T23:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T00:00:00+00:00",
+      "count": 4,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T01:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T02:00:00+00:00",
+      "count": 8,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T03:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T04:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T05:00:00+00:00",
+      "count": 5,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T06:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T07:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T08:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T09:00:00+00:00",
+      "count": 1,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T10:00:00+00:00",
+      "count": 2,
+      "pos": 1,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T11:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T12:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "datetime": "2026-12-26T15:00:00+00:00",
+      "count": 2,
+      "pos": 0,
+      "neg": 0
+    },
+    {
+      "datetime": "2026-12-26T16:00:00+00:00",
+      "count": 1,
+      "pos": 0,
+      "neg": 0
+    }
+  ]
+}
